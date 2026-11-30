@@ -1,0 +1,232 @@
+/* The Signal · Listen button for Research Notes articles.
+   Reads the article aloud using the text to speech built into the
+   visitor's own browser. No audio files, no server, no cost.
+   Mounts into the article share row (#artShare), after the share button.
+   Copy rule: no dash characters in any visitor visible text. */
+(function () {
+  "use strict";
+  if (!("speechSynthesis" in window)) return;
+  var mount = document.getElementById("artShare");
+  if (!mount) return;
+  var body = document.querySelector(".research-body");
+  if (!body) return;
+  var synth = window.speechSynthesis;
+
+  /* ---------- styles (injected once, theme aware like the share button) ---------- */
+  var STYLE_ID = "sg-listen-style";
+  if (!document.getElementById(STYLE_ID)) {
+    var st = document.createElement("style");
+    st.id = STYLE_ID;
+    st.textContent = [
+      ".sg-listen{display:inline-flex;align-items:center;gap:7px;height:32px;padding:0 14px;border-radius:999px;border:1px solid var(--sg-line,#E4DAC6);background:var(--sg-surface,#fff);color:var(--sg-ink,#201B14);font:600 13px var(--font-body,system-ui,sans-serif);cursor:pointer;flex:0 0 auto}",
+      ".sg-listen:hover{border-color:#3F7D20;color:#3F7D20}",
+      ".sg-listen svg{width:14px;height:14px;flex:0 0 auto}",
+      ".sg-listen[hidden]{display:none!important}",
+      ":root[data-tone='rose'] .sg-listen:hover{border-color:#2F6A18;color:#2F6A18}",
+      ":root[data-theme='dark'] .sg-listen:hover{border-color:#8CC56A;color:#8CC56A}",
+      ".sg-reading{background:rgba(63,125,32,.10);border-radius:6px;transition:background .3s ease}",
+      ":root[data-theme='dark'] .sg-reading{background:rgba(140,197,106,.16)}"
+    ].join("\n");
+    document.head.appendChild(st);
+  }
+
+  /* ---------- icons ---------- */
+  var ICONS = {
+    speaker: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z" fill="currentColor" stroke="none"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.4 5.6a9 9 0 0 1 0 12.8"/></svg>',
+    pause: '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg>',
+    play: '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>',
+    stop: '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/></svg>'
+  };
+
+  /* ---------- build the reading queue from the article ---------- */
+  function cleanText(el) {
+    return (el.textContent || "").replace(/\s+/g, " ").trim();
+  }
+  function splitChunks(text) {
+    var out = [];
+    if (!text) return out;
+    var sentences = text.match(/[^.!?]+[.!?]+["']?\s*|[^.!?]+$/g) || [text];
+    var cur = "";
+    sentences.forEach(function (s) {
+      s = s.trim();
+      if (!s) return;
+      if (s.length > 200) {
+        if (cur) { out.push(cur); cur = ""; }
+        var parts = s.split(/,\s+/);
+        var piece = "";
+        parts.forEach(function (p) {
+          if ((piece + ", " + p).length > 190 && piece) { out.push(piece); piece = p; }
+          else { piece = piece ? piece + ", " + p : p; }
+        });
+        if (piece) out.push(piece);
+        return;
+      }
+      if ((cur + " " + s).length > 190 && cur) { out.push(cur); cur = s; }
+      else { cur = cur ? cur + " " + s : s; }
+    });
+    if (cur) out.push(cur);
+    return out;
+  }
+  var queue = [];
+  function addBlock(el) {
+    if (!el) return;
+    splitChunks(cleanText(el)).forEach(function (t) { queue.push({ text: t, el: el }); });
+  }
+  addBlock(document.querySelector(".research-title"));
+  addBlock(document.querySelector(".research-sub"));
+  var blocks = body.querySelectorAll("p, h2, h3, h4, li, blockquote");
+  for (var i = 0; i < blocks.length; i++) addBlock(blocks[i]);
+  if (!queue.length) return;
+
+  /* ---------- voice: prefer a natural English voice on the device ---------- */
+  function pickVoice() {
+    var voices = synth.getVoices ? synth.getVoices() : [];
+    if (!voices.length) return null;
+    var best = null, bestScore = -1;
+    voices.forEach(function (v) {
+      var lang = (v.lang || "").toLowerCase();
+      if (lang.indexOf("en") !== 0) return;
+      var score = 0;
+      if (lang === "en-in") score += 40;
+      else if (lang === "en-gb") score += 30;
+      else if (lang === "en-us") score += 20;
+      else score += 10;
+      var name = (v.name || "").toLowerCase();
+      if (name.indexOf("natural") >= 0) score += 8;
+      if (name.indexOf("google") >= 0) score += 6;
+      if (name.indexOf("female") >= 0) score += 2;
+      if (score > bestScore) { bestScore = score; best = v; }
+    });
+    return best;
+  }
+  if (synth.onvoiceschanged !== undefined) synth.onvoiceschanged = function () {};
+
+  /* ---------- controls ---------- */
+  var wrap = document.createElement("span");
+  wrap.className = "sg-listen-wrap";
+  wrap.style.display = "inline-flex";
+  wrap.style.gap = "8px";
+  var mainBtn = document.createElement("button");
+  mainBtn.type = "button";
+  mainBtn.className = "sg-listen";
+  var stopBtn = document.createElement("button");
+  stopBtn.type = "button";
+  stopBtn.className = "sg-listen";
+  stopBtn.innerHTML = ICONS.stop + "<span>Stop</span>";
+  stopBtn.setAttribute("aria-label", "Stop reading");
+  stopBtn.hidden = true;
+  wrap.appendChild(mainBtn);
+  wrap.appendChild(stopBtn);
+  mount.appendChild(wrap);
+
+  var state = "idle"; /* idle | speaking | paused */
+  var idx = 0;
+  var currentEl = null;
+  var stopping = false;
+  var nudgeTimer = null;
+
+  function setMain(icon, label, aria) {
+    mainBtn.innerHTML = ICONS[icon] + "<span>" + label + "</span>";
+    mainBtn.setAttribute("aria-label", aria);
+  }
+  function showIdle() { setMain("speaker", "Listen", "Listen to this article"); stopBtn.hidden = true; }
+  function showSpeaking() { setMain("pause", "Pause", "Pause reading"); stopBtn.hidden = false; }
+  function showPaused() { setMain("play", "Resume", "Resume reading"); stopBtn.hidden = false; }
+  showIdle();
+
+  function highlight(el) {
+    if (currentEl === el) return;
+    if (currentEl) currentEl.classList.remove("sg-reading");
+    currentEl = el || null;
+    if (currentEl) {
+      currentEl.classList.add("sg-reading");
+      var r = currentEl.getBoundingClientRect();
+      if (r.top < 0 || r.bottom > window.innerHeight) {
+        currentEl.scrollIntoView({ behavior: "smooth", block: "center" });
+      }
+    }
+  }
+  function clearHighlight() {
+    if (currentEl) currentEl.classList.remove("sg-reading");
+    currentEl = null;
+  }
+  function startNudge() {
+    stopNudge();
+    nudgeTimer = window.setInterval(function () {
+      if (state === "speaking" && synth.speaking && !synth.paused) {
+        try { synth.resume(); } catch (e) {}
+      }
+    }, 10000);
+  }
+  function stopNudge() {
+    if (nudgeTimer) { window.clearInterval(nudgeTimer); nudgeTimer = null; }
+  }
+  function finish() {
+    state = "idle";
+    idx = 0;
+    stopNudge();
+    clearHighlight();
+    showIdle();
+  }
+  function speakNext() {
+    if (stopping) return;
+    if (idx >= queue.length) { finish(); return; }
+    var item = queue[idx];
+    highlight(item.el);
+    var u = new SpeechSynthesisUtterance(item.text);
+    var v = pickVoice();
+    if (v) { u.voice = v; u.lang = v.lang; }
+    u.rate = 1;
+    u.onend = function () {
+      if (stopping) return;
+      idx++;
+      if (state === "speaking") speakNext();
+    };
+    u.onerror = function (ev) {
+      if (stopping) return;
+      if (ev && (ev.error === "canceled" || ev.error === "interrupted")) return;
+      idx++;
+      if (state === "speaking") speakNext();
+    };
+    synth.speak(u);
+  }
+  function start() {
+    stopping = false;
+    synth.cancel();
+    idx = 0;
+    state = "speaking";
+    showSpeaking();
+    startNudge();
+    window.setTimeout(speakNext, 60);
+  }
+  function stopAll() {
+    stopping = true;
+    state = "idle";
+    stopNudge();
+    synth.cancel();
+    clearHighlight();
+    idx = 0;
+    showIdle();
+    window.setTimeout(function () { stopping = false; }, 120);
+  }
+  mainBtn.addEventListener("click", function () {
+    if (state === "idle") { start(); return; }
+    if (state === "speaking") {
+      state = "paused";
+      try { synth.pause(); } catch (e) {}
+      stopNudge();
+      showPaused();
+      return;
+    }
+    if (state === "paused") {
+      state = "speaking";
+      showSpeaking();
+      startNudge();
+      try { synth.resume(); } catch (e) {}
+    }
+  });
+  stopBtn.addEventListener("click", stopAll);
+  window.addEventListener("beforeunload", function () {
+    try { synth.cancel(); } catch (e) {}
+  });
+})();
