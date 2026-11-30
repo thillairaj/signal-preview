@@ -99,7 +99,7 @@
     });
     return best;
   }
-  if (synth.onvoiceschanged !== undefined) synth.onvoiceschanged = function () {};
+
 
   /* ---------- controls ---------- */
   var wrap = document.createElement("span");
@@ -185,6 +185,9 @@
     u.onerror = function (ev) {
       if (stopping) return;
       if (ev && (ev.error === "canceled" || ev.error === "interrupted")) return;
+      /* No usable voice on this device or browser: stop cleanly instead of
+         racing through the whole queue in silence. */
+      if (ev && (ev.error === "synthesis-unavailable" || ev.error === "voice-unavailable" || ev.error === "language-unavailable")) { finish(); return; }
       idx++;
       if (state === "speaking") speakNext();
     };
@@ -192,12 +195,14 @@
   }
   function start() {
     stopping = false;
-    synth.cancel();
+    try { synth.cancel(); } catch (e) {}
     idx = 0;
     state = "speaking";
     showSpeaking();
     startNudge();
-    window.setTimeout(speakNext, 60);
+    /* Speak synchronously inside the tap handler: some mobile browsers
+       only allow speech that starts within the user gesture. */
+    speakNext();
   }
   function stopAll() {
     stopping = true;
