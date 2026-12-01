@@ -88,15 +88,15 @@
     var name = (v.name || "").toLowerCase();
     var lang = (v.lang || "").toLowerCase().replace(/_/g, "-");
     var score = 0;
-    if (name.indexOf("google uk english female") >= 0) score += 100;
-    else if (name.indexOf("google us english") >= 0) score += 95;
-    else if (name.indexOf("google") >= 0) score += 80;
-    if (name.indexOf("natural") >= 0) score += 60;
-    if (name.indexOf("neural") >= 0) score += 55;
-    if (lang === "en-gb") score += 30;
-    else if (lang === "en-us") score += 25;
-    else if (lang === "en-in") score += 15;
-    else if (lang.indexOf("en") === 0) score += 10;
+    if (name.indexOf("google us english") >= 0) score += 100;
+    else if (name.indexOf("google uk english") >= 0) score += 70;
+    else if (name.indexOf("google") >= 0) score += 40;
+    if (name.indexOf("natural") >= 0) score += 55;
+    if (name.indexOf("neural") >= 0) score += 50;
+    if (lang === "en-us") score += 60;
+    else if (lang === "en-gb") score += 25;
+    else if (lang === "en-in") score += 10;
+    else if (lang.indexOf("en") === 0) score += 8;
     if (name.indexOf("female") >= 0) score += 3;
     if (v.default) score += 1;
     return score;
@@ -214,7 +214,9 @@
     var u = new SpeechSynthesisUtterance(item.text);
     var v = pickVoice();
     if (v) { u.voice = v; u.lang = v.lang; }
-    u.rate = 1;
+    else { u.lang = "en-US"; }
+    /* A touch slower than normal speech: calmer, more measured delivery. */
+    u.rate = 0.95;
     u.onend = function () {
       if (stopping) return;
       idx++;
