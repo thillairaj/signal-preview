@@ -35,7 +35,8 @@
     speaker: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z" fill="currentColor" stroke="none"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.4 5.6a9 9 0 0 1 0 12.8"/></svg>',
     pause: '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg>',
     play: '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>',
-    stop: '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/></svg>'
+    stop: '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/></svg>',
+    voice: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 3l3 3-3 3"/><path d="M20 6H9a4 4 0 0 0-4 4"/><path d="M7 21l-3-3 3-3"/><path d="M4 18h11a4 4 0 0 0 4-4"/></svg>'
   };
 
   /* ---------- build the reading queue from the article ---------- */
@@ -78,26 +79,57 @@
   for (var i = 0; i < blocks.length; i++) addBlock(blocks[i]);
   if (!queue.length) return;
 
-  /* ---------- voice: prefer a natural English voice on the device ---------- */
-  function pickVoice() {
+  /* ---------- voice: the best sounding English voice on the device wins by
+     default. The Voice button cycles the English voices the device offers;
+     the choice is remembered on this device. ---------- */
+  var VOICE_KEY = "signal_listen_voice";
+  function voiceKey(v) { return (v.name || "") + "|" + (v.lang || ""); }
+  function voiceScore(v) {
+    var name = (v.name || "").toLowerCase();
+    var lang = (v.lang || "").toLowerCase().replace(/_/g, "-");
+    var score = 0;
+    if (name.indexOf("google uk english female") >= 0) score += 100;
+    else if (name.indexOf("google us english") >= 0) score += 95;
+    else if (name.indexOf("google") >= 0) score += 80;
+    if (name.indexOf("natural") >= 0) score += 60;
+    if (name.indexOf("neural") >= 0) score += 55;
+    if (lang === "en-gb") score += 30;
+    else if (lang === "en-us") score += 25;
+    else if (lang === "en-in") score += 15;
+    else if (lang.indexOf("en") === 0) score += 10;
+    if (name.indexOf("female") >= 0) score += 3;
+    if (v.default) score += 1;
+    return score;
+  }
+  function englishVoices() {
     var voices = synth.getVoices ? synth.getVoices() : [];
-    if (!voices.length) return null;
-    var best = null, bestScore = -1;
+    var list = [];
     voices.forEach(function (v) {
-      var lang = (v.lang || "").toLowerCase();
-      if (lang.indexOf("en") !== 0) return;
-      var score = 0;
-      if (lang === "en-in") score += 40;
-      else if (lang === "en-gb") score += 30;
-      else if (lang === "en-us") score += 20;
-      else score += 10;
-      var name = (v.name || "").toLowerCase();
-      if (name.indexOf("natural") >= 0) score += 8;
-      if (name.indexOf("google") >= 0) score += 6;
-      if (name.indexOf("female") >= 0) score += 2;
-      if (score > bestScore) { bestScore = score; best = v; }
+      var lang = (v.lang || "").toLowerCase().replace(/_/g, "-");
+      if (lang.indexOf("en") === 0) list.push(v);
     });
-    return best;
+    list.sort(function (a, b) { return voiceScore(b) - voiceScore(a); });
+    return list;
+  }
+  function pickVoice() {
+    var list = englishVoices();
+    if (!list.length) return null;
+    var key = null;
+    try { key = window.localStorage.getItem(VOICE_KEY); } catch (e) {}
+    if (key) {
+      for (var i = 0; i < list.length; i++) {
+        if (voiceKey(list[i]) === key) return list[i];
+      }
+    }
+    return list[0];
+  }
+  function saveVoice(v) {
+    try { window.localStorage.setItem(VOICE_KEY, voiceKey(v)); } catch (e) {}
+  }
+  function shortName(v) {
+    var n = (v.name || "Voice").replace(/[-–—]/g, " ").replace(/\s+/g, " ").trim();
+    if (n.length > 26) n = n.slice(0, 26);
+    return n;
   }
 
 
@@ -115,8 +147,14 @@
   stopBtn.innerHTML = ICONS.stop + "<span>Stop</span>";
   stopBtn.setAttribute("aria-label", "Stop reading");
   stopBtn.hidden = true;
+  var voiceBtn = document.createElement("button");
+  voiceBtn.type = "button";
+  voiceBtn.className = "sg-listen";
+  voiceBtn.innerHTML = ICONS.voice + "<span>Voice</span>";
+  voiceBtn.setAttribute("aria-label", "Change the reading voice");
   wrap.appendChild(mainBtn);
   wrap.appendChild(stopBtn);
+  wrap.appendChild(voiceBtn);
   mount.appendChild(wrap);
 
   var state = "idle"; /* idle | speaking | paused */
@@ -231,6 +269,45 @@
     }
   });
   stopBtn.addEventListener("click", stopAll);
+  var voiceFlash = null;
+  function flashVoiceName(v) {
+    var span = voiceBtn.querySelector("span");
+    if (!span) return;
+    span.textContent = shortName(v);
+    if (voiceFlash) window.clearTimeout(voiceFlash);
+    voiceFlash = window.setTimeout(function () { span.textContent = "Voice"; }, 2600);
+  }
+  function restartCurrent() {
+    var at = idx;
+    stopping = true;
+    try { synth.cancel(); } catch (e) {}
+    window.setTimeout(function () {
+      stopping = false;
+      if (state === "speaking" || state === "paused") {
+        state = "speaking";
+        showSpeaking();
+        startNudge();
+        idx = at;
+        speakNext();
+      }
+    }, 150);
+  }
+  voiceBtn.addEventListener("click", function () {
+    var list = englishVoices();
+    if (!list.length) return;
+    var cur = pickVoice();
+    var next = list[0];
+    if (cur) {
+      var at = -1;
+      for (var i = 0; i < list.length; i++) {
+        if (voiceKey(list[i]) === voiceKey(cur)) { at = i; break; }
+      }
+      next = list[(at + 1) % list.length];
+    }
+    saveVoice(next);
+    flashVoiceName(next);
+    if (state === "speaking" || state === "paused") restartCurrent();
+  });
   window.addEventListener("beforeunload", function () {
     try { synth.cancel(); } catch (e) {}
   });
