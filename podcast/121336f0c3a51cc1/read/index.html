@@ -60,7 +60,7 @@
   <span>The Signal · Podcasts</span>
   <a href="../../../#podcast">All episodes</a>
 </footer>
-<script src="../../../assets/signal-share.js?v=20261127b"></script>
+<script src="../../../assets/signal-share.js?v=20261207b"></script>
 <script>
 (function () {
   var E = { id: "121336f0c3a51cc1", title: "IBMs 520-qubit Nighthawk r3, PsiQuantum and AMDs 6.59-microsecond decoder, D-Waves 100-million-dollar CHIPS agreement", line: "Episode 5 \u00b7 16 Nov 2026", series: "Quantum Intelligence", ep: "Episode 5 \u00b7 16 Nov 2026" };
@@ -68,7 +68,7 @@
   var caption = SignalShare.podcastCaption(E.title, E.line, url);
   var spec = { title: E.title, line: E.line, link: url, caption: caption,
     tags: "#TheSignal #Podcast",
-    image: SignalShare.cardImage({ type: E.ep, tech: SignalShare.techForSeries(E.series), pill: E.series, heading: E.title, body: "Read the full episode text on The Signal.", source: E.series }, E.id + "-read.png") };
+    image: SignalShare.cardImage({ type: E.ep, tech: SignalShare.techForSeries(E.series), pill: E.series, heading: E.title, body: "Read the full episode text on The Signal.", source: E.series, cover: SignalShare.coverForSeries(E.series) }, E.id + "-read.png") };
   document.getElementById("epShare").appendChild(SignalShare.shareButton(spec));
 })();
 </script>

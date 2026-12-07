@@ -60,7 +60,7 @@
   <span>The Signal · Podcasts</span>
   <a href="../../../#podcast">All episodes</a>
 </footer>
-<script src="../../../assets/signal-share.js?v=20261127b"></script>
+<script src="../../../assets/signal-share.js?v=20261207b"></script>
 <script>
 (function () {
   var E = { id: "08a5d82dc86edf33", title: "Musk's Credit-Card Grok Shopping Push, OpenAI's Revenue Revision, Amazon\u2013Decart Acquisition Talks", line: "Episode 11 \u00b7 12 Oct 2026", series: "Daily AI Intelligence", ep: "Episode 11 \u00b7 12 Oct 2026" };
@@ -68,7 +68,7 @@
   var caption = SignalShare.podcastCaption(E.title, E.line, url);
   var spec = { title: E.title, line: E.line, link: url, caption: caption,
     tags: "#TheSignal #Podcast",
-    image: SignalShare.cardImage({ type: E.ep, tech: SignalShare.techForSeries(E.series), pill: E.series, heading: E.title, body: "Read the full episode text on The Signal.", source: E.series }, E.id + "-read.png") };
+    image: SignalShare.cardImage({ type: E.ep, tech: SignalShare.techForSeries(E.series), pill: E.series, heading: E.title, body: "Read the full episode text on The Signal.", source: E.series, cover: SignalShare.coverForSeries(E.series) }, E.id + "-read.png") };
   document.getElementById("epShare").appendChild(SignalShare.shareButton(spec));
 })();
 </script>

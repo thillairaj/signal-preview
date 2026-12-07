@@ -281,7 +281,7 @@ function episodeSpec(a) {
   return { title: parts.heading, line: parts.facts, link,
     caption: SignalShare.podcastCaption(parts.heading, parts.facts, link),
     tags: "#TheSignal #Podcast",
-    image: SignalShare.cardImage({ type: parts.cardType, tech: SignalShare.techForSeries(a.source), pill: a.source, heading: parts.heading, body: SignalShare.episodeBody(a.summary, a.title), source: a.source }, a.id + ".png") };
+    image: SignalShare.cardImage({ type: parts.cardType, tech: SignalShare.techForSeries(a.source), pill: a.source, heading: parts.heading, body: SignalShare.episodeBody(a.summary, a.title), source: a.source, cover: SignalShare.coverForSeries(a.source) }, a.id + ".png") };
 }
 
 function mountPodShares(eps) {

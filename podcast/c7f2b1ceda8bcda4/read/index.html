@@ -66,7 +66,7 @@
   <span>The Signal · Podcasts</span>
   <a href="../../../#podcast">All episodes</a>
 </footer>
-<script src="../../../assets/signal-share.js?v=20261127b"></script>
+<script src="../../../assets/signal-share.js?v=20261207b"></script>
 <script>
 (function () {
   var E = { id: "c7f2b1ceda8bcda4", title: "Riemann proof passes software checks, BAAJA clears the Senate, Muse patched after lab attack", line: "Episode 52 \u00b7 22 Nov 2026", series: "Daily AI Intelligence", ep: "Episode 52 \u00b7 22 Nov 2026" };
@@ -74,7 +74,7 @@
   var caption = SignalShare.podcastCaption(E.title, E.line, url);
   var spec = { title: E.title, line: E.line, link: url, caption: caption,
     tags: "#TheSignal #Podcast",
-    image: SignalShare.cardImage({ type: E.ep, tech: SignalShare.techForSeries(E.series), pill: E.series, heading: E.title, body: "Read the full episode text on The Signal.", source: E.series }, E.id + "-read.png") };
+    image: SignalShare.cardImage({ type: E.ep, tech: SignalShare.techForSeries(E.series), pill: E.series, heading: E.title, body: "Read the full episode text on The Signal.", source: E.series, cover: SignalShare.coverForSeries(E.series) }, E.id + "-read.png") };
   document.getElementById("epShare").appendChild(SignalShare.shareButton(spec));
 })();
 </script>

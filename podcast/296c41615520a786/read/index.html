@@ -61,7 +61,7 @@
   <span>The Signal · Podcasts</span>
   <a href="../../../#podcast">All episodes</a>
 </footer>
-<script src="../../../assets/signal-share.js?v=20261127b"></script>
+<script src="../../../assets/signal-share.js?v=20261207b"></script>
 <script>
 (function () {
   var E = { id: "296c41615520a786", title: "Quantinuum's GPU-guided fault tolerance, Riverlane's $140M error-correction round, and eight tech giants back faster post-quantum migration", line: "Episode 8 \u00b7 7 Dec 2026", series: "Quantum Intelligence", ep: "Episode 8 \u00b7 7 Dec 2026" };
@@ -69,7 +69,7 @@
   var caption = SignalShare.podcastCaption(E.title, E.line, url);
   var spec = { title: E.title, line: E.line, link: url, caption: caption,
     tags: "#TheSignal #Podcast",
-    image: SignalShare.cardImage({ type: E.ep, tech: SignalShare.techForSeries(E.series), pill: E.series, heading: E.title, body: "Read the full episode text on The Signal.", source: E.series }, E.id + "-read.png") };
+    image: SignalShare.cardImage({ type: E.ep, tech: SignalShare.techForSeries(E.series), pill: E.series, heading: E.title, body: "Read the full episode text on The Signal.", source: E.series, cover: SignalShare.coverForSeries(E.series) }, E.id + "-read.png") };
   document.getElementById("epShare").appendChild(SignalShare.shareButton(spec));
 })();
 </script>
