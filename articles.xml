@@ -5,8 +5,64 @@
     <link>https://signal.luzovi.com/#research</link>
     <description>Original research from The Signal (Research Notes): one question at a time.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 23 Nov 2026 07:00:00 +0530</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 07:00:00 +0530</lastBuildDate>
     <atom:link href="https://signal.luzovi.com/articles.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>What Is a KV Cache, and Why Is It Moving Onto SSDs?</title>
+      <link>https://signal.luzovi.com/research/2026-12-11-kv-cache-ssd/</link>
+      <guid isPermaLink="true">https://signal.luzovi.com/research/2026-12-11-kv-cache-ssd/</guid>
+      <pubDate>Fri, 11 Dec 2026 07:00:00 +0530</pubDate>
+      <description>Memory, not maths, now limits AI serving.</description>
+    </item>
+    <item>
+      <title>Did BlueQubit and RIKEN Just Measure a Quantum Advantage?</title>
+      <link>https://signal.luzovi.com/research/2026-12-09-bluequbit-riken-butterfly-effect/</link>
+      <guid isPermaLink="true">https://signal.luzovi.com/research/2026-12-09-bluequbit-riken-butterfly-effect/</guid>
+      <pubDate>Wed, 09 Dec 2026 07:00:00 +0530</pubDate>
+      <description>A butterfly effect test on Helios ran 1,000 times more efficiently, and an AI agent found the trick.</description>
+    </item>
+    <item>
+      <title>Why Did Eight Tech Giants Just Agree the Quantum Clock Is Ticking?</title>
+      <link>https://signal.luzovi.com/research/2026-12-07-quantum-clock-ticking/</link>
+      <guid isPermaLink="true">https://signal.luzovi.com/research/2026-12-07-quantum-clock-ticking/</guid>
+      <pubDate>Mon, 07 Dec 2026 07:00:00 +0530</pubDate>
+      <description>AI found a theoretical crack in the new encryption, Washington answered within a day, and the hardware keeps closing the gap.</description>
+    </item>
+    <item>
+      <title>How Do You Secure an AI Agent That Can Act?</title>
+      <link>https://signal.luzovi.com/research/2026-12-04-ai-agent-security/</link>
+      <guid isPermaLink="true">https://signal.luzovi.com/research/2026-12-04-ai-agent-security/</guid>
+      <pubDate>Fri, 04 Dec 2026 07:00:00 +0530</pubDate>
+      <description>F5 is paying about $700 million because permission is not intent.</description>
+    </item>
+    <item>
+      <title>What Changes in the EU AI Act on 2 December 2026?</title>
+      <link>https://signal.luzovi.com/research/2026-12-02-eu-ai-act-december-2/</link>
+      <guid isPermaLink="true">https://signal.luzovi.com/research/2026-12-02-eu-ai-act-december-2/</guid>
+      <pubDate>Wed, 02 Dec 2026 07:00:00 +0530</pubDate>
+      <description>Two new bans take effect, and older generative AI must start marking its output.</description>
+    </item>
+    <item>
+      <title>Why Did Gemini 4 Agents Just Redesign Quantum Algorithms?</title>
+      <link>https://signal.luzovi.com/research/2026-11-30-gemini-4-quantum-algorithms/</link>
+      <guid isPermaLink="true">https://signal.luzovi.com/research/2026-11-30-gemini-4-quantum-algorithms/</guid>
+      <pubDate>Mon, 30 Nov 2026 07:00:00 +0530</pubDate>
+      <description>AI teams proved cheaper quantum circuits in Lean, without touching a chip.</description>
+    </item>
+    <item>
+      <title>How Does Shor's Algorithm Break RSA Without Trying Every Factor?</title>
+      <link>https://signal.luzovi.com/research/2026-11-27-shors-algorithm-rsa/</link>
+      <guid isPermaLink="true">https://signal.luzovi.com/research/2026-11-27-shors-algorithm-rsa/</guid>
+      <pubDate>Fri, 27 Nov 2026 07:00:00 +0530</pubDate>
+      <description>Factoring is a clock problem, and the clock just got cheaper.</description>
+    </item>
+    <item>
+      <title>Why Does Z.ai's GLM-5.4 Run the Same Layers Twice?</title>
+      <link>https://signal.luzovi.com/research/2026-11-25-glm-5-4-loop-transformer/</link>
+      <guid isPermaLink="true">https://signal.luzovi.com/research/2026-11-25-glm-5-4-loop-transformer/</guid>
+      <pubDate>Wed, 25 Nov 2026 07:00:00 +0530</pubDate>
+      <description>A 750B model trades parameters for depth, but its headline claim still has no benchmark behind it.</description>
+    </item>
     <item>
       <title>Why Did the Frontier AI Pause Fail to Slow the Chip Boom?</title>
       <link>https://signal.luzovi.com/research/2026-11-23-frontier-ai-pause-chip-boom/</link>

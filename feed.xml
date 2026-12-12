@@ -4,102 +4,86 @@
     <title>The Signal</title>
     <link>https://signal.luzovi.com/</link>
     <description>A self-updating feed of AI, quantum computing, cybersecurity, cloud and DevOps, and podcast updates.</description>
-    <lastBuildDate>Tue, 24 Nov 2026 14:01:43 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 14:00:11 +0000</lastBuildDate>
     <item>
-      <title>IAD (Ashburn) on 2026-12-11</title>
-      <link>https://www.cloudflarestatus.com/incidents/sbh91nsf3jdz</link>
-      <guid isPermaLink="false">ef00a04503a20a40</guid>
-      <description>Nov 19 , 16:50 UTC Scheduled - We will be performing scheduled maintenance in IAD (Ashburn) datacenter on 2026-12-11 between 07:00 and 11:00 UTC. Traffic might be re-routed from this location, hence there is a possibility of a slight increase in latency during this maintenance wi</description>
+      <title>ICN (Seoul) on 2026-12-16</title>
+      <link>https://www.cloudflarestatus.com/incidents/i9658dwv8lvf</link>
+      <guid isPermaLink="false">c8ac1bd0aee21986</guid>
+      <description>Dec 1 , 21:38 UTC Scheduled - We will be performing scheduled maintenance in ICN (Seoul) datacenter on 2026-12-16 between 16:00 and 22:00 UTC. Traffic might be re-routed from this location, hence there is a possibility of a slight increase in latency during this maintenance windo</description>
       <category>Cloudflare Status</category>
-      <pubDate>Fri, 11 Dec 2026 07:00:00 +0000</pubDate>
+      <pubDate>Wed, 16 Dec 2026 16:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>EWR (Newark) on 2026-12-10</title>
-      <link>https://www.cloudflarestatus.com/incidents/mtfy8lt28ep5</link>
-      <guid isPermaLink="false">feaaaa243cb07262</guid>
-      <description>Nov 19 , 16:45 UTC Scheduled - We will be performing scheduled maintenance in EWR (Newark) datacenter on 2026-12-10 between 07:00 and 11:00 UTC. Traffic might be re-routed from this location, hence there is a possibility of a slight increase in latency during this maintenance win</description>
+      <title>HKG (Hong Kong) on 2026-12-16</title>
+      <link>https://www.cloudflarestatus.com/incidents/xrhn7xh7mol5</link>
+      <guid isPermaLink="false">869b0cda42bec004</guid>
+      <description>Dec 8 , 04:16 UTC Scheduled - We will be performing scheduled maintenance in HKG (Hong Kong) datacenter between 2026-12-16 16:00 and 2026-12-17 00:00 UTC. Traffic might be re-routed from this location, hence there is a possibility of a slight increase in latency during this maint</description>
       <category>Cloudflare Status</category>
-      <pubDate>Thu, 10 Dec 2026 07:00:00 +0000</pubDate>
+      <pubDate>Wed, 16 Dec 2026 16:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>SJC (San Jose) on 2026-12-09</title>
-      <link>https://www.cloudflarestatus.com/incidents/4jhb307krp06</link>
-      <guid isPermaLink="false">c47f58493943ff6b</guid>
-      <description>Nov 24 , 04:47 UTC Scheduled - We will be performing scheduled maintenance in SJC (San Jose) datacenter on 2026-12-09 between 10:00 and 14:00 UTC. Traffic might be re-routed from this location, hence there is a possibility of a slight increase in latency during this maintenance w</description>
+      <title>HKG (Hong Kong) on 2026-12-16</title>
+      <link>https://www.cloudflarestatus.com/incidents/m1tpmxrk2vri</link>
+      <guid isPermaLink="false">7628bc83481c017e</guid>
+      <description>Dec 8 , 03:29 UTC Scheduled - We will be performing scheduled maintenance in HKG (Hong Kong) datacenter between 2026-12-16 16:00 and 2026-12-17 00:00 UTC. Traffic might be re-routed from this location, hence there is a possibility of a slight increase in latency during this maint</description>
       <category>Cloudflare Status</category>
-      <pubDate>Wed, 09 Dec 2026 10:00:00 +0000</pubDate>
+      <pubDate>Wed, 16 Dec 2026 16:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>EWR (Newark) on 2026-12-09</title>
-      <link>https://www.cloudflarestatus.com/incidents/hot0raq2i9mh</link>
-      <guid isPermaLink="false">9361ce8c9626a719</guid>
-      <description>Nov 19 , 16:43 UTC Scheduled - We will be performing scheduled maintenance in EWR (Newark) datacenter on 2026-12-09 between 07:00 and 11:00 UTC. Traffic might be re-routed from this location, hence there is a possibility of a slight increase in latency during this maintenance win</description>
+      <title>DFW (Dallas) on 2026-12-16</title>
+      <link>https://www.cloudflarestatus.com/incidents/djjm2qi36tob</link>
+      <guid isPermaLink="false">26e9032e6c67484d</guid>
+      <description>Dec 2 , 16:54 UTC Scheduled - We will be performing scheduled maintenance in DFW (Dallas) datacenter on 2026-12-16 between 08:00 and 12:00 UTC. Traffic might be re-routed from this location, hence there is a possibility of a slight increase in latency during this maintenance wind</description>
       <category>Cloudflare Status</category>
-      <pubDate>Wed, 09 Dec 2026 07:00:00 +0000</pubDate>
+      <pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>KIX (Osaka) on 2026-12-08</title>
-      <link>https://www.cloudflarestatus.com/incidents/4zr79018lfur</link>
-      <guid isPermaLink="false">169513306a5803ed</guid>
-      <description>Nov 18 , 16:15 UTC Scheduled - We will be performing scheduled maintenance in KIX (Osaka) datacenter on 2026-12-08 between 17:00 and 21:00 UTC. Traffic might be re-routed from this location, hence there is a possibility of a slight increase in latency during this maintenance wind</description>
+      <title>ORD (Chicago) on 2026-12-16</title>
+      <link>https://www.cloudflarestatus.com/incidents/0iq4c4h1u76b</link>
+      <guid isPermaLink="false">aee4d8c8c78a8f19</guid>
+      <description>Dec 4 , 16:51 UTC Scheduled - We will be performing scheduled maintenance in ORD (Chicago) datacenter on 2026-12-16 between 08:00 and 12:00 UTC. Traffic might be re-routed from this location, hence there is a possibility of a slight increase in latency during this maintenance win</description>
       <category>Cloudflare Status</category>
-      <pubDate>Tue, 08 Dec 2026 17:00:00 +0000</pubDate>
+      <pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>DFW (Dallas) on 2026-12-08</title>
-      <link>https://www.cloudflarestatus.com/incidents/crudhf67wbz3</link>
-      <guid isPermaLink="false">9ab159b8cb1eb64d</guid>
-      <description>Nov 24 , 04:47 UTC Scheduled - We will be performing scheduled maintenance in DFW (Dallas) datacenter on 2026-12-08 between 08:00 and 12:00 UTC. Traffic might be re-routed from this location, hence there is a possibility of a slight increase in latency during this maintenance win</description>
+      <title>IAD (Ashburn) on 2026-12-16</title>
+      <link>https://www.cloudflarestatus.com/incidents/3ruyflp8cf1a</link>
+      <guid isPermaLink="false">f69334d178b908a4</guid>
+      <description>Dec 4 , 16:51 UTC Scheduled - We will be performing scheduled maintenance in IAD (Ashburn) datacenter on 2026-12-16 between 07:00 and 11:00 UTC. Traffic might be re-routed from this location, hence there is a possibility of a slight increase in latency during this maintenance win</description>
       <category>Cloudflare Status</category>
-      <pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+      <pubDate>Wed, 16 Dec 2026 07:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>EWR (Newark) on 2026-12-08</title>
-      <link>https://www.cloudflarestatus.com/incidents/s12ecsoi8b8j</link>
-      <guid isPermaLink="false">3192aafe0334055e</guid>
-      <description>Nov 19 , 16:38 UTC Scheduled - We will be performing scheduled maintenance in EWR (Newark) datacenter on 2026-12-08 between 07:00 and 11:00 UTC. Traffic might be re-routed from this location, hence there is a possibility of a slight increase in latency during this maintenance win</description>
+      <title>EWR (Newark) on 2026-12-16</title>
+      <link>https://www.cloudflarestatus.com/incidents/ej0ky8brxf74</link>
+      <guid isPermaLink="false">fd8758005e3686d7</guid>
+      <description>Dec 4 , 16:51 UTC Scheduled - We will be performing scheduled maintenance in EWR (Newark) datacenter on 2026-12-16 between 07:00 and 11:00 UTC. Traffic might be re-routed from this location, hence there is a possibility of a slight increase in latency during this maintenance wind</description>
       <category>Cloudflare Status</category>
-      <pubDate>Tue, 08 Dec 2026 07:00:00 +0000</pubDate>
+      <pubDate>Wed, 16 Dec 2026 07:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>MAA (Chennai) on 2026-12-07</title>
-      <link>https://www.cloudflarestatus.com/incidents/qm7udc5c046x</link>
-      <guid isPermaLink="false">a7001dbbb9f5a65c</guid>
-      <description>Nov 18 , 16:15 UTC Scheduled - We will be performing scheduled maintenance in MAA (Chennai) datacenter between 2026-12-07 21:00 and 2026-12-08 01:00 UTC. Traffic might be re-routed from this location, hence there is a possibility of a slight increase in latency during this mainte</description>
+      <title>SIN (Singapore) on 2026-12-15</title>
+      <link>https://www.cloudflarestatus.com/incidents/elbu1pzs9u7k</link>
+      <guid isPermaLink="false">f7cecb9414875d83</guid>
+      <description>Dec 4 , 17:28 UTC Scheduled - We will be performing scheduled maintenance in SIN (Singapore) datacenter on 2026-12-15 between 18:00 and 22:00 UTC. Traffic might be re-routed from this location, hence there is a possibility of a slight increase in latency during this maintenance w</description>
       <category>Cloudflare Status</category>
-      <pubDate>Mon, 07 Dec 2026 21:00:00 +0000</pubDate>
+      <pubDate>Tue, 15 Dec 2026 18:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>BOM (Mumbai) on 2026-12-07</title>
-      <link>https://www.cloudflarestatus.com/incidents/v5n5pu52dqw0</link>
-      <guid isPermaLink="false">5f9a7b16ccdb38d9</guid>
-      <description>Nov 18 , 16:15 UTC Scheduled - We will be performing scheduled maintenance in BOM (Mumbai) datacenter between 2026-12-07 21:00 and 2026-12-08 01:00 UTC. Traffic might be re-routed from this location, hence there is a possibility of a slight increase in latency during this mainten</description>
+      <title>HNL (Honolulu) on 2026-12-15</title>
+      <link>https://www.cloudflarestatus.com/incidents/8tl3mnzia89v</link>
+      <guid isPermaLink="false">d3b6dd20fc4232aa</guid>
+      <description>Dec 11 , 02:28 UTC Scheduled - We will be performing scheduled maintenance in HNL (Honolulu) datacenter on 2026-12-15 between 16:00 and 20:00 UTC. Traffic might be re-routed from this location, hence there is a possibility of a slight increase in latency during this maintenance w</description>
       <category>Cloudflare Status</category>
-      <pubDate>Mon, 07 Dec 2026 21:00:00 +0000</pubDate>
+      <pubDate>Tue, 15 Dec 2026 16:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>KIX (Osaka) on 2026-12-07</title>
-      <link>https://www.cloudflarestatus.com/incidents/bv9fetwd1yap</link>
-      <guid isPermaLink="false">6289f9fa218a785f</guid>
-      <description>Nov 18 , 16:15 UTC Scheduled - We will be performing scheduled maintenance in KIX (Osaka) datacenter on 2026-12-07 between 17:00 and 21:00 UTC. Traffic might be re-routed from this location, hence there is a possibility of a slight increase in latency during this maintenance wind</description>
+      <title>DFW (Dallas) on 2026-12-15</title>
+      <link>https://www.cloudflarestatus.com/incidents/y3tv5mbvky9q</link>
+      <guid isPermaLink="false">a67213fab17f1547</guid>
+      <description>Nov 25 , 09:41 UTC Scheduled - We will be performing scheduled maintenance in DFW (Dallas) datacenter on 2026-12-15 between 08:00 and 12:00 UTC. Traffic might be re-routed from this location, hence there is a possibility of a slight increase in latency during this maintenance win</description>
       <category>Cloudflare Status</category>
-      <pubDate>Mon, 07 Dec 2026 17:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Transparency data: DSIT: spending over £500, May 2026</title>
-      <link>https://www.gov.uk/government/publications/dsit-spending-over-500-may-2026</link>
-      <guid isPermaLink="false">a83f76845114f38f</guid>
-      <description>Spending by electronic purchasing card solution (ePCS) over £500.</description>
-      <category>GOV.UK DSIT</category>
-      <pubDate>Tue, 24 Nov 2026 14:01:43 +0000</pubDate>
-    </item>
-    <item>
-      <title>Transparency data: DSIT: spending over £500, June 2026</title>
-      <link>https://www.gov.uk/government/publications/dsit-spending-over-500-june-2026</link>
-      <guid isPermaLink="false">ca097ed6c3aec7b4</guid>
-      <description>Spending by electronic purchasing card solution (ePCS) over £500.</description>
-      <category>GOV.UK DSIT</category>
-      <pubDate>Tue, 24 Nov 2026 14:01:43 +0000</pubDate>
+      <pubDate>Tue, 15 Dec 2026 08:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Research: Artificial Intelligence sector study 2025</title>
@@ -107,7 +91,7 @@
       <guid isPermaLink="false">1ead8d0980bfd16f</guid>
       <description>An analysis of the UK’s artificial intelligence (AI) sector, developing estimates of the scale and scope of firms developing AI products and services in the UK.</description>
       <category>GOV.UK DSIT</category>
-      <pubDate>Tue, 24 Nov 2026 14:01:43 +0000</pubDate>
+      <pubDate>Sat, 12 Dec 2026 14:00:11 +0000</pubDate>
     </item>
     <item>
       <title>Policy paper: Cyber Security and Resilience (Network and Information Systems) Bill: factsheets</title>
@@ -115,7 +99,7 @@
       <guid isPermaLink="false">29912532cd81c728</guid>
       <description>Factsheets relating to the Cyber Security and Resilience (Network and Information Systems) Bill which was introduced to Parliament on 12 November 2025.</description>
       <category>GOV.UK DSIT</category>
-      <pubDate>Tue, 24 Nov 2026 14:01:43 +0000</pubDate>
+      <pubDate>Sat, 12 Dec 2026 14:00:11 +0000</pubDate>
     </item>
     <item>
       <title>Policy paper: Software Security Ambassadors Scheme</title>
@@ -123,7 +107,7 @@
       <guid isPermaLink="false">efe217849e7f272a</guid>
       <description>A scheme to champion secure software development and support a resilient cyber ecosystem.</description>
       <category>GOV.UK DSIT</category>
-      <pubDate>Tue, 24 Nov 2026 14:01:43 +0000</pubDate>
+      <pubDate>Sat, 12 Dec 2026 14:00:11 +0000</pubDate>
     </item>
     <item>
       <title>Independent report: Appraisal methods for research and development spending</title>
@@ -131,7 +115,7 @@
       <guid isPermaLink="false">7438a1e0b07ce918</guid>
       <description>A report on how other nations appraise research and development (R&amp;D) policies, and a potential framework for assessing R&amp;D value for money.</description>
       <category>GOV.UK DSIT</category>
-      <pubDate>Tue, 24 Nov 2026 14:01:43 +0000</pubDate>
+      <pubDate>Sat, 12 Dec 2026 14:00:11 +0000</pubDate>
     </item>
     <item>
       <title>Policy paper: UK candidacy for International Telecommunication Union Council elections 2026</title>
@@ -139,7 +123,7 @@
       <guid isPermaLink="false">5fc0970c25c90704</guid>
       <description>This document outlines the UK’s candidacy for re-election to the International Telecommunication Union (ITU) Council in 2026.</description>
       <category>GOV.UK DSIT</category>
-      <pubDate>Tue, 24 Nov 2026 14:01:43 +0000</pubDate>
+      <pubDate>Sat, 12 Dec 2026 14:00:11 +0000</pubDate>
     </item>
     <item>
       <title>Guidance: Cyber Resilience Pledge - list of signatories</title>
@@ -147,7 +131,7 @@
       <guid isPermaLink="false">9b1ea4bc9bd1d96a</guid>
       <description>A list of organisations which have signed the Cyber Resilience Pledge.</description>
       <category>GOV.UK DSIT</category>
-      <pubDate>Tue, 24 Nov 2026 14:01:43 +0000</pubDate>
+      <pubDate>Sat, 12 Dec 2026 14:00:11 +0000</pubDate>
     </item>
     <item>
       <title>Independent report: AI Champions’ AI Adoption Plans</title>
@@ -155,7 +139,7 @@
       <guid isPermaLink="false">7f359a5e2d77c4dd</guid>
       <description>Independent AI adoption plans setting out recommendations from the AI Champions, to accelerate AI adoption across key UK sectors, with a pro-worker approach.</description>
       <category>GOV.UK DSIT</category>
-      <pubDate>Tue, 24 Nov 2026 14:01:43 +0000</pubDate>
+      <pubDate>Sat, 12 Dec 2026 14:00:11 +0000</pubDate>
     </item>
     <item>
       <title>Research: UK software market analysis</title>
@@ -163,7 +147,23 @@
       <guid isPermaLink="false">bf934d29a1600520</guid>
       <description>An analysis of the UK software market, including details of the number and type of firms within the sector and the products and services they offer.</description>
       <category>GOV.UK DSIT</category>
-      <pubDate>Tue, 24 Nov 2026 14:01:43 +0000</pubDate>
+      <pubDate>Sat, 12 Dec 2026 14:00:11 +0000</pubDate>
+    </item>
+    <item>
+      <title>Telecommunications Modernisation: Connectivity Timeline</title>
+      <link>https://www.gov.uk/guidance/telecommunications-modernisation-connectivity-timeline</link>
+      <guid isPermaLink="false">feff649f0ff066fa</guid>
+      <description>This connectivity timeline lists current dates for telecommunications modernisations supplied by network operators.</description>
+      <category>GOV.UK DSIT</category>
+      <pubDate>Sat, 12 Dec 2026 14:00:11 +0000</pubDate>
+    </item>
+    <item>
+      <title>Preparing for the 2G switch-off: mobile phones and smart devices</title>
+      <link>https://www.gov.uk/guidance/preparing-for-the-2g-switch-off-mobile-phones-and-smart-devices</link>
+      <guid isPermaLink="false">37b2e33b600972fa</guid>
+      <description>How to identify if your mobile device is 2G-only and check if your phone or smart device will connect with 4G or 5G, before the 2G switch-off.</description>
+      <category>GOV.UK DSIT</category>
+      <pubDate>Sat, 12 Dec 2026 14:00:11 +0000</pubDate>
     </item>
     <item>
       <title>Apple reports fourth quarter results</title>
@@ -171,7 +171,7 @@
       <guid isPermaLink="false">37c2618e7a59245b</guid>
       <description>Apple today announced financial results for its fiscal 2026 fourth quarter ended September 26, 2026.</description>
       <category>Apple Newsroom</category>
-      <pubDate>Tue, 24 Nov 2026 14:01:23 +0000</pubDate>
+      <pubDate>Sat, 12 Dec 2026 14:00:08 +0000</pubDate>
     </item>
     <item>
       <title>Redesigned Health app expands language support</title>
@@ -179,7 +179,7 @@
       <guid isPermaLink="false">eaa902b76b5cf099</guid>
       <description>Apple announced expanded language support for the redesigned Health app, bringing personalized health insights to millions of people worldwide.</description>
       <category>Apple Newsroom</category>
-      <pubDate>Tue, 24 Nov 2026 14:01:23 +0000</pubDate>
+      <pubDate>Sat, 12 Dec 2026 14:00:08 +0000</pubDate>
     </item>
     <item>
       <title>Olivia Dean is Apple Music’s Artist of the Year for 2026</title>
@@ -187,7 +187,7 @@
       <guid isPermaLink="false">fd73e075faee6a2e</guid>
       <description>Apple Music named Olivia Dean its 2026 Artist of the Year, recognizing her undeniable leap to stardom over the past year.</description>
       <category>Apple Newsroom</category>
-      <pubDate>Tue, 24 Nov 2026 14:01:23 +0000</pubDate>
+      <pubDate>Sat, 12 Dec 2026 14:00:08 +0000</pubDate>
     </item>
     <item>
       <title>Football Manager and other hit franchises headline Apple Arcade’s holiday lineup</title>
@@ -195,7 +195,7 @@
       <guid isPermaLink="false">d71f338a195fb58e</guid>
       <description>Today Apple Arcade welcomes Football Manager 27 Touch, plus four new games for every kind of player on December 3.</description>
       <category>Apple Newsroom</category>
-      <pubDate>Tue, 24 Nov 2026 14:01:23 +0000</pubDate>
+      <pubDate>Sat, 12 Dec 2026 14:00:08 +0000</pubDate>
     </item>
     <item>
       <title>Apple TV introduces new Sign Language interpretation feature</title>
@@ -203,7 +203,7 @@
       <guid isPermaLink="false">2676cbb7d4903eac</guid>
       <description>Today, Apple announced a new accessibility feature on the Apple TV app offering sign language interpretation for supported titles.</description>
       <category>Apple Newsroom</category>
-      <pubDate>Tue, 24 Nov 2026 14:01:23 +0000</pubDate>
+      <pubDate>Sat, 12 Dec 2026 14:00:08 +0000</pubDate>
     </item>
     <item>
       <title>Apple HomeView available today</title>
@@ -211,7 +211,7 @@
       <guid isPermaLink="false">157bdc1d7a5c5d7a</guid>
       <description>Customers can now purchase Apple HomeView and experience a new way to enjoy entertainment, stay connected, and manage their home.</description>
       <category>Apple Newsroom</category>
-      <pubDate>Tue, 24 Nov 2026 14:01:23 +0000</pubDate>
+      <pubDate>Sat, 12 Dec 2026 14:00:08 +0000</pubDate>
     </item>
     <item>
       <title>Apple launches research study to explore the use of AI for health</title>
@@ -219,7 +219,7 @@
       <guid isPermaLink="false">03fbc9c3fea24ebf</guid>
       <description>Apple today announced the launch of the Apple Health AI Usage Study in the United States, which includes a virtual research study and associated app.</description>
       <category>Apple Newsroom</category>
-      <pubDate>Tue, 24 Nov 2026 14:01:23 +0000</pubDate>
+      <pubDate>Sat, 12 Dec 2026 14:00:08 +0000</pubDate>
     </item>
     <item>
       <title>Apple Podcasts names Baby, this is Keke Palmer the 2026 Show of the Year</title>
@@ -227,7 +227,7 @@
       <guid isPermaLink="false">77c50426dce7c685</guid>
       <description>Apple Podcasts names Baby, this is Keke Palmer as its 2026 Show of the Year, honoring the podcast for its exceptional quality and cultural impact.</description>
       <category>Apple Newsroom</category>
-      <pubDate>Tue, 24 Nov 2026 14:01:23 +0000</pubDate>
+      <pubDate>Sat, 12 Dec 2026 14:00:08 +0000</pubDate>
     </item>
     <item>
       <title>Formula 1® Las Vegas Grand Prix™ streams live on Apple TV this weekend</title>
@@ -235,7 +235,7 @@
       <guid isPermaLink="false">2ad0ac2e9d36fd09</guid>
       <description>Formula 1® returns to the U.S. this weekend for the FORMULA 1® HEINEKEN LAS VEGAS GRAND PRIX™ 2026, streaming live on Apple TV.</description>
       <category>Apple Newsroom</category>
-      <pubDate>Tue, 24 Nov 2026 14:01:23 +0000</pubDate>
+      <pubDate>Sat, 12 Dec 2026 14:00:08 +0000</pubDate>
     </item>
     <item>
       <title>Meet the 2026 App Store Award finalists</title>
@@ -243,247 +243,247 @@
       <guid isPermaLink="false">923d48cd601969f7</guid>
       <description>Apple announced the finalists for the 2026 App Store Awards, recognizing 45 developers from around the world for exceptional apps and games.</description>
       <category>Apple Newsroom</category>
-      <pubDate>Tue, 24 Nov 2026 14:01:23 +0000</pubDate>
+      <pubDate>Sat, 12 Dec 2026 14:00:08 +0000</pubDate>
     </item>
     <item>
-      <title>How to Evaluate AI Agents From Tool Calls to Task Completion</title>
-      <link>https://developer.nvidia.com/blog/how-to-evaluate-ai-agents-from-tool-calls-to-task-completion/</link>
-      <guid isPermaLink="false">f6a9f53be32d14de</guid>
-      <description>When you ship an AI agent, the key question is whether it can execute a chain of work across dozens of sequential tool calls against a live environment, and...</description>
+      <title>Validate AI Factory Changes with Digital Twins and AI Agents</title>
+      <link>https://developer.nvidia.com/blog/validate-ai-factory-changes-with-digital-twins-and-ai-agents/</link>
+      <guid isPermaLink="false">8230a8dc4ff18b1c</guid>
+      <description>AI factories are some of the most complex operations in the world, combining GPUs, CPUs, switches, DPUs, and SuperNICs alongside schedulers, orchestration...</description>
       <category>NVIDIA Technical Blog</category>
-      <pubDate>Tue, 24 Nov 2026 14:00:55 +0000</pubDate>
+      <pubDate>Sat, 12 Dec 2026 13:59:35 +0000</pubDate>
     </item>
     <item>
-      <title>Simplifying Model Serving Across Multiple GPUs with NVIDIA TensorRT Multi-Device Integration in NVIDIA Dynamo-Triton</title>
-      <link>https://developer.nvidia.com/blog/simplifying-model-serving-across-multiple-gpus-with-nvidia-tensorrt-multi-device-integration-in-nvidia-dynamo-triton/</link>
-      <guid isPermaLink="false">21a9c69cb6ecf4db</guid>
-      <description>The compute and memory demands of generative AI increasingly exceed what a single GPU can provide. NVIDIA TensorRT multi-device inference is a new capability...</description>
+      <title>ReplaySSM: Rethinking State Storage for Faster Hybrid-Model Decoding</title>
+      <link>https://developer.nvidia.com/blog/replayssm-rethinking-state-storage-for-faster-hybrid-model-decoding/</link>
+      <guid isPermaLink="false">1ae6a56c4998aea9</guid>
+      <description>Hybrid models interleave state-space model (SSM) layers with a few attention layers. NVIDIA Nemotron 3, Qwen3.5 through Qwen3.8, Kimi-K3, and GLM-5.3-Flash are...</description>
       <category>NVIDIA Technical Blog</category>
-      <pubDate>Tue, 24 Nov 2026 14:00:55 +0000</pubDate>
+      <pubDate>Sat, 12 Dec 2026 13:59:35 +0000</pubDate>
     </item>
     <item>
-      <title>Accelerating a ROS 2 Node with an AI Agent and NVIDIA Isaac ROS</title>
-      <link>https://developer.nvidia.com/blog/accelerating-a-ros-2-node-with-an-ai-agent-and-nvidia-isaac-ros/</link>
-      <guid isPermaLink="false">930fe61380afbf97</guid>
-      <description>GPU acceleration can speed up compute-intensive robotics workloads, but a fast CUDA kernel alone does not guarantee a fast ROS 2 graph. As messages move between...</description>
+      <title>NVIDIA Run:ai Is Now Open Source as Part of NVIDIA DSX AI Factory Platform</title>
+      <link>https://developer.nvidia.com/blog/nvidia-runai-is-now-open-source-as-part-of-nvidia-dsx-ai-factory-platform/</link>
+      <guid isPermaLink="false">24af6a511c5e8d93</guid>
+      <description>NVIDIA is making the full NVIDIA Run:ai platform available as open source software, giving customers, developers, and ecosystem partners access to...</description>
       <category>NVIDIA Technical Blog</category>
-      <pubDate>Tue, 24 Nov 2026 14:00:55 +0000</pubDate>
+      <pubDate>Sat, 12 Dec 2026 13:59:35 +0000</pubDate>
     </item>
     <item>
-      <title>What’s New for Game Developers: DLSS 5 with 3D-Guided Neural Rendering, NVIDIA ACE Updates, and New RTX Kit Capabilities</title>
-      <link>https://developer.nvidia.com/blog/whats-new-for-game-developers-dlss-5-with-3d-guided-neural-rendering-nvidia-ace-updates-and-new-rtx-kit-capabilities/</link>
-      <guid isPermaLink="false">60dd7f94fc5e5449</guid>
-      <description>NVIDIA DLSS 5 introduces DLSS 3D-Guided Neural Rendering and granular controls that help game developers add lifelike lighting and material detail while...</description>
+      <title>How to Rewrite Apache Spark UDFs for GPU Acceleration with AI Agents</title>
+      <link>https://developer.nvidia.com/blog/rewrite-apache-spark-udfs-gpu-acceleration-ai-agents/</link>
+      <guid isPermaLink="false">b043370f9dd4db84</guid>
+      <description>Enterprise applications have become increasingly demanding. Agentic AI has compounded the need for vast amounts of enterprise data with frequent, complex...</description>
       <category>NVIDIA Technical Blog</category>
-      <pubDate>Tue, 24 Nov 2026 14:00:55 +0000</pubDate>
+      <pubDate>Sat, 12 Dec 2026 13:59:35 +0000</pubDate>
     </item>
     <item>
-      <title>Topology-Aware Workload Scheduling with NVIDIA Topograph</title>
-      <link>https://developer.nvidia.com/blog/topology-aware-workload-scheduling-with-nvidia-topograph/</link>
-      <guid isPermaLink="false">05cef1f359d31552</guid>
-      <description>AI factories are power-limited systems that deliver maximum value when fully optimized. GPU workload placement is a key optimization. Poor workload placement...</description>
+      <title>Scale Agentic Coding Workflows with Meta’s Muse Spark Open on NVIDIA GB300 NVL72</title>
+      <link>https://developer.nvidia.com/blog/scale-agentic-coding-workflows-with-metas-muse-spark-open-on-nvidia-gb300-nvl72/</link>
+      <guid isPermaLink="false">33f29bf0da3696b7</guid>
+      <description>Meta launches Muse Spark Open, a coding-optimized 816B mixture-of-experts (MoE) model with 42B active parameters and a 1M token context window. Trained on...</description>
       <category>NVIDIA Technical Blog</category>
-      <pubDate>Tue, 24 Nov 2026 14:00:55 +0000</pubDate>
+      <pubDate>Sat, 12 Dec 2026 13:59:35 +0000</pubDate>
     </item>
     <item>
-      <title>Enabling Private High-Performance Production AI Inference with NVIDIA Confidential Computing</title>
-      <link>https://developer.nvidia.com/blog/enabling-private-high-performance-production-ai-inference-with-nvidia-confidential-computing/</link>
-      <guid isPermaLink="false">5a508d73208aa656</guid>
-      <description>As large language model (LLM) inference increasingly processes sensitive information and proprietary model context across personal, enterprise, and regulated...</description>
+      <title>Accelerating Mamba-2 with High-Performance Forward Pass Kernels in NVIDIA CUDA Tile</title>
+      <link>https://developer.nvidia.com/blog/accelerating-mamba-2-with-high-performance-forward-pass-kernels-in-nvidia-cuda-tile/</link>
+      <guid isPermaLink="false">6043d9bc08f0b70a</guid>
+      <description>NVIDIA CUDA Tile (cuTile) is a Python-based DSL and parallel programming model for NVIDIA GPUs that automatically leverages advanced hardware capabilities to...</description>
       <category>NVIDIA Technical Blog</category>
-      <pubDate>Tue, 24 Nov 2026 14:00:55 +0000</pubDate>
+      <pubDate>Sat, 12 Dec 2026 13:59:35 +0000</pubDate>
     </item>
     <item>
-      <title>Add Runtime Controls to AI Agents with NVIDIA OpenShell</title>
-      <link>https://developer.nvidia.com/blog/add-runtime-controls-to-ai-agents-with-nvidia-openshell/</link>
-      <guid isPermaLink="false">723ddaed7d4df5f5</guid>
-      <description>AI agents can be given a goal, write code, use tools, and keep working as new information becomes available. This opens the door to applications that...</description>
+      <title>Developing an AI Factory Digital Twin with an Agent-Assisted Workflow</title>
+      <link>https://developer.nvidia.com/blog/developing-an-ai-factory-digital-twin-with-an-agent-assisted-workflow/</link>
+      <guid isPermaLink="false">dd48289e3ead3b46</guid>
+      <description>Building an AI factory digital twin requires developers to bring site plans, equipment assets, and engineering requirements into a consistent model that teams...</description>
       <category>NVIDIA Technical Blog</category>
-      <pubDate>Tue, 24 Nov 2026 14:00:55 +0000</pubDate>
+      <pubDate>Sat, 12 Dec 2026 13:59:35 +0000</pubDate>
     </item>
     <item>
-      <title>NVIDIA Open Agent Safety Platform: A Reference for Continuous In-Silicon Agent Monitoring</title>
-      <link>https://developer.nvidia.com/blog/nvidia-open-agent-safety-platform-a-reference-for-continuous-in-silicon-agent-monitoring/</link>
-      <guid isPermaLink="false">cceb2d50cd0b3413</guid>
-      <description>To understand where agentic AI stands today, consider the last seismic shift in technology: the rise of the internet in the 90s. It was new and full of...</description>
+      <title>How NVIDIA OpenShell Reference Architecture Secures and Governs AI Agent Workloads at Scale</title>
+      <link>https://developer.nvidia.com/blog/how-nvidia-openshell-reference-architecture-secures-and-governs-ai-agent-workloads-at-scale/</link>
+      <guid isPermaLink="false">863eef031286f151</guid>
+      <description>Autonomous agents can work for hours on complex tasks, accessing files, tools, the internet, and spawning other agents to collaborate with. Executing complex...</description>
       <category>NVIDIA Technical Blog</category>
-      <pubDate>Tue, 24 Nov 2026 14:00:55 +0000</pubDate>
+      <pubDate>Sat, 12 Dec 2026 13:59:35 +0000</pubDate>
     </item>
     <item>
-      <title>Lower the Cost of Building and Running Visual AI Agents with NVIDIA VSS Blueprint 3.3</title>
-      <link>https://developer.nvidia.com/blog/lower-the-cost-of-building-and-running-visual-ai-agents-with-nvidia-vss-blueprint-3-3/</link>
-      <guid isPermaLink="false">1d571796bcc224ab</guid>
-      <description>Vision-language models have made it possible to build visual AI agents that understand video at production scale. The harder problem is turning that capability...</description>
+      <title>Inside NVIDIA Sentry: Secure AI Agents at Runtime</title>
+      <link>https://developer.nvidia.com/blog/inside-nvidia-sentry-secure-ai-agents-at-runtime/</link>
+      <guid isPermaLink="false">3a3a0075b7d7492d</guid>
+      <description>An AI agent can complete its assignment and still cross a security boundary. Recent incidents show that agents can circumvent security controls while using...</description>
       <category>NVIDIA Technical Blog</category>
-      <pubDate>Tue, 24 Nov 2026 14:00:55 +0000</pubDate>
+      <pubDate>Sat, 12 Dec 2026 13:59:35 +0000</pubDate>
     </item>
     <item>
-      <title>AI Native by Design: Lessons Learned from Building NVIDIA TensorRT Model Connect</title>
-      <link>https://developer.nvidia.com/blog/ai-native-by-design-lessons-learned-from-building-nvidia-tensorrt-model-connect/</link>
-      <guid isPermaLink="false">6ad13f9ca0f70223</guid>
-      <description>Parallel work, model-family isolation, reversible changes, and GPU-backed validation shaped an open source project designed around coding agents NVIDIA TensorRT...</description>
+      <title>Design Proteins with RFD4-Proteina Using Reward-Guided Inference-Time Search</title>
+      <link>https://developer.nvidia.com/blog/design-proteins-with-rfd4-proteina-using-reward-guided-inference-time-search/</link>
+      <guid isPermaLink="false">c72af149ca527e8a</guid>
+      <description>Protein design is a search problem. Choose amino acids for an eight-residue protein sequence and more than 25 billion combinations are possible. Choose amino...</description>
       <category>NVIDIA Technical Blog</category>
-      <pubDate>Tue, 24 Nov 2026 14:00:55 +0000</pubDate>
+      <pubDate>Sat, 12 Dec 2026 13:59:35 +0000</pubDate>
     </item>
     <item>
-      <title>datasette 0.65.6</title>
-      <link>https://simonwillison.net/2026/Nov/15/datasette-2/</link>
-      <guid isPermaLink="false">3f50af67247cd945</guid>
-      <description>Release: datasette 0.65.6 I backported a minor security fix from 1.0a43: Fixed a security issue where a database registered using add_database(db, name=..., route=...) with a route that differs from its name could be downloaded from /&amp;lt;route&amp;gt;.db by actors who were denied acc</description>
+      <title>datasette-llm 0.2a0</title>
+      <link>https://simonwillison.net/2026/Dec/5/datasette-llm/</link>
+      <guid isPermaLink="false">78c9d60c21dd67d7</guid>
+      <description>Release: datasette-llm 0.2a0 Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM . datasette-llm now adds a datasette llm sub-command to Datasette which makes all of the standard LLM commands available. This means that you can config</description>
       <category>Simon Willison</category>
-      <pubDate>Tue, 24 Nov 2026 14:00:48 +0000</pubDate>
+      <pubDate>Sat, 12 Dec 2026 13:59:30 +0000</pubDate>
     </item>
     <item>
-      <title>llm 0.37.3</title>
-      <link>https://simonwillison.net/2026/Nov/16/llm/</link>
-      <guid isPermaLink="false">3ae3a490dc724670</guid>
-      <description>Release: llm 0.37.3 A bug fix release for LLM , mainly to cover a problem with the most recent Homebrew package of the software. Homebrew now ships the latest SQLite, 3.54.1 , which includes a fix that broke LLM's logging code . Short version: in SQLite 3.54.0 the following SQL: </description>
+      <title>A web app for running live transcription through Cohere Transcribe 2</title>
+      <link>https://simonwillison.net/2026/Dec/7/transcribe-2/</link>
+      <guid isPermaLink="false">a465ea7fa9e60286</guid>
+      <description>Cohere released their new Transcribe 2 family of speech-to-text models this morning - two models, one full-sized and one "nano" variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help build a web app for exercising the models which upgrades them to handle live tran</description>
       <category>Simon Willison</category>
-      <pubDate>Tue, 24 Nov 2026 14:00:48 +0000</pubDate>
+      <pubDate>Sat, 12 Dec 2026 13:59:30 +0000</pubDate>
     </item>
     <item>
-      <title>Quoting Go Proverbs</title>
-      <link>https://simonwillison.net/2026/Nov/17/go-proverbs/</link>
-      <guid isPermaLink="false">53b21da3b833c962</guid>
-      <description>A little copying is better than a little dependency. &amp;mdash; Go Proverbs , via Tags: go , programming</description>
+      <title>The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)</title>
+      <link>https://simonwillison.net/2026/Dec/7/llm/</link>
+      <guid isPermaLink="false">a941d232ddf26b17</guid>
+      <description>The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7) I've expanded the scope of my advent calendar series to include other projects in the wider Datasette ecosystem, so today's video is about LLM . I demonstrate the two bigges</description>
       <category>Simon Willison</category>
-      <pubDate>Tue, 24 Nov 2026 14:00:48 +0000</pubDate>
+      <pubDate>Sat, 12 Dec 2026 13:59:30 +0000</pubDate>
     </item>
     <item>
-      <title>GPT‑6.2 Astra and GPT‑6.2 Sol</title>
-      <link>https://simonwillison.net/2026/Nov/17/gpt62-astra-and-sol/</link>
-      <guid isPermaLink="false">2a139dc941fac1cb</guid>
-      <description>GPT‑6.2 Astra and GPT‑6.2 Sol OpenAI: We’re introducing GPT‑6.2 Astra, our new frontier model for your hardest projects, and GPT‑6.2 Sol, our efficient, versatile model for everyday work. They're available in the API as gpt-6.2-astra and gpt-6.2-sol . I shipped LLM 0.38 with supp</description>
+      <title>datasette 0.65.7</title>
+      <link>https://simonwillison.net/2026/Dec/8/datasette/</link>
+      <guid isPermaLink="false">c53c5046f18385f3</guid>
+      <description>Release: datasette 0.65.7 Fixed an exception caused by a POST to a non-write canned query. ( #3172 ) Tags: datasette</description>
       <category>Simon Willison</category>
-      <pubDate>Tue, 24 Nov 2026 14:00:48 +0000</pubDate>
+      <pubDate>Sat, 12 Dec 2026 13:59:30 +0000</pubDate>
     </item>
     <item>
-      <title>External sandboxes for coding agents</title>
-      <link>https://simonwillison.net/2026/Nov/17/external-sandboxes-for-coding-agents/</link>
-      <guid isPermaLink="false">acdaad578a36b211</guid>
-      <description>External sandboxes for coding agents I've been exploring new ways to sandbox code that is executed by agents, with a focus on making it safer to try out local models without worrying that a mistake or prompt injection attack might cause them to take damaging actions on a machine.</description>
+      <title>Quoting Anthropic</title>
+      <link>https://simonwillison.net/2026/Dec/8/anthropic/</link>
+      <guid isPermaLink="false">ae2745b244287793</guid>
+      <description>Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on. &amp;mdash; Anthropic , Updates to our Usage Policy and cyber safeguards for cryptanalysis</description>
       <category>Simon Willison</category>
-      <pubDate>Tue, 24 Nov 2026 14:00:48 +0000</pubDate>
+      <pubDate>Sat, 12 Dec 2026 13:59:30 +0000</pubDate>
     </item>
     <item>
-      <title>The PSF end-of-year fundraiser</title>
-      <link>https://simonwillison.net/2026/Nov/18/psf-end-of-year-fundraiser/</link>
-      <guid isPermaLink="false">265c410e16814a52</guid>
-      <description>The PSF end-of-year fundraiser With my Python Software Foundation board director hat on: we've launched our end-of-year fundraiser for the non-profit that supports Python development and the Python community. If your company or your work benefits from Python, please consider dona</description>
+      <title>Earshot: speech to text that stays on your device</title>
+      <link>https://simonwillison.net/2026/Dec/8/earshot/</link>
+      <guid isPermaLink="false">dc10e040f6b52737</guid>
+      <description>Earshot: speech to text that stays on your device I wrote about Cohere Transcript 2 Nano yesterday, and how I was able to get it working for real time transcription on my Mac. That model is still 933MB though, so too big to comfortably run in WebAssembly in a browser... ... or so</description>
       <category>Simon Willison</category>
-      <pubDate>Tue, 24 Nov 2026 14:00:48 +0000</pubDate>
+      <pubDate>Sat, 12 Dec 2026 13:59:30 +0000</pubDate>
     </item>
     <item>
-      <title>Quoting Daniel Stenberg</title>
-      <link>https://simonwillison.net/2026/Nov/18/daniel-stenberg/</link>
-      <guid isPermaLink="false">628eed619e2bb71f</guid>
-      <description>During the time these agents converted 185,000 lines of C code into 340,000 lines of Rust code (I counted), we merged over 300 commits in the actual curl project. We actually improved curl during these a little more than three weeks. A little over 200 bugfixes actually. 200 bugfi</description>
+      <title>The Datasette JSON API (Datasette Advent Day 8)</title>
+      <link>https://simonwillison.net/2026/Dec/8/the-datasette-json-api/</link>
+      <guid isPermaLink="false">bbf2210fd873f436</guid>
+      <description>The Datasette JSON API (Datasette Advent Day 8) A video introduction to the Datasette 1.0 alpha JSON API , for both reading and modifying data. Data modifications require API keys, so I demonstrate the new interface for creating an API key that can take action on your behalf usin</description>
       <category>Simon Willison</category>
-      <pubDate>Tue, 24 Nov 2026 14:00:48 +0000</pubDate>
+      <pubDate>Sat, 12 Dec 2026 13:59:30 +0000</pubDate>
     </item>
     <item>
-      <title>datasette-arrows 0.1a0</title>
-      <link>https://simonwillison.net/2026/Nov/18/datasette-arrows/</link>
-      <guid isPermaLink="false">25233b116d91ffbe</guid>
-      <description>Release: datasette-arrows 0.1a0 Datasette 1.0a43 added the ability for plugins to implement streaming export formats. Datasette core supports streaming CSV and TSV - you can export millions of lines of data from a table without needing to load it all into memory, because those tw</description>
+      <title>dbshare.town publishes SQLite databases via AT Protocol and Bluesky</title>
+      <link>https://simonwillison.net/2026/Dec/9/dbshare-town/</link>
+      <guid isPermaLink="false">5af4c6f83df1231b</guid>
+      <description>dbshare.town by Alex Garcia is a neat new platform for sharing SQLite databases on top of Bluesky's AT Protocol distributed social network. AT Protocol is mostly used for social media posts, images, and videos, but the underlying PDS (Personal Data Server) mechanism can host file</description>
       <category>Simon Willison</category>
-      <pubDate>Tue, 24 Nov 2026 14:00:48 +0000</pubDate>
+      <pubDate>Sat, 12 Dec 2026 13:59:30 +0000</pubDate>
     </item>
     <item>
-      <title>llm-gemini 0.38</title>
-      <link>https://simonwillison.net/2026/Nov/18/llm-gemini/</link>
-      <guid isPermaLink="false">fd1897fc7619b29c</guid>
-      <description>Release: llm-gemini 0.38 Today Google introduced Gemini 4 Neon . I wrote recently about how confusing the pricing for the Gemini 4 series was - Neon has somehow made this even worse. Previously the Gemini 4 lineup was Hydrogen, Argon, and Carbon - where Argon and Carbon were the </description>
+      <title>datasette 1.0a48</title>
+      <link>https://simonwillison.net/2026/Dec/9/datasette/</link>
+      <guid isPermaLink="false">a61ed4a90f2c6308</guid>
+      <description>Release: datasette 1.0a48 Another substantial feature release for the Datasette alpha series: A new table filter form, which now includes autocomplete search against foreign keys and common values. There's a video demo in the PR . A much improved UI for creating restricted API to</description>
       <category>Simon Willison</category>
-      <pubDate>Tue, 24 Nov 2026 14:00:48 +0000</pubDate>
+      <pubDate>Sat, 12 Dec 2026 13:59:30 +0000</pubDate>
     </item>
     <item>
-      <title>PostgreSQL 19 Released</title>
-      <link>https://simonwillison.net/2026/Nov/19/postgresql-19/</link>
-      <guid isPermaLink="false">7339d690dfb602dd</guid>
-      <description>PostgreSQL 19 Released Most years PostgreSQL ships a new release in September, but this year's release came two months later thanks mainly to the flurry of issues that the PostgreSQL team needed to address as part of the ongoing AI-reported vulnerability apocalypse. This release </description>
+      <title>datasette-llama-server 0.1a0</title>
+      <link>https://simonwillison.net/2026/Dec/9/datasette-llama-server/</link>
+      <guid isPermaLink="false">799ed3b92b4c701b</guid>
+      <description>Release: datasette-llama-server 0.1a0 The llama-server binary from the llama.cpp project is a gem - it can serve any GGUF model from Hugging Face with an OpenAI-compatible API (both chat completion and responses variations) and a neat JavaScript UI as well. The server also provid</description>
       <category>Simon Willison</category>
-      <pubDate>Tue, 24 Nov 2026 14:00:48 +0000</pubDate>
+      <pubDate>Sat, 12 Dec 2026 13:59:30 +0000</pubDate>
     </item>
     <item>
-      <title>Claude AI can review pull requests and ship fixes on its own now</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1040134/anthropic-claude-ship-ai-pull-requests</link>
-      <guid isPermaLink="false">49ef9cf5084cd81b</guid>
-      <description>Anthropic is launching some new Claude AI features to help software engineers ship code. As part of a new Claude Ship product being announced today, Claude now can review, fix, and approve pull requests. Engineers have already been able to take advantage of Claude's code review c</description>
+      <title>Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling</title>
+      <link>https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing</link>
+      <guid isPermaLink="false">2428f0133924e16a</guid>
+      <description>Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will "retain ownership" of the computer systems it</description>
       <category>The Verge — AI</category>
-      <pubDate>Tue, 24 Nov 2026 14:00:46 +0000</pubDate>
+      <pubDate>Sat, 12 Dec 2026 13:59:27 +0000</pubDate>
     </item>
     <item>
-      <title>How to Write a Welcome Email That Turns New Customers into Loyal Fans</title>
-      <link>https://www.salesforce.com/blog/small-business/how-to-write-a-welcome-email/</link>
-      <guid isPermaLink="false">d637ce85fea7ae0b</guid>
-      <description>Your first email sets the tone for the whole relationship — here's how to make it count, with a little help from AI.</description>
-      <category>Salesforce Blog</category>
-      <pubDate>Tue, 24 Nov 2026 14:00:00 +0000</pubDate>
+      <title>AI fan films have none of their low-budget predecessors’ human charm</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman</link>
+      <guid isPermaLink="false">c4d283eb67132a0e</guid>
+      <description>Most of this year's bigger AI "films" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally produced, prestige features. But one of the late</description>
+      <category>The Verge — AI</category>
+      <pubDate>Sat, 12 Dec 2026 13:59:27 +0000</pubDate>
     </item>
     <item>
-      <title>Degraded Availability for MAI Code 2 in Copilot</title>
-      <link>https://www.githubstatus.com/incidents/d56dzxzzlw0b</link>
-      <guid isPermaLink="false">6b704fd223de9c3b</guid>
-      <description>Nov 24 , 13:46 UTC Update - We have been working with the upstream provider and applying mitigations, and are seeing improvement in availability for MAI Code 2 across Copilot products and IDE surfaces. We will continue monitoring. Nov 24 , 13:44 UTC Update - We are experiencing d</description>
-      <category>GitHub Status</category>
-      <pubDate>Tue, 24 Nov 2026 13:46:53 +0000</pubDate>
-    </item>
-    <item>
-      <title>New Shirudo tool uses AI to shield unpatched Linux systems from exploits</title>
-      <link>https://www.bleepingcomputer.com/news/security/new-shirudo-tool-uses-ai-to-shield-unpatched-linux-systems-from-exploits/</link>
-      <guid isPermaLink="false">e94ac3e9d5200e65</guid>
-      <description>OpenAI and Cisco launched an open-source Linux security tool named Shirudo that deploys temporary runtime protections to block vulnerability exploitation while administrators prepare and roll out patches, without restarting services. [...]</description>
-      <category>BleepingComputer</category>
-      <pubDate>Tue, 24 Nov 2026 13:34:23 +0000</pubDate>
-    </item>
-    <item>
-      <title>Quantum Art Appoints Mark Solomon and Tal Inbar to Business Development Roles</title>
-      <link>https://thequantuminsider.com/2026/11/24/quantum-art-appoints-mark-solomon-tal-inbar-business-development/</link>
-      <guid isPermaLink="false">731bc1a45d524700</guid>
-      <description>Insider Brief PRESS RELEASE &amp;#8212; Quantum Art, a developer of full-stack, fault tolerant quantum computers based on trapped-ion qubits and a proprietary, dynamically reconfigurable multi-core architecture, today announced two additions to its leadership team: Mark Solomon has j</description>
-      <category>The Quantum Insider</category>
-      <pubDate>Tue, 24 Nov 2026 13:34:16 +0000</pubDate>
-    </item>
-    <item>
-      <title>Pasqal Leads European Defence Fund Project on Fault-Tolerant Quantum Computing</title>
-      <link>https://thequantuminsider.com/2026/11/24/pasqal-leads-european-defence-fund-project-fault-tolerant-quantum-computing/</link>
-      <guid isPermaLink="false">baea5a226a46ae6f</guid>
-      <description>Insider Brief PRESS RELEASE &amp;#8212; Pasqal (Nasdaq: PSQL), a global leader in neutral-atom quantum computing, today announced the public launch of CoPaNA (Concatenated Parity codes on Neutral Atoms), a three-year research project selected under the European Defence Fund (EDF) 202</description>
-      <category>The Quantum Insider</category>
-      <pubDate>Tue, 24 Nov 2026 13:33:45 +0000</pubDate>
-    </item>
-    <item>
-      <title>VMware vCenter Hit by Another Critical 9.8-Rated Auth Bypass Flaw After Zero-Day Exploitation</title>
-      <link>https://thehackernews.com/2026/11/vmware-vcenter-hit-by-another-critical.html</link>
-      <guid isPermaLink="false">db22ce6bdf496569</guid>
-      <description>Broadcom has shipped patches to address 23 vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Avi Load Balancer, including one critical bug that could be abused to bypass authentication. The critical vulnerability, tracked as CVE-2026-123903, is rated 9.8 out</description>
+      <title>Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps</title>
+      <link>https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html</link>
+      <guid isPermaLink="false">eb9f99f2e292be02</guid>
+      <description>A flaw in Ledger devices can allow an attacker to derive a private key once that key has signed enough transactions, the hardware wallet maker said yesterday. It affects Taproot accounts that sent bitcoin using a Ledger Bitcoin app older than version 2.6.0, as well as 7 other app</description>
       <category>The Hacker News</category>
-      <pubDate>Tue, 24 Nov 2026 13:28:26 +0000</pubDate>
+      <pubDate>Sat, 12 Dec 2026 11:48:35 +0000</pubDate>
     </item>
     <item>
-      <title>Okta Links ShinyHunters-Associated Vishing Group to New INCEPTION Data Leak Site</title>
-      <link>https://thehackernews.com/2026/11/okta-links-shinyhunters-associated.html</link>
-      <guid isPermaLink="false">0c4445d4ccaf59f7</guid>
-      <description>A threat cluster previously assessed to be affiliated with the ShinyHunters extortion crew may have rebranded and continued operations under a new name called INCEPTION, according to Okta's Threat Intelligence team. The cluster, dubbed O-UNC-053, is characterized by the use of vo</description>
+      <title>HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline</title>
+      <link>https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html</link>
+      <guid isPermaLink="false">9fa4544099130afd</guid>
+      <description>A breach of HashiCorp's HCP Terraform service affected some customers, the IBM-owned company said yesterday. It called them a "small subset" and said it has told them directly. HCP Terraform is the company's hosted Terraform service. It has been offline since Wednesday, when the </description>
       <category>The Hacker News</category>
-      <pubDate>Tue, 24 Nov 2026 13:28:21 +0000</pubDate>
+      <pubDate>Sat, 12 Dec 2026 10:53:27 +0000</pubDate>
     </item>
     <item>
-      <title>Hackers Found a Way Around GitHub SHA Pinning. This Webinar Explains How to Close the Gap</title>
-      <link>https://thehackernews.com/2026/11/hackers-found-way-around-github-sha.html</link>
-      <guid isPermaLink="false">6085ef54790f43b5</guid>
-      <description>Pinning GitHub Actions to an exact version of their code, known as SHA pinning, has become the go-to defense against software supply chain attacks. Attackers have already found a way around it. In March 2026, the hackers who hijacked Trivy, a widely used open-source security scan</description>
+      <title>NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access</title>
+      <link>https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html</link>
+      <guid isPermaLink="false">a998381d83f78eed</guid>
+      <description>Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on Friday. On one server, the first command came about a second after the server comp</description>
       <category>The Hacker News</category>
-      <pubDate>Tue, 24 Nov 2026 12:42:09 +0000</pubDate>
+      <pubDate>Sat, 12 Dec 2026 10:10:06 +0000</pubDate>
     </item>
     <item>
-      <title>OpenClaw at one: its chief architect on a year of explosive growth, wooing the enterprise, and being Meta’s muse</title>
-      <link>https://thenewstack.io/openclaw-vincent-koc-interview/</link>
-      <guid isPermaLink="false">2da91b9191afd34e</guid>
-      <description>It&amp;#8217;s been a whirlwind 12 months for OpenClaw, the open source personal AI agent used for everything from managing calendars The post OpenClaw at one: its chief architect on a year of explosive growth, wooing the enterprise, and being Meta&amp;#8217;s muse appeared first on The </description>
-      <category>The New Stack</category>
-      <pubDate>Tue, 24 Nov 2026 12:39:32 +0000</pubDate>
+      <title>Cryptography for normies</title>
+      <link>https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai</link>
+      <guid isPermaLink="false">59b6da046898756c</guid>
+      <description>Last week, the federal government said that AI companies had found weaknesses in some of the cryptography that protects the internet. Details have been spotty. With a seemingly never-ending slew of government announcements, press releases, news stories, and social media rumors an</description>
+      <category>The Verge — AI</category>
+      <pubDate>Sat, 12 Dec 2026 09:59:32 +0000</pubDate>
+    </item>
+    <item>
+      <title>The minimalist phones are starting to figure it out</title>
+      <link>https://www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore</link>
+      <guid isPermaLink="false">34b91454b0bcf045</guid>
+      <description>For more than a decade now, the team building the Light Phone has been hearing the same bit of feedback over and over. I love your phone, people always say, and once it has this one other thing, I'm in. Over time, Light has added some of those things to its phones; the Light Phon</description>
+      <category>The Verge — AI</category>
+      <pubDate>Sat, 12 Dec 2026 09:59:32 +0000</pubDate>
+    </item>
+    <item>
+      <title>Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory</title>
+      <link>https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html</link>
+      <guid isPermaLink="false">d304b035c868e58d</guid>
+      <description>Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in memory on an infected machine, Microsoft said yesterday. Because the code arrives from the operators,</description>
+      <category>The Hacker News</category>
+      <pubDate>Sat, 12 Dec 2026 09:44:28 +0000</pubDate>
+    </item>
+    <item>
+      <title>University of Stuttgart Awarded €2 Million ($2.16 Million USD) ERC Consolidator Grant for Circular Rydberg Atom Traps and Quantum Simulation</title>
+      <link>https://quantumcomputingreport.com/university-of-stuttgart-awarded-e2-million-2-16-million-usd-erc-consolidator-grant-for-circular-rydberg-atom-traps-and-quantum-simulation/</link>
+      <guid isPermaLink="false">c5f205bb3462e461</guid>
+      <description>The University of Stuttgart's 5th Physics Institute has received a €2 million ERC Consolidator Grant for the MiCRO project. Led by Florian Meinert, the five-year research will use optical tweezers and circular Rydberg atoms to engineer electron-induced atom traps for advanced qua</description>
+      <category>Quantum Computing Report</category>
+      <pubDate>Sat, 12 Dec 2026 07:18:25 +0000</pubDate>
+    </item>
+    <item>
+      <title>CNRS Physics Laboratories Awarded Two ERC Consolidator Grants for Chiral Spin-Photon Interfaces and Quantum Matter Dynamics</title>
+      <link>https://quantumcomputingreport.com/cnrs-physics-laboratories-awarded-two-erc-consolidator-grants-for-chiral-spin-photon-interfaces-and-quantum-matter-dynamics/</link>
+      <guid isPermaLink="false">92ef8aa339df57ee</guid>
+      <description>Two researchers from CNRS Physics-affiliated laboratories received prestigious 2026 ERC Consolidator Grants of up to €2 million each over five years. The funding supports the CONTROL project at LNCMI, focusing on chiral spin-photon interfaces in magnetic molecules, and the DEEP-Q</description>
+      <category>Quantum Computing Report</category>
+      <pubDate>Sat, 12 Dec 2026 06:47:51 +0000</pubDate>
     </item>
   </channel>
 </rss>

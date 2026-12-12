@@ -18,7 +18,7 @@ function rng(seed){let a=seed>>>0;return()=>{a=(a+0x6D2B79F5)|0;let t=Math.imul(
 function hashStr(s){let h=2166136261;for(let i=0;i<s.length;i++){h^=s.charCodeAt(i);h=Math.imul(h,16777619)}return h>>>0}
 function sshuffle(arr,seed){const r=rng(hashStr(seed));const a=arr.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(r()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
 const shuffle=a=>{for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
-const LAUNCH=Math.floor(Date.UTC(2026,10,17)/864e5);
+const LAUNCH=Math.floor(Date.UTC(2026,10,25)/864e5);
 const TODAY=Math.floor((Date.now()+5.5*3600e3)/864e5);
 const DAYN=TODAY-LAUNCH;               // 0 on launch day
 const PUZNO=DAYN+1;
