@@ -63,7 +63,10 @@
 <script src="games.js?v=20261127h"></script>
 <!-- ss-page-share:start -->
 <script>
-(function(){function go(){if(window.SignalShare&&SignalShare.mountPageShare){SignalShare.mountPageShare(document.getElementById("ssPageMount"), {"title": "Games · The Signal", "desc": "Five daily puzzles and four learning games from The Signal. New puzzles every day at 00:00 IST.", "inside": "9 games · new puzzles daily", "link": "https://thillairaj.github.io/signal-preview/games/", "tag": "#Games", "image": {"url": "https://thillairaj.github.io/signal-preview/assets/og/home.png", "filename": "the-signal.png"}});}}if(document.readyState==="loading"){document.addEventListener("DOMContentLoaded",go);}else{go();}})();
+window.__ssGamesShareConfigs = {"games": {"title": "Games · The Signal", "desc": "Five daily puzzles and four learning games from The Signal. New puzzles every day at 00:00 IST.", "inside": "9 games · new puzzles daily", "link": "https://thillairaj.github.io/signal-preview/games/", "tag": "#Games", "image": {"url": "https://thillairaj.github.io/signal-preview/assets/og/home.png", "filename": "the-signal.png"}}, "duel": {"title": "Answer Duel", "desc": "Tap the right card", "inside": "988 terms in the pool, two players, one board", "link": "https://thillairaj.github.io/signal-preview/games/#duel", "tag": "#Games", "image": {"url": "https://thillairaj.github.io/signal-preview/assets/og/games/answer-duel.png", "filename": "answer-duel.png"}}};
+</script>
+<script>
+(function(){function go(){if(window.SignalShare&&SignalShare.mountPageShare){SignalShare.mountPageShare(document.getElementById("ssPageMount"), function(){var h=(location.hash||"").replace(/^#/","");return (h==="duel"||h==="duel-p")?window.__ssGamesShareConfigs.duel:window.__ssGamesShareConfigs.games;});}}if(document.readyState==="loading"){document.addEventListener("DOMContentLoaded",go);}else{go();}})();
 </script>
 <!-- ss-page-share:end -->
 <script src="../assets/signal-shell.js?v=20261126i" defer></script>
