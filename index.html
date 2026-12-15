@@ -31,6 +31,7 @@
 <style>a.top-tab{text-decoration:none;display:inline-flex;align-items:center}</style>
 <link rel="stylesheet" href="assets/signal-shell.css?v=20261126k">
 <link rel="stylesheet" href="assets/signal-themes.css?v=20261126t">
+<link rel="stylesheet" href="assets/home-redesign.css?v=20261215a">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -74,150 +75,435 @@
 <div class="layout">
 
   <section id="home-view" class="view-section">
-    <div class="hm-hero">
-      <div class="hm-hero-in">
-        <h2 class="hm-h1">One front door to everything <em>The Signal</em> publishes.</h2>
-            <p class="hm-lede">Six rooms — a learning space, a podcast studio, a research desk, a live wire, a daily brief and a games room, with live news running above them all. Everything moves on its own; hover or tap a box to hold it still and read.</p>
-      </div>
-      <div class="hm-ticker" aria-label="Key numbers">
-        <div class="hm-ticker-track" id="hmTickerTrack">
-          <span class="hm-tick"><b>33</b><span>learning pages</span></span>
-          <span class="hm-tick"><b>1,316</b><span>terms in the periodic tables</span></span>
-          <span class="hm-tick"><b>32</b><span>deck topics — 31 live, 1 to come</span></span>
-          <span class="hm-tick"><b>3</b><span>interactive explainers</span></span>
-          <span class="hm-tick"><b>3</b><span>podcast series</span></span>
-          <span class="hm-tick"><b>60 / 60</b><span>Tech Learning episodes published</span></span>
-          <span class="hm-tick"><b data-hm-art-count>25</b><span>research articles</span></span>
-          <span class="hm-tick"><b data-hm-wire-count>340</b><span>stories on the live wire</span></span>
-          <span class="hm-tick"><b>4 hrs</b><span>feed refresh cycle</span></span>
+    <div class="hr-hero">
+      <div class="hr-hero-in">
+        <h2 class="hr-h1">One front door to everything <em>The Signal</em> publishes.</h2>
+        <p class="hr-lede">Six rooms: a learning space, a podcast studio, a research desk, a live wire, a daily brief and a games room, with live news running above them all. Calm, searchable, and built to read at your own pace.</p>
+        <form id="hrSearchForm" class="hr-search" role="search">
+          <label class="hr-visually-hidden" for="hrSearch">Filter what is on this page</label>
+          <input id="hrSearch" type="search" autocomplete="off" placeholder="Filter what is on this page…" aria-label="Filter what is on this page">
+        </form>
+        <div class="hr-chips" role="group" aria-label="Filter by topic">
+          <button type="button" class="hr-chip is-active" data-topic="all" aria-pressed="true">All topics</button>
+          <button type="button" class="hr-chip" data-topic="AI" aria-pressed="false">AI</button>
+          <button type="button" class="hr-chip" data-topic="Quantum" aria-pressed="false">Quantum</button>
+          <button type="button" class="hr-chip" data-topic="Cloud &amp; DevOps" aria-pressed="false">Cloud &amp; DevOps</button>
+          <button type="button" class="hr-chip" data-topic="Cybersecurity" aria-pressed="false">Cybersecurity</button>
+          <button type="button" class="hr-chip" data-topic="Industry" aria-pressed="false">Industry</button>
+          <button type="button" class="hr-chip" data-topic="Policy" aria-pressed="false">Policy</button>
         </div>
+      </div>
+      <div class="hr-rooms">
+        <button type="button" class="hr-room" data-hr-goto="learn">
+          <span class="hr-room-no">01</span>
+          <span class="hr-room-body"><span class="hr-room-title">Learning Space</span><span class="hr-room-desc">Watch it, then work it: videos, decks, tables, explainers and games.</span></span>
+          <span class="hr-room-meta">33 learning pages</span>
+          <span class="hr-room-go">Enter →</span>
+        </button>
+        <button type="button" class="hr-room" data-hr-goto="podcast">
+          <span class="hr-room-no">02</span>
+          <span class="hr-room-body"><span class="hr-room-title">Podcast</span><span class="hr-room-desc">Three series, from a daily AI briefing to a weekly quantum roundup.</span></span>
+          <span class="hr-room-meta"><span data-pod-total>146</span> episodes</span>
+          <span class="hr-room-go">Listen →</span>
+        </button>
+        <button type="button" class="hr-room" data-hr-goto="research">
+          <span class="hr-room-no">03</span>
+          <span class="hr-room-body"><span class="hr-room-title">Articles</span><span class="hr-room-desc">The research desk: slower than the wire, deeper than the podcast.</span></span>
+          <span class="hr-room-meta"><span data-hm-art-count>26</span> research articles</span>
+          <span class="hr-room-go">Read →</span>
+        </button>
+        <button type="button" class="hr-room" data-hr-goto="feed">
+          <span class="hr-room-no">04</span>
+          <span class="hr-room-body"><span class="hr-room-title">RSS Wire</span><span class="hr-room-desc">The live wire: raw material for everything above.</span></span>
+          <span class="hr-room-meta"><span data-hm-wire-count>320</span> stories · 4h cycle</span>
+          <span class="hr-room-go">Open →</span>
+        </button>
+        <button type="button" class="hr-room" data-hr-goto="brief">
+          <span class="hr-room-no">05</span>
+          <span class="hr-room-body"><span class="hr-room-title">Signal Brief</span><span class="hr-room-desc">The day in technology, in our own words, every claim sourced.</span></span>
+          <span class="hr-room-meta">New edition daily · 07:00 IST</span>
+          <span class="hr-room-go">Read →</span>
+        </button>
+        <a class="hr-room" href="games/">
+          <span class="hr-room-no">06</span>
+          <span class="hr-room-body"><span class="hr-room-title">Games</span><span class="hr-room-desc">New puzzles every day, and games that make the learning stick.</span></span>
+          <span class="hr-room-meta">9 games · new puzzles daily</span>
+          <span class="hr-room-go">Play →</span>
+        </a>
       </div>
     </div>
 
-    <div class="hm-rooms">
-      <article class="hm-room">
-        <div class="hm-room-head">
-          <div class="hm-room-no">01</div>
-          <div><h3>Learning Space</h3><p class="hm-what">Watch it, then work it — videos, decks, tables and games.</p></div>
-          <button class="hm-go" type="button" data-goto="learn">Enter →</button>
+    <div class="hr-cols">
+      <section class="hr-brief" aria-labelledby="hrBriefH">
+        <div class="hr-sec-head">
+          <div>
+            <h2 class="hr-h2" id="hrBriefH">Today&rsquo;s Signal Brief</h2>
+            <p class="hr-sec-sub" id="hrBriefMeta">New edition daily at 07:00 IST</p>
+          </div>
+          <button class="hm-go" type="button" data-goto="brief">Read the full brief →</button>
         </div>
-        <div class="hm-rail" data-hm-rail>
-          <div class="hm-rview"><div class="hm-rtrack">
-            <section class="hm-ritem" data-goto="learn" data-scroll="learn-videos"><span class="hm-ghost">1</span><p class="hm-meta">Video · AI Learning Space</p><h4>Bots, assistants and the frontier, in one room</h4><p>One room for all of AI video: <b>AI bots, AI assistants and the frontier lessons from the labs</b>, thirteen tracks in all, refreshed twice a week.</p><div class="hm-chips"><span class="hm-chip gold">New · 379 lessons</span></div></section>
-            <section class="hm-ritem" data-goto="learn" data-scroll="learn-videos"><span class="hm-ghost">2</span><p class="hm-meta">Video · Quantum Learning Space</p><h4>Quantum, straight from the labs</h4><p>A video room for quantum only: <b>IBM, Google Quantum AI, Microsoft and Qiskit</b>, from first circuits to fault tolerance roadmaps, with the newest lessons leading the rail.</p><div class="hm-chips"><span class="hm-chip gold">New · 45 lessons</span></div></section>
-            <section class="hm-ritem" data-goto="learn" data-scroll="learn-videos"><span class="hm-ghost">3</span><p class="hm-meta">Video · Cloud &amp; DevOps Learning Space</p><h4>The cloud, taught properly</h4><p>A third video room: <b>cloud foundations, AWS, Azure, Google Cloud, DevOps &amp; Kubernetes, observability &amp; AIOps</b> — from the official channels and trusted trainers.</p><div class="hm-chips"><span class="hm-chip gold">New · 164 lessons</span></div></section>
-            <section class="hm-ritem" data-goto="learn" data-scroll="learn-videos"><span class="hm-ghost">4</span><p class="hm-meta">Video · Cybersecurity &amp; SOC Learning Space</p><h4>Security, from first principles to the SOC</h4><p>A fourth video room: <b>security foundations, network security, identity &amp; zero trust, SOC &amp; incident response, cloud security, threat intelligence &amp; AI security</b> — from the official channels and trusted trainers.</p><div class="hm-chips"><span class="hm-chip gold">New · 124 lessons</span></div></section>
-            
-            <section class="hm-ritem" data-goto="learn" data-scroll="learn-explainers"><span class="hm-ghost">5</span><p class="hm-meta">Explainers · Interactive Explainers</p><h4>Machines and systems, opened up part by part</h4><p>Tap through real systems one part at a time: <b>a superconducting quantum computer, how an LLM answers a prompt, and the journey of a web request</b>, each with a simple and a deeper explanation for every part, a guided journey and a short quiz.</p><div class="hm-chips"><span class="hm-chip gold">New · 3 explainers</span></div></section>
-            <section class="hm-ritem" data-goto="learn" data-scroll="learn-decks"><span class="hm-ghost">6</span><p class="hm-meta">Decks · The AI Deck, The Quantum Deck, The Cloud &amp; DevOps Deck &amp; The Cybersecurity Deck</p><h4>Four decks, eight topics each</h4><p>15 visual cards per topic. <b>Eight topics are live in the Quantum deck, eight in the AI deck, eight in the Cloud deck and seven in the Cybersecurity deck</b>; new topics unlock <b>every Wednesday</b> until all four decks are complete.</p><div class="hm-chips"><span class="hm-chip navy">31 topics live</span><span class="hm-chip">New · Wednesdays</span></div></section>
-            <section class="hm-ritem" data-goto="learn" data-scroll="learn-decks"><span class="hm-ghost">7</span><p class="hm-meta">How a deck works</p><h4>Learn → Flashcards → Quiz</h4><p><b>Learn</b> the cards to understand. <b>Flashcards</b> to test what your memory kept. <b>Quiz</b> — ten questions per topic — to test the knowledge itself.</p><div class="hm-chips"><span class="hm-chip">1 · Learn</span><span class="hm-chip">2 · Flashcards</span><span class="hm-chip">3 · Quiz</span></div></section>
-            <section class="hm-ritem" data-goto="learn" data-scroll="learn-tables"><span class="hm-ghost">8</span><p class="hm-meta">Tables · Periodic Tables</p><h4>Whole vocabularies, one picture each</h4><p><b>20 tables, 1,316 terms</b> across five families — AI, Quantum, Cloud &amp; DevOps, Cybersecurity, Founders &amp; Leadership. Click any element for the full explanation.</p><div class="hm-chips"><span class="hm-chip">20 tables</span><span class="hm-chip">1,316 terms</span></div></section>
-            <section class="hm-ritem" data-goto="learn" data-scroll="learn-games"><span class="hm-ghost">9</span><p class="hm-meta">Games · Interactive Games</p><h4>Play what you learned</h4><p>Two interactive games built from the same terms: <b>Answer Duel</b>, a card throwing duel, and <b>Target Run</b>, a bursting gallery with ten stages. Pure recollection, played for points.</p><div class="hm-chips"><span class="hm-chip gold">New · 2 games</span></div></section>
-          </div></div>
-          <div class="hm-railbar"><button class="hm-rbtn" type="button" data-hm-prev aria-label="Previous">‹</button><div class="hm-dots"></div><span class="hm-count"></span><button class="hm-rbtn" type="button" data-hm-next aria-label="Next">›</button></div>
+        <div class="hr-brief-list" id="hrBriefList">
+<!--BRIEF-LATEST-->
+<section class="hm-ritem" data-goto="brief"><span class="hm-ghost">1</span><p class="hm-meta">Signal Brief · Latest edition</p><h4>Tue, 15 Dec 2026: 12 items</h4><p>The day in technology, in our own words, every claim linked to its source. New edition daily at 07:00 IST.</p><div class="hm-chips"><span class="hm-chip navy">Daily · 07:00 IST</span><span class="hm-chip">12 items</span></div></section>
+            <section class="hm-ritem" data-goto="brief" data-brief-item="brief-2026-12-15-01"><span class="hm-ghost">2</span><p class="hm-meta">Signal Brief · AI</p><h4>Google rolls out a free Gemini agent in its app</h4><p>It puts a persistent agent that works across apps into the free tier of a mainstream assistant, which raises the bar for what rival assistants must offer without a subscription.</p><div class="hm-chips"><span class="hm-chip">Source · Google blog: Meet the new Gemini agent</span></div></section>
+            <section class="hm-ritem" data-goto="brief" data-brief-item="brief-2026-12-15-02"><span class="hm-ghost">3</span><p class="hm-meta">Signal Brief · AI</p><h4>OpenAI launches Skydive, a faster way for ChatGPT to operate a computer</h4><p>Computer use has been slow and error-prone; a large speed gain makes an agent that drives real desktop software practical for everyday work.</p><div class="hm-chips"><span class="hm-chip">Source · OpenAI: Meet Skydive</span></div></section>
+            <section class="hm-ritem" data-goto="brief" data-brief-item="brief-2026-12-15-03"><span class="hm-ghost">4</span><p class="hm-meta">Signal Brief · AI</p><h4>Tiny weight edits strip AI refusal, but a training defence still holds</h4><p>It shows refusal alone is a fragile safety layer for open-weight models, and that defences built into training can survive even when refusal is stripped.</p><div class="hm-chips"><span class="hm-chip">Source · Microsoft Research</span></div></section>
+        <!--/BRIEF-LATEST-->
         </div>
-      </article>
+      </section>
 
-      <article class="hm-room">
-        <div class="hm-room-head">
-          <div class="hm-room-no">02</div>
-          <div><h3>Podcast</h3><p class="hm-what">Three series — topics curated by a human, episodes researched, scripted and voiced automatically.</p></div>
-          <button class="hm-go" type="button" data-goto="podcast">Listen →</button>
+      <aside class="hr-wire" aria-labelledby="hrWireH">
+        <div class="hr-sec-head">
+          <div>
+            <h2 class="hr-h2" id="hrWireH">Live Wire</h2>
+            <p class="hr-sec-sub"><span data-hm-wire-count>320</span> stories · refreshed every 4 hours</p>
+          </div>
         </div>
-        <div class="hm-rail" data-hm-rail>
-          <div class="hm-rview"><div class="hm-rtrack">
-            <section class="hm-ritem" data-goto="podcast" data-series="Daily AI Intelligence"><span class="hm-ghost">1</span><p class="hm-meta">Daily · 6:30 AM IST (01:00 GMT) · ~5 min</p><h4>Daily AI Intelligence</h4><p>The day's most important AI stories, every morning, with hosts <b>Luna &amp; Bhavesh</b>. A new episode lands daily at 6:30 AM IST.</p><div class="hm-chips"><span class="hm-chip navy">Daily</span><span class="hm-chip">Since 2 Oct</span></div></section>
-            <section class="hm-ritem" data-goto="podcast" data-series="Quantum Intelligence"><span class="hm-ghost">2</span><p class="hm-meta">Mondays · 8:44 AM IST (03:14 GMT) · 5–8 min · Host: Alex</p><h4>Quantum Intelligence</h4><p>The week's top quantum stories + one concept in plain language. Episode 8: Quantinuum's GPU-guided fault tolerance, Riverlane's $140M error-correction round, eight tech giants back faster post-quantum migration. <b>Episode 9 lands Mon 14 Dec.</b></p><div class="hm-chips"><span class="hm-chip navy">Weekly</span><span class="hm-chip">Ep 8 · 7 Dec</span></div></section>
-            <section class="hm-ritem" data-goto="podcast" data-series="Technology Learnings"><span class="hm-ghost">3</span><p class="hm-meta">Mon · Wed · Fri · 7:00 AM IST (01:30 GMT)</p><h4>Tech Learning Series — 60 of 60</h4><p>A structured course in audio: <b>Cybersecurity, Infrastructure, Data Engineering</b> — 20 episodes per track, beginner to intermediate, real scenarios.</p><div class="hm-bar"><i data-hm-fill="100.0"></i></div><div class="hm-chips"><span class="hm-chip gold">Infra 20/20</span><span class="hm-chip">Cyber 20/20</span><span class="hm-chip">Data 20/20</span></div></section>
-            <section class="hm-ritem" data-goto="podcast" data-series=""><span class="hm-ghost">4</span><p class="hm-meta">How episodes are made</p><h4>Configured once, published on schedule</h4><p>Each series has a fixed format, voices and slot. The pipeline researches, scripts and voices each episode — it appears <b>on its day, at its time</b>, with nothing to press.</p><div class="hm-chips"><span class="hm-chip">Daily · 6:30 AM IST / 01:00 GMT</span><span class="hm-chip">Mon/Wed/Fri · 7:00 AM IST / 01:30 GMT</span><span class="hm-chip">Mon · 8:44 AM IST / 03:14 GMT</span></div></section>
-          </div></div>
-          <div class="hm-railbar"><button class="hm-rbtn" type="button" data-hm-prev aria-label="Previous">‹</button><div class="hm-dots"></div><span class="hm-count"></span><button class="hm-rbtn" type="button" data-hm-next aria-label="Next">›</button></div>
+        <div class="hr-wire-list">
+          <article class="hr-wire-item hm-ritem hr-filterable" data-hm-wire="0" data-topic="Cloud &amp; DevOps" data-ext="https://www.cloudflarestatus.com/incidents/owtsaao1bc35">
+            <p class="hm-meta">On the wire · Cloudflare Status</p>
+            <h4>IAD (Ashburn) on 2027-01-26</h4>
+            <p class="hr-wire-sum">Dec 4 , 10:11 UTC Scheduled - We will be performing scheduled maintenance in IAD (Ashburn) datacenter on 2027-01-26 between 07:00 and 11:00 …</p>
+            <span class="hm-chip">Source · Cloudflare Status</span>
+            <span class="hr-share-slot"></span>
+          </article>
+          <article class="hr-wire-item hm-ritem hr-filterable" data-hm-wire="1" data-topic="Cloud &amp; DevOps" data-ext="https://www.cloudflarestatus.com/incidents/mopt24kufnt3">
+            <p class="hm-meta">On the wire · Cloudflare Status</p>
+            <h4>FOR (Fortaleza) on 2026-12-18</h4>
+            <p class="hr-wire-sum">Dec 9 , 19:19 UTC Scheduled - We will be performing scheduled maintenance in FOR (Fortaleza) datacenter on 2026-12-18 between 06:00 and …</p>
+            <span class="hm-chip">Source · Cloudflare Status</span>
+            <span class="hr-share-slot"></span>
+          </article>
+          <article class="hr-wire-item hm-ritem hr-filterable" data-hm-wire="2" data-topic="Cloud &amp; DevOps" data-ext="https://www.cloudflarestatus.com/incidents/lcemr9kzmh1c">
+            <p class="hm-meta">On the wire · Cloudflare Status</p>
+            <h4>BOS (Boston) on 2026-12-17</h4>
+            <p class="hr-wire-sum">Dec 14 , 23:32 UTC Scheduled - We will be performing scheduled maintenance in BOS (Boston) datacenter on 2026-12-17 between 07:00 and 12:00 …</p>
+            <span class="hm-chip">Source · Cloudflare Status</span>
+            <span class="hr-share-slot"></span>
+          </article>
+          <article class="hr-wire-item hm-ritem hr-filterable" data-hm-wire="3" data-topic="Cloud &amp; DevOps" data-ext="https://www.cloudflarestatus.com/incidents/iewf2xecgane">
+            <p class="hm-meta">On the wire · Cloudflare Status</p>
+            <h4>SCL (Santiago) on 2026-12-17</h4>
+            <p class="hr-wire-sum">Dec 12 , 21:22 UTC Scheduled - We will be performing scheduled maintenance in SCL (Santiago) datacenter on 2026-12-17 between 06:00 and …</p>
+            <span class="hm-chip">Source · Cloudflare Status</span>
+            <span class="hr-share-slot"></span>
+          </article>
         </div>
-      </article>
-
-      <article class="hm-room">
-        <div class="hm-room-head">
-          <div class="hm-room-no">03</div>
-          <div><h3>Articles</h3><p class="hm-what">The research desk — slower than the wire, deeper than the podcast.</p></div>
-          <button class="hm-go" type="button" data-goto="research">Read →</button>
-        </div>
-        <div class="hm-rail" data-hm-rail>
-          <div class="hm-rview"><div class="hm-rtrack">
-            <section class="hm-ritem" data-goto="research"><span class="hm-ghost">1</span><p class="hm-meta">Format · Mondays</p><h4>The Deep Dive</h4><p>Monday's long read: <b>one question, examined properly</b> — 600–900 words, the evidence on the table, a conclusion you can argue with.</p><div class="hm-chips"><span class="hm-chip navy">Mon · Deep Dive</span><span class="hm-chip">600–900 words</span></div></section>
-            <section class="hm-ritem" data-goto="research"><span class="hm-ghost">2</span><p class="hm-meta">Format · Wednesdays &amp; Fridays</p><h4>The Brief</h4><p><b>200–350 words</b> on the one development that matters, and why. Short enough for coffee, sharp enough to forward.</p><div class="hm-chips"><span class="hm-chip gold">Wed · Brief</span><span class="hm-chip gold">Fri · Brief</span></div></section>
-            <section class="hm-ritem" data-hm-art="0" data-goto="research" data-art-id="2026-10-21-meta-muse-wonder"><span class="hm-ghost">3</span><p class="hm-meta">Brief · 21 Oct 2026</p><h4>Meta Ships Muse Wonder: Its First Frontier Model</h4><p>The latest from the research desk — new pieces land ~9:44 AM IST (04:14 GMT) on their days.</p><div class="hm-chips"><span class="hm-chip">Latest</span></div></section>
-            <section class="hm-ritem" data-hm-art="1" data-goto="research" data-art-id="2026-10-19-willow-magic-states"><span class="hm-ghost">4</span><p class="hm-meta">Deep Dive · 19 Oct 2026</p><h4>Did Google Just Crack Quantum's Biggest Bottleneck?</h4><p>Inside the error-correction result everyone is citing — what actually changed, and what it means for timelines.</p><div class="hm-chips"><span class="hm-chip">Deep Dive</span></div></section>
-            <section class="hm-ritem" data-hm-art="2" data-goto="research" data-art-id="2026-10-16-ai-stack-value"><span class="hm-ghost">5</span><p class="hm-meta">Deep Dive · 16 Oct 2026</p><h4>Where Does Value Accrue in the AI Stack?</h4><p>The first edition of the research desk — who captures the money as AI scales: chips, clouds, models or applications.</p><div class="hm-chips"><span class="hm-chip">Edition 01</span></div></section>
-          </div></div>
-          <div class="hm-railbar"><button class="hm-rbtn" type="button" data-hm-prev aria-label="Previous">‹</button><div class="hm-dots"></div><span class="hm-count"></span><button class="hm-rbtn" type="button" data-hm-next aria-label="Next">›</button></div>
-        </div>
-      </article>
-
-      <article class="hm-room">
-        <div class="hm-room-head">
-          <div class="hm-room-no">04</div>
-          <div><h3>RSS Feed</h3><p class="hm-what">The live wire — raw material for everything above.</p></div>
-          <button class="hm-go" type="button" data-goto="feed">Open →</button>
-        </div>
-        <div class="hm-rail" data-hm-rail>
-          <div class="hm-rview"><div class="hm-rtrack">
-            <section class="hm-ritem" data-goto="feed"><span class="hm-ghost">1</span><p class="hm-meta">The live wire</p><h4><span data-hm-wire-count>340</span> stories, refreshed every 4 hours</h4><p>A scheduled bot polls curated AI, quantum, cybersecurity and cloud &amp; DevOps sources and republishes the wire around the clock. <b>Nothing is typed by hand.</b></p><div class="hm-chips"><span class="hm-chip navy">Every 4 hours</span><span class="hm-chip"><span data-hm-wire-count>340</span> stories</span></div></section>
-            <section class="hm-ritem" data-hm-wire="0" data-ext="https://blog.google/company-news/inside-google/around-the-globe/google-asia/e-conomy-sea-report-2026/"><span class="hm-ghost">2</span><p class="hm-meta">On the wire · Google AI Blog</p><h4>Southeast Asia's digital economy to hit $368 billion</h4><p>Primary sources only: labs, journals and engineering blogs, not aggregators.</p><div class="hm-chips"><span class="hm-chip">Source · Google AI Blog</span></div></section>
-            <section class="hm-ritem" data-hm-wire="1" data-ext="https://www.theverge.com/tech/1014999/google-gemini-ai-cars-android-auto"><span class="hm-ghost">3</span><p class="hm-meta">On the wire · The Verge — AI</p><h4>Google's more personalized Gemini AI is heading to your car</h4><p>Product moves land on the wire within one refresh cycle — scan here first, then follow through to the original.</p><div class="hm-chips"><span class="hm-chip">Source · The Verge — AI</span></div></section>
-            <section class="hm-ritem" data-goto="feed"><span class="hm-ghost">4</span><p class="hm-meta">How to use the wire</p><h4>Scan → read → hear it explained</h4><p>The wire is the <b>top of the funnel</b>: stories that matter resurface — explained in the podcast, examined in the articles, taught in the decks.</p><div class="hm-chips"><span class="hm-chip">1 · Scan</span><span class="hm-chip">2 · Follow through</span><span class="hm-chip">3 · Learn it</span></div></section>
-          </div></div>
-          <div class="hm-railbar"><button class="hm-rbtn" type="button" data-hm-prev aria-label="Previous">‹</button><div class="hm-dots"></div><span class="hm-count"></span><button class="hm-rbtn" type="button" data-hm-next aria-label="Next">›</button></div>
-        </div>
-      </article>
-      <article class="hm-room">
-        <div class="hm-room-head">
-          <div class="hm-room-no">05</div>
-          <div><h3>Signal Brief</h3><p class="hm-what">The Signal's own daily brief — the day in technology, in our words, every claim sourced.</p></div>
-          <button class="hm-go" type="button" data-goto="brief">Read →</button>
-        </div>
-        <div class="hm-rail" data-hm-rail>
-          <div class="hm-rview"><div class="hm-rtrack">
-            <!--BRIEF-LATEST-->
-            <section class="hm-ritem" data-goto="brief"><span class="hm-ghost">1</span><p class="hm-meta">Signal Brief · Latest edition</p><h4>Sat, 12 Dec 2026: 12 items</h4><p>The day in technology, in our own words, every claim linked to its source. New edition daily at 07:00 IST.</p><div class="hm-chips"><span class="hm-chip navy">Daily · 07:00 IST</span><span class="hm-chip">12 items</span></div></section>
-            <section class="hm-ritem" data-goto="brief" data-brief-item="brief-2026-12-12-01"><span class="hm-ghost">2</span><p class="hm-meta">Signal Brief · AI</p><h4>OpenAI launches GPT-6.3 Astra with native audio and video understanding</h4><p>Native audio and video input plus day-long persistent runs move the frontier model from answering prompts toward carrying long, media-rich tasks end to end.</p><div class="hm-chips"><span class="hm-chip">Source · OpenAI</span></div></section>
-            <section class="hm-ritem" data-goto="brief" data-brief-item="brief-2026-12-12-02"><span class="hm-ghost">3</span><p class="hm-meta">Signal Brief · AI</p><h4>AWS details Claude Managed Agents running inside Amazon Bedrock</h4><p>Enterprises can run long-running Claude agents without building the loop, sandboxing and session plumbing themselves, while keeping tool execution inside their own AWS boundary.</p><div class="hm-chips"><span class="hm-chip">Source · AWS Machine Learning Blog</span></div></section>
-            <section class="hm-ritem" data-goto="brief" data-brief-item="brief-2026-12-12-03"><span class="hm-ghost">4</span><p class="hm-meta">Signal Brief · AI</p><h4>DeepMind models reroute power around grid bottlenecks in milliseconds</h4><p>Congestion forced costly generator adjustments worth more than $17 billion in the United States in 2025, so faster routing could use spare capacity already built into the grid.</p><div class="hm-chips"><span class="hm-chip">Source · Google DeepMind</span></div></section>
-            <!--/BRIEF-LATEST-->
-          </div></div>
-          <div class="hm-railbar"><button class="hm-rbtn" type="button" data-hm-prev aria-label="Previous">&#8249;</button><div class="hm-dots"></div><span class="hm-count"></span><button class="hm-rbtn" type="button" data-hm-next aria-label="Next">&#8250;</button></div>
-        </div>
-      </article>
-      <article class="hm-room">
-        <div class="hm-room-head">
-          <div class="hm-room-no">06</div>
-          <div><h3>Games</h3><p class="hm-what">New puzzles every day, and games that make the learning stick.</p></div>
-          <a class="hm-go" href="games/" style="text-decoration:none">Play →</a>
-        </div>
-        <div class="hm-rail" data-hm-rail>
-          <div class="hm-rview"><div class="hm-rtrack">
-            <section class="hm-ritem" data-href="games/"><span class="hm-ghost">1</span><p class="hm-meta">Daily puzzle · New at 00:00 IST</p><h4>Kings</h4><p>Place one king in every row, column and colour region, with none touching. <b>One play a day</b>, a fresh board tomorrow.</p><div class="hm-chips"><span class="hm-chip">4 min</span><span class="hm-chip navy">Once a day</span></div></section>
-            <section class="hm-ritem" data-href="games/"><span class="hm-ghost">2</span><p class="hm-meta">Daily puzzle · New at 00:00 IST</p><h4>Mini Sudoku</h4><p>Fill the 6 by 6 grid so every row, column and box holds 1 to 6. <b>Hints are always there</b>, and your score is time plus hints.</p><div class="hm-chips"><span class="hm-chip">4 min</span><span class="hm-chip navy">Once a day</span></div></section>
-            <section class="hm-ritem" data-href="games/"><span class="hm-ghost">3</span><p class="hm-meta">Daily puzzle · New at 00:00 IST</p><h4>Trail</h4><p>Draw one path through every square, in number order, around the walls.</p><div class="hm-chips"><span class="hm-chip">3 min</span><span class="hm-chip navy">Once a day</span></div></section>
-            <section class="hm-ritem" data-href="games/"><span class="hm-ghost">4</span><p class="hm-meta">Daily puzzle · New at 00:00 IST</p><h4>Fox & Penguin</h4><p>Three of each in every row and column, never three the same in a row.</p><div class="hm-chips"><span class="hm-chip">3 min</span><span class="hm-chip navy">Once a day</span></div></section>
-            <section class="hm-ritem" data-href="games/"><span class="hm-ghost">5</span><p class="hm-meta">Daily puzzle · New at 00:00 IST</p><h4>Double Up</h4><p>Merge equal numbers, use the wildcards, and finish with a single tile.</p><div class="hm-chips"><span class="hm-chip">3 min</span><span class="hm-chip navy">Once a day</span></div></section>
-            <section class="hm-ritem" data-href="games/"><span class="hm-ghost">6</span><p class="hm-meta">Learn and play · Unlimited</p><h4>Four games from the decks</h4><p><b>Guess the Group, Term Ladder, Path Words and Answer Duel.</b> Pick AI, Quantum, Cloud &amp; DevOps or Cybersecurity and play as long as you like.</p><div class="hm-chips"><span class="hm-chip navy">Unlimited</span><span class="hm-chip">2 players</span></div></section>
-          </div></div>
-          <div class="hm-railbar"><button class="hm-rbtn" type="button" data-hm-prev aria-label="Previous">&#8249;</button><div class="hm-dots"></div><span class="hm-count"></span><button class="hm-rbtn" type="button" data-hm-next aria-label="Next">&#8250;</button></div>
-        </div>
-      </article>
-
+        <button class="hm-go" type="button" data-goto="feed">Open full wire →</button>
+      </aside>
     </div>
+
+    <section class="hr-desk" aria-labelledby="hrDeskH">
+      <div class="hr-sec-head">
+        <div>
+          <h2 class="hr-h2" id="hrDeskH">Research Desk</h2>
+          <p class="hr-sec-sub">Mondays: Deep Dive, 600 to 900 words. Wednesdays and Fridays: Brief, 200 to 350 words.</p>
+        </div>
+        <button class="hm-go" type="button" data-goto="research">Read all articles →</button>
+      </div>
+      <div class="hr-desk-grid">
+        <article class="hr-art-card hm-ritem hr-filterable" data-hm-art="0" data-goto="research" data-art-id="2026-12-14-ibm-30-billion-quantum-number">
+          <p class="hm-meta">Deep Dive · 14 Dec 2026</p>
+          <h4>What Is IBM&rsquo;s $30 Billion Quantum Number Actually Worth?</h4>
+          <p class="hr-art-sum">The math behind IBM&#39;s decade-long quantum revenue projection.</p>
+          <span class="hm-chip">Latest</span>
+          <span class="hr-share-slot"></span>
+        </article>
+        <article class="hr-art-card hm-ritem hr-filterable" data-hm-art="1" data-goto="research" data-art-id="2026-12-11-kv-cache-ssd">
+          <p class="hm-meta">Brief · 11 Dec 2026</p>
+          <h4>What Is a KV Cache, and Why Is It Moving Onto SSDs?</h4>
+          <p class="hr-art-sum">Memory, not maths, now limits AI serving.</p>
+          <span class="hm-chip">Brief</span>
+          <span class="hr-share-slot"></span>
+        </article>
+      </div>
+    </section>
+
+    <section class="hr-pod" aria-labelledby="hrPodH">
+      <div class="hr-sec-head">
+        <div>
+          <h2 class="hr-h2" id="hrPodH">Podcast Studio</h2>
+          <p class="hr-sec-sub">3 series · <span data-pod-total>146</span> episodes</p>
+        </div>
+        <button class="hm-go" type="button" data-goto="podcast">All episodes →</button>
+      </div>
+      <div id="hrPodFeat" class="hr-pod-feat">
+<p class="pod-kicker">Latest episode · Daily AI Intelligence</p>
+        <h3>OpenAI&#39;s Skydive takes over your Mac, Google&#39;s free Gemini agent, and DeepSeek&#39;s open Flash upgrade</h3>
+        <p class="pod-meta">Daily AI Intelligence · Episode 75 · 15 Dec 2026 · 4:23</p>
+        <audio controls preload="none" src="https://signal-audio-proxy.raj-thillai.workers.dev/?u=https%3A%2F%2Fmuse.ai%2Fpodcasts%2Fmedia%2F1248297608376725%2F94f09345-ad4a-4981-83dd-e3206bbf5c4e%2Fep-7060496a-bceb-46c1-9af2-21d291ec1465.mp3"></audio>
+        <span class="hr-pod-feat-actions"><span class="hr-text-slot"><a class="pod-text-btn" href="podcast/2cd2ed7224ebb37d/read/">Text</a></span><span class="hr-share-slot"></span></span>
+      </div>
+      <div class="hr-pod-grid">
+        <section class="hm-ritem hr-filterable" data-goto="podcast" data-series="Quantum Intelligence">
+          <p class="hm-meta">Mondays · 08:44 IST · Host: Alex</p>
+          <h4>Quantum Intelligence</h4>
+          <p>Latest episode: IBM&#39;s $30B quantum bet, Google&#39;s first on-campus machine, Atom&#39;s $5.9B valuation</p>
+          <span class="hm-chip">Ep 9 · 14 Dec</span>
+          <span class="hr-share-slot"></span>
+        </section>
+        <section class="hm-ritem hr-filterable" data-goto="podcast" data-series="Technology Learnings">
+          <p class="hm-meta">Mon · Wed · Fri · 7:00 AM IST</p>
+          <h4>Tech Learning Series: 60 of 60</h4>
+          <p>A structured course in audio: Cybersecurity, Infrastructure, Data Engineering, 20 episodes per track, beginner to intermediate, real scenarios.</p>
+          <div class="hm-bar"><i data-hm-fill="100.0"></i></div>
+          <span class="hm-chip">Infra 20/20</span>
+          <span class="hm-chip">Cyber 20/20</span>
+          <span class="hm-chip">Data 20/20</span>
+          <span class="hr-share-slot"></span>
+        </section>
+      </div>
+    </section>
+
+    <section class="hr-learn" aria-labelledby="hrLearnH">
+      <div class="hr-sec-head">
+        <div>
+          <h2 class="hr-h2" id="hrLearnH">Learning Space: Five Doors</h2>
+          <p class="hr-sec-sub">Watch it, then work it: switch between curated videos, visual decks, interactive explainers, 1,316 periodic table terms, and daily puzzles.</p>
+        </div>
+        <span class="hr-sec-sub">33 learning pages · 1,316 terms</span>
+      </div>
+      <div class="hr-tabs" role="tablist" aria-label="Learning space doors">
+        <button type="button" role="tab" id="hr-tab-videos" aria-selected="true" aria-controls="hr-panel-videos" class="hr-tab is-active">Videos (753)</button>
+        <button type="button" role="tab" id="hr-tab-decks" aria-selected="false" aria-controls="hr-panel-decks" tabindex="-1" class="hr-tab">Decks (31 topics)</button>
+        <button type="button" role="tab" id="hr-tab-explainers" aria-selected="false" aria-controls="hr-panel-explainers" tabindex="-1" class="hr-tab">Explainers (3)</button>
+        <button type="button" role="tab" id="hr-tab-tables" aria-selected="false" aria-controls="hr-panel-tables" tabindex="-1" class="hr-tab">Periodic Tables (20)</button>
+        <button type="button" role="tab" id="hr-tab-games" aria-selected="false" aria-controls="hr-panel-games" tabindex="-1" class="hr-tab">Games (9)</button>
+      </div>
+
+      <section role="tabpanel" id="hr-panel-videos" aria-labelledby="hr-tab-videos" class="hr-panel">
+        <div class="hr-door-grid hr-door-grid-4">
+          <section class="hr-door" data-href="ai-learning-space/" data-share-title="AI Learning Space · The Signal" data-share-desc="Bots, assistants and frontier lessons in one room." data-share-inside="403 lessons across 13 tracks" data-share-link="https://signal.luzovi.com/ai-learning-space/" data-share-tag="#Learning" data-share-image="https://signal.luzovi.com/assets/og/spaces/ai.png">
+            <p class="hm-meta">Video Learning · AI</p>
+            <h3 class="hr-door-title">AI Learning Space</h3>
+            <p class="hr-door-desc">Bots, assistants and frontier lessons in one room: 403 videos across thirteen tracks, from Grok and Claude Duet to ChatGPT and Perplexity.</p>
+            <span class="hm-chip">New · 403 lessons</span>
+            <span class="hr-door-open">Open space →</span>
+            <span class="hr-share-slot"></span>
+          </section>
+          <section class="hr-door" data-href="quantum-learning-space/" data-share-title="Quantum Learning Space · The Signal" data-share-desc="Quantum, straight from the labs." data-share-inside="48 lessons across 3 levels" data-share-link="https://signal.luzovi.com/quantum-learning-space/" data-share-tag="#Learning" data-share-image="https://signal.luzovi.com/assets/og/spaces/quantum.png">
+            <p class="hm-meta">Video Learning · Quantum</p>
+            <h3 class="hr-door-title">Quantum Learning Space</h3>
+            <p class="hr-door-desc">48 lessons from IBM, Google Quantum AI, Microsoft and Qiskit: first circuits to fault tolerance roadmaps, straight from the labs.</p>
+            <span class="hm-chip">New · 48 lessons</span>
+            <span class="hr-door-open">Open space →</span>
+            <span class="hr-share-slot"></span>
+          </section>
+          <section class="hr-door" data-href="cloud-devops-learning-space/" data-share-title="Cloud &amp; DevOps Learning Space · The Signal" data-share-desc="The cloud, taught properly." data-share-inside="172 lessons across 6 tracks" data-share-link="https://signal.luzovi.com/cloud-devops-learning-space/" data-share-tag="#Learning" data-share-image="https://signal.luzovi.com/assets/og/spaces/cloud-devops.png">
+            <p class="hm-meta">Video Learning · Cloud &amp; DevOps</p>
+            <h3 class="hr-door-title">Cloud &amp; DevOps Learning Space</h3>
+            <p class="hr-door-desc">Cloud foundations, AWS, Azure, Google Cloud, DevOps and Kubernetes, and observability and AIOps, from the official channels.</p>
+            <span class="hm-chip">New · 172 lessons</span>
+            <span class="hr-door-open">Open space →</span>
+            <span class="hr-share-slot"></span>
+          </section>
+          <section class="hr-door" data-href="cybersecurity-learning-space/" data-share-title="Cybersecurity &amp; SOC Learning Space · The Signal" data-share-desc="Security, from first principles to the SOC." data-share-inside="130 lessons across 6 tracks" data-share-link="https://signal.luzovi.com/cybersecurity-learning-space/" data-share-tag="#Learning" data-share-image="https://signal.luzovi.com/assets/og/spaces/cybersecurity.png">
+            <p class="hm-meta">Video Learning · Cybersecurity &amp; SOC</p>
+            <h3 class="hr-door-title">Cybersecurity &amp; SOC Learning Space</h3>
+            <p class="hr-door-desc">Security foundations, network security, identity and zero trust, SOC and incident response, cloud security, and threat intelligence and AI security, from the official channels and trusted trainers.</p>
+            <span class="hm-chip">New · 130 lessons</span>
+            <span class="hr-door-open">Open space →</span>
+            <span class="hr-share-slot"></span>
+          </section>
+        </div>
+      </section>
+
+      <section role="tabpanel" id="hr-panel-decks" aria-labelledby="hr-tab-decks" class="hr-panel" hidden>
+        <div class="hr-door-grid hr-door-grid-4">
+          <section class="hr-door" data-href="ai-deck/" data-share-title="The AI Deck · The Signal" data-share-desc="15-card visual lessons with flashcards and quizzes." data-share-inside="15 cards a topic, 8 topics live" data-share-link="https://signal.luzovi.com/ai-deck/" data-share-tag="#Learning" data-share-image="https://signal.luzovi.com/assets/og/decks/ai.png">
+            <p class="hm-meta">Interactive Deck · 8 topics</p>
+            <h3 class="hr-door-title">The AI Deck</h3>
+            <p class="hr-door-desc">15-card visual lessons with flashcards and quizzes, 8 topics live now.</p>
+            <span class="hm-chip">8 topics live</span>
+            <span class="hr-door-open">Open deck →</span>
+            <span class="hr-share-slot"></span>
+          </section>
+          <section class="hr-door" data-href="quantum-deck/" data-share-title="The Quantum Deck · The Signal" data-share-desc="15-card visual lessons with flashcards and quizzes." data-share-inside="15 cards a topic, 8 topics live" data-share-link="https://signal.luzovi.com/quantum-deck/" data-share-tag="#Learning" data-share-image="https://signal.luzovi.com/assets/og/decks/quantum.png">
+            <p class="hm-meta">Interactive Deck · 8 topics</p>
+            <h3 class="hr-door-title">The Quantum Deck</h3>
+            <p class="hr-door-desc">15-card visual lessons with flashcards and quizzes, 8 topics live now.</p>
+            <span class="hm-chip">8 topics live</span>
+            <span class="hr-door-open">Open deck →</span>
+            <span class="hr-share-slot"></span>
+          </section>
+          <section class="hr-door" data-href="cloud-deck/" data-share-title="The Cloud &amp; DevOps Deck · The Signal" data-share-desc="15-card visual lessons with flashcards and quizzes." data-share-inside="15 cards a topic, 8 topics live" data-share-link="https://signal.luzovi.com/cloud-deck/" data-share-tag="#Learning" data-share-image="https://signal.luzovi.com/assets/og/decks/cloud.png">
+            <p class="hm-meta">Interactive Deck · 8 topics</p>
+            <h3 class="hr-door-title">The Cloud &amp; DevOps Deck</h3>
+            <p class="hr-door-desc">15-card visual lessons with flashcards and quizzes, 8 topics live now.</p>
+            <span class="hm-chip">8 topics live</span>
+            <span class="hr-door-open">Open deck →</span>
+            <span class="hr-share-slot"></span>
+          </section>
+          <section class="hr-door" data-href="cybersecurity-deck/" data-share-title="The Cybersecurity Deck · The Signal" data-share-desc="15-card visual lessons with flashcards and quizzes." data-share-inside="15 cards a topic, 7 topics live" data-share-link="https://signal.luzovi.com/cybersecurity-deck/" data-share-tag="#Learning" data-share-image="https://signal.luzovi.com/assets/og/decks/cybersecurity.png">
+            <p class="hm-meta">Interactive Deck · 8 topics</p>
+            <h3 class="hr-door-title">The Cybersecurity Deck</h3>
+            <p class="hr-door-desc">15-card visual lessons with flashcards and quizzes, 7 topics live now, 1 coming.</p>
+            <span class="hm-chip">7 topics live</span>
+            <span class="hr-door-open">Open deck →</span>
+            <span class="hr-share-slot"></span>
+          </section>
+        </div>
+        <p class="hr-panel-note">Learn → Flashcards → Quiz: ten questions per topic. New topics unlock every Wednesday until all four decks are complete.</p>
+      </section>
+
+      <section role="tabpanel" id="hr-panel-explainers" aria-labelledby="hr-tab-explainers" class="hr-panel" hidden>
+        <p class="hr-panel-note"><strong>Interactive Explainers</strong> <span class="hm-chip">New · 3 explainers</span></p>
+        <div class="hr-door-grid hr-door-grid-3">
+          <section class="hr-door" data-href="explainers/ai.html" data-share-title="AI Explainers · The Signal" data-share-desc="How an LLM answers a prompt, part by part." data-share-inside="1 interactive explainer live" data-share-link="https://signal.luzovi.com/explainers/ai.html" data-share-tag="#Learning" data-share-image="https://signal.luzovi.com/assets/og/explainers/hub-ai.png">
+            <p class="hm-meta">Interactive Explainers · AI</p>
+            <h3 class="hr-door-title">AI Explainers</h3>
+            <p class="hr-door-desc">How an LLM answers a prompt, live now, with Inside a GPU and Inside an AI training cluster to come.</p>
+            <span class="hr-door-open">Open family deck →</span>
+            <span class="hr-share-slot"></span>
+          </section>
+          <section class="hr-door" data-href="explainers/quantum.html" data-share-title="Quantum Explainers · The Signal" data-share-desc="A superconducting quantum computer, part by part." data-share-inside="1 interactive explainer live" data-share-link="https://signal.luzovi.com/explainers/quantum.html" data-share-tag="#Learning" data-share-image="https://signal.luzovi.com/assets/og/explainers/hub-quantum.png">
+            <p class="hm-meta">Interactive Explainers · Quantum</p>
+            <h3 class="hr-door-title">Quantum Explainers</h3>
+            <p class="hr-door-desc">Four topics in one family deck: the superconducting computer live now, trapped ion and neutral atom coming next, surface code to come.</p>
+            <span class="hr-door-open">Open family deck →</span>
+            <span class="hr-share-slot"></span>
+          </section>
+          <section class="hr-door" data-href="explainers/cloud-devops.html" data-share-title="Cloud &amp; DevOps Explainers · The Signal" data-share-desc="Journey of a web request, part by part." data-share-inside="1 interactive explainer live" data-share-link="https://signal.luzovi.com/explainers/cloud-devops.html" data-share-tag="#Learning" data-share-image="https://signal.luzovi.com/assets/og/explainers/hub-cloud-devops.png">
+            <p class="hm-meta">Interactive Explainers · Cloud &amp; DevOps</p>
+            <h3 class="hr-door-title">Cloud &amp; DevOps Explainers</h3>
+            <p class="hr-door-desc">Journey of a web request, live now, with Inside a cloud data centre and the Kubernetes cluster explorer to come.</p>
+            <span class="hr-door-open">Open family deck →</span>
+            <span class="hr-share-slot"></span>
+          </section>
+        </div>
+      </section>
+
+      <section role="tabpanel" id="hr-panel-tables" aria-labelledby="hr-tab-tables" class="hr-panel" hidden>
+        <div class="hr-tables-intro">
+          <h3 class="hr-door-title">Whole vocabularies, one picture each</h3>
+          <p><b>20 tables, 1,316 terms</b> across five families: AI, Quantum, Cloud and DevOps, Cybersecurity, Founders and Leadership. Click any element for the full explanation.</p>
+          <span class="hm-chip">20 tables</span>
+          <span class="hm-chip">1,316 terms</span>
+        </div>
+        <div class="hr-door-grid hr-door-grid-5">
+          <section class="hr-door" data-href="periodic-tables/#ai" data-share-title="Periodic tables · The Signal" data-share-desc="1,316 terms in 20 tables, each one explained in plain language." data-share-inside="20 tables · 1,316 terms" data-share-link="https://signal.luzovi.com/periodic-tables/" data-share-tag="#Learning" data-share-image="https://signal.luzovi.com/assets/og/home.png">
+            <p class="hm-meta">Interactive Table · 4 tables</p>
+            <h3 class="hr-door-title">AI</h3>
+            <p class="hr-door-desc">AI Keywords, Agentic AI, Agentic Tools, AI Tools for Leaders.</p>
+            <span class="hm-chip">238 terms</span>
+            <span class="hr-door-open">Open tables →</span>
+            <span class="hr-share-slot"></span>
+          </section>
+          <section class="hr-door" data-href="periodic-tables/#quantum" data-share-title="Periodic tables · The Signal" data-share-desc="1,316 terms in 20 tables, each one explained in plain language." data-share-inside="20 tables · 1,316 terms" data-share-link="https://signal.luzovi.com/periodic-tables/" data-share-tag="#Learning" data-share-image="https://signal.luzovi.com/assets/og/home.png">
+            <p class="hm-meta">Interactive Table · 4 tables</p>
+            <h3 class="hr-door-title">Quantum</h3>
+            <p class="hr-door-desc">Keywords, Algorithms, Hardware, Post-Quantum Crypto.</p>
+            <span class="hm-chip">259 terms</span>
+            <span class="hr-door-open">Open tables →</span>
+            <span class="hr-share-slot"></span>
+          </section>
+          <section class="hr-door" data-href="periodic-tables/#cloud" data-share-title="Periodic tables · The Signal" data-share-desc="1,316 terms in 20 tables, each one explained in plain language." data-share-inside="20 tables · 1,316 terms" data-share-link="https://signal.luzovi.com/periodic-tables/" data-share-tag="#Learning" data-share-image="https://signal.luzovi.com/assets/og/home.png">
+            <p class="hm-meta">Interactive Table · 4 tables</p>
+            <h3 class="hr-door-title">Cloud &amp; DevOps</h3>
+            <p class="hr-door-desc">Cloud for Leaders, AWS, Microsoft Azure, Google Cloud.</p>
+            <span class="hm-chip">250 terms</span>
+            <span class="hr-door-open">Open tables →</span>
+            <span class="hr-share-slot"></span>
+          </section>
+          <section class="hr-door" data-href="periodic-tables/#cyber" data-share-title="Periodic tables · The Signal" data-share-desc="1,316 terms in 20 tables, each one explained in plain language." data-share-inside="20 tables · 1,316 terms" data-share-link="https://signal.luzovi.com/periodic-tables/" data-share-tag="#Learning" data-share-image="https://signal.luzovi.com/assets/og/home.png">
+            <p class="hm-meta">Interactive Table · 4 tables</p>
+            <h3 class="hr-door-title">Cybersecurity</h3>
+            <p class="hr-door-desc">Security for Leaders, Threats, Frameworks, AI and Security.</p>
+            <span class="hm-chip">241 terms</span>
+            <span class="hr-door-open">Open tables →</span>
+            <span class="hr-share-slot"></span>
+          </section>
+          <section class="hr-door" data-href="periodic-tables/#founders" data-share-title="Periodic tables · The Signal" data-share-desc="1,316 terms in 20 tables, each one explained in plain language." data-share-inside="20 tables · 1,316 terms" data-share-link="https://signal.luzovi.com/periodic-tables/" data-share-tag="#Learning" data-share-image="https://signal.luzovi.com/assets/og/home.png">
+            <p class="hm-meta">Interactive Table · 4 tables</p>
+            <h3 class="hr-door-title">Founders &amp; Leadership</h3>
+            <p class="hr-door-desc">Founder Finance (154), Growth, Leadership, B2B Sales.</p>
+            <span class="hm-chip">328 terms</span>
+            <span class="hr-door-open">Open tables →</span>
+            <span class="hr-share-slot"></span>
+          </section>
+        </div>
+      </section>
+
+      <section role="tabpanel" id="hr-panel-games" aria-labelledby="hr-tab-games" class="hr-panel" hidden>
+        <div class="hr-door-grid hr-door-grid-3">
+          <section class="hr-door" data-href="games/#queens" data-share-title="Games · The Signal" data-share-desc="Five daily puzzles and four learning games from The Signal. New puzzles every day at 00:00 IST." data-share-inside="9 games · new puzzles daily" data-share-link="https://signal.luzovi.com/games/" data-share-tag="#Games" data-share-image="https://signal.luzovi.com/assets/og/home.png">
+            <p class="hm-meta">Daily puzzle · Once a day</p>
+            <h3 class="hr-door-title">Kings</h3>
+            <p class="hr-door-desc">Place one king in every row, column and colour region, with none touching.</p>
+            <span class="hr-door-open">Play game →</span>
+            <span class="hr-share-slot"></span>
+          </section>
+          <section class="hr-door" data-href="games/#sudoku" data-share-title="Games · The Signal" data-share-desc="Five daily puzzles and four learning games from The Signal. New puzzles every day at 00:00 IST." data-share-inside="9 games · new puzzles daily" data-share-link="https://signal.luzovi.com/games/" data-share-tag="#Games" data-share-image="https://signal.luzovi.com/assets/og/home.png">
+            <p class="hm-meta">Daily puzzle · Once a day</p>
+            <h3 class="hr-door-title">Mini Sudoku</h3>
+            <p class="hr-door-desc">Fill the 6 by 6 grid so every row, column and box holds 1 to 6.</p>
+            <span class="hr-door-open">Play game →</span>
+            <span class="hr-share-slot"></span>
+          </section>
+          <section class="hr-door" data-href="games/#trail" data-share-title="Games · The Signal" data-share-desc="Five daily puzzles and four learning games from The Signal. New puzzles every day at 00:00 IST." data-share-inside="9 games · new puzzles daily" data-share-link="https://signal.luzovi.com/games/" data-share-tag="#Games" data-share-image="https://signal.luzovi.com/assets/og/home.png">
+            <p class="hm-meta">Daily puzzle · Once a day</p>
+            <h3 class="hr-door-title">Trail</h3>
+            <p class="hr-door-desc">Draw one path through every square, in number order, around the walls.</p>
+            <span class="hr-door-open">Play game →</span>
+            <span class="hr-share-slot"></span>
+          </section>
+          <section class="hr-door" data-href="games/#gems" data-share-title="Games · The Signal" data-share-desc="Five daily puzzles and four learning games from The Signal. New puzzles every day at 00:00 IST." data-share-inside="9 games · new puzzles daily" data-share-link="https://signal.luzovi.com/games/" data-share-tag="#Games" data-share-image="https://signal.luzovi.com/assets/og/home.png">
+            <p class="hm-meta">Daily puzzle · Once a day</p>
+            <h3 class="hr-door-title">Fox &amp; Penguin</h3>
+            <p class="hr-door-desc">Three of each in every row and column, never three the same in a row.</p>
+            <span class="hr-door-open">Play game →</span>
+            <span class="hr-share-slot"></span>
+          </section>
+          <section class="hr-door" data-href="games/#double" data-share-title="Games · The Signal" data-share-desc="Five daily puzzles and four learning games from The Signal. New puzzles every day at 00:00 IST." data-share-inside="9 games · new puzzles daily" data-share-link="https://signal.luzovi.com/games/" data-share-tag="#Games" data-share-image="https://signal.luzovi.com/assets/og/home.png">
+            <p class="hm-meta">Daily puzzle · Once a day</p>
+            <h3 class="hr-door-title">Double Up</h3>
+            <p class="hr-door-desc">Merge equal numbers, use the wildcards, and finish with a single tile.</p>
+            <span class="hr-door-open">Play game →</span>
+            <span class="hr-share-slot"></span>
+          </section>
+          <section class="hr-door" data-href="games/#guess" data-share-title="Games · The Signal" data-share-desc="Five daily puzzles and four learning games from The Signal. New puzzles every day at 00:00 IST." data-share-inside="9 games · new puzzles daily" data-share-link="https://signal.luzovi.com/games/" data-share-tag="#Games" data-share-image="https://signal.luzovi.com/assets/og/home.png">
+            <p class="hm-meta">Learn and play · Unlimited</p>
+            <h3 class="hr-door-title">Guess the Group</h3>
+            <p class="hr-door-desc">Name what the clues share. Choose AI, Quantum, Cloud or Security.</p>
+            <span class="hr-door-open">Play game →</span>
+            <span class="hr-share-slot"></span>
+          </section>
+          <section class="hr-door" data-href="games/#ladder" data-share-title="Games · The Signal" data-share-desc="Five daily puzzles and four learning games from The Signal. New puzzles every day at 00:00 IST." data-share-inside="9 games · new puzzles daily" data-share-link="https://signal.luzovi.com/games/" data-share-tag="#Games" data-share-image="https://signal.luzovi.com/assets/og/home.png">
+            <p class="hm-meta">Learn and play · Unlimited</p>
+            <h3 class="hr-door-title">Term Ladder</h3>
+            <p class="hr-door-desc">Match the terms, then put the steps in order.</p>
+            <span class="hr-door-open">Play game →</span>
+            <span class="hr-share-slot"></span>
+          </section>
+          <section class="hr-door" data-href="games/#path" data-share-title="Games · The Signal" data-share-desc="Five daily puzzles and four learning games from The Signal. New puzzles every day at 00:00 IST." data-share-inside="9 games · new puzzles daily" data-share-link="https://signal.luzovi.com/games/" data-share-tag="#Games" data-share-image="https://signal.luzovi.com/assets/og/home.png">
+            <p class="hm-meta">Learn and play · Unlimited</p>
+            <h3 class="hr-door-title">Path Words</h3>
+            <p class="hr-door-desc">Trace the hidden terms letter by letter.</p>
+            <span class="hr-door-open">Play game →</span>
+            <span class="hr-share-slot"></span>
+          </section>
+          <section class="hr-door" data-href="games/#duel" data-share-title="Answer Duel" data-share-desc="Tap the right card" data-share-inside="988 terms in the pool, two players, one board" data-share-link="https://signal.luzovi.com/games/#duel" data-share-tag="#Games" data-share-image="https://signal.luzovi.com/assets/og/games/answer-duel.png">
+            <p class="hm-meta">Learn and play · Unlimited, 2 players</p>
+            <h3 class="hr-door-title">Answer Duel</h3>
+            <p class="hr-door-desc">Drag the right card to the question. Play solo or duel a friend.</p>
+            <span class="hr-door-open">Play game →</span>
+            <span class="hr-share-slot"></span>
+          </section>
+        </div>
+        <p class="hr-panel-note">Duel a friend: play Answer Duel against a friend on the same device. <a href="games/#duel-2p">Open Duel a friend →</a></p>
+      </section>
+    </section>
 
     <div class="hm-week">
-      <div class="hm-week-head"><h3>The week at The Signal</h3><p>It moves on its own — hover to hold a day still.</p></div>
+      <div class="hm-week-head"><h3>The week at The Signal</h3><p>It moves on its own; hover to hold a day still.</p></div>
       <div class="hm-week-mask"><div class="hm-week-track" id="hmWeekTrack">
-        <div class="hm-day"><b>MON</b><span>Videos re-curated</span><span>Research Deep Dive</span><span>Quantum Intelligence</span><span>Tech Learning episode</span></div>
+        <div class="hm-day"><b>MON</b><span>Daily AI Intelligence · 6:30 AM IST (01:00 GMT)</span><span>Videos re-curated</span><span>Research Deep Dive</span><span>Quantum Intelligence</span><span>Tech Learning episode</span></div>
         <div class="hm-day"><b>TUE</b><span>Daily AI Intelligence · 6:30 AM IST (01:00 GMT)</span><span>Wire refreshes ×6</span></div>
-        <div class="hm-day"><b>WED</b><span>New deck topics unlock</span><span>Research Brief</span><span>Tech Learning episode</span></div>
+        <div class="hm-day"><b>WED</b><span>Daily AI Intelligence · 6:30 AM IST (01:00 GMT)</span><span>New deck topics unlock</span><span>Research Brief</span><span>Tech Learning episode</span></div>
         <div class="hm-day"><b>THU</b><span>Daily AI Intelligence · 6:30 AM IST (01:00 GMT)</span><span>Wire refreshes ×6</span></div>
         <div class="hm-day"><b>FRI</b><span>Research Brief</span><span>Tech Learning episode</span><span>Daily AI Intelligence · 6:30 AM IST (01:00 GMT)</span></div>
         <div class="hm-day"><b>SAT</b><span>Daily AI Intelligence · 6:30 AM IST (01:00 GMT)</span><span>Wire refreshes ×6</span></div>
-        <div class="hm-day"><b>SUN</b><span>Daily AI Intelligence · 6:30 AM IST (01:00 GMT)</span><span>Wire refreshes ×6</span><span>A quiet day — catch up</span></div>
+        <div class="hm-day"><b>SUN</b><span>Daily AI Intelligence · 6:30 AM IST (01:00 GMT)</span><span>Wire refreshes ×6</span><span>A quiet day: catch up</span></div>
       </div></div>
     </div>
   </section>
@@ -774,9 +1060,10 @@
 <script src="assets/brief.js?v=20261212a"></script>
 <script src="assets/signal-follow.js?v=20261212a"></script>
 <script src="app.js?v=20261209a"></script>
+<script src="assets/home-redesign.js?v=20261215a"></script>
 <!-- ss-page-share:start -->
 <script>
-window.__ssHomeShareConfigs = {"home": {"title": "The Signal", "desc": "A self-updating feed of AI, quantum computing, cybersecurity, cloud and DevOps, and podcast updates.", "inside": "33 learning pages · 31 of 32 deck topics live · 1,316 terms", "link": "https://thillairaj.github.io/signal-preview/", "tag": "#Learning", "image": {"url": "https://thillairaj.github.io/signal-preview/assets/og/home.png", "filename": "the-signal.png"}}, "learn": {"title": "Learning Space · The Signal", "desc": "A self-updating feed of AI, quantum computing, cybersecurity, cloud and DevOps, and podcast updates.", "inside": "4 learning spaces, 712 video lessons", "link": "https://thillairaj.github.io/signal-preview/#learn", "tag": "#Learning", "image": {"url": "https://thillairaj.github.io/signal-preview/assets/og/home.png", "filename": "the-signal.png"}}, "podcast": {"title": "Podcast · The Signal", "desc": "A self-updating feed of AI, quantum computing, cybersecurity, cloud and DevOps, and podcast updates.", "inside": "142 episodes across 3 series", "link": "https://thillairaj.github.io/signal-preview/#podcast", "tag": "#Podcasts", "image": {"url": "https://thillairaj.github.io/signal-preview/assets/og/home.png", "filename": "the-signal.png"}}, "research": {"title": "Articles · The Signal", "desc": "A self-updating feed of AI, quantum computing, cybersecurity, cloud and DevOps, and podcast updates.", "inside": "25 research articles", "link": "https://thillairaj.github.io/signal-preview/#research", "tag": "#TechNews", "image": {"url": "https://thillairaj.github.io/signal-preview/assets/og/home.png", "filename": "the-signal.png"}}, "feed": {"title": "RSS Feed · The Signal", "desc": "A self-updating feed of AI, quantum computing, cybersecurity, cloud and DevOps, and podcast updates.", "inside": "330 stories on the live wire", "link": "https://thillairaj.github.io/signal-preview/#feed", "tag": "#TechNews", "image": {"url": "https://thillairaj.github.io/signal-preview/assets/og/home.png", "filename": "the-signal.png"}}, "brief": {"title": "Signal Brief · The Signal", "desc": "A self-updating feed of AI, quantum computing, cybersecurity, cloud and DevOps, and podcast updates.", "inside": "A fresh brief every morning at 07:00, 12 stories today", "link": "https://thillairaj.github.io/signal-preview/#brief", "tag": "#SignalBrief", "image": {"url": "https://thillairaj.github.io/signal-preview/assets/og/home.png", "filename": "the-signal.png"}}};
+window.__ssHomeShareConfigs = {"home": {"title": "The Signal", "desc": "A self-updating feed of AI, quantum computing, cybersecurity, cloud and DevOps, and podcast updates.", "inside": "33 learning pages · 31 of 32 deck topics live · 1,316 terms", "link": "https://signal.luzovi.com/", "tag": "#Learning", "image": {"url": "https://signal.luzovi.com/assets/og/home.png", "filename": "the-signal.png"}}, "learn": {"title": "Learning Space · The Signal", "desc": "A self-updating feed of AI, quantum computing, cybersecurity, cloud and DevOps, and podcast updates.", "inside": "4 learning spaces, 753 video lessons", "link": "https://signal.luzovi.com/#learn", "tag": "#Learning", "image": {"url": "https://signal.luzovi.com/assets/og/home.png", "filename": "the-signal.png"}}, "podcast": {"title": "Podcast · The Signal", "desc": "A self-updating feed of AI, quantum computing, cybersecurity, cloud and DevOps, and podcast updates.", "inside": "146 episodes across 3 series", "link": "https://signal.luzovi.com/#podcast", "tag": "#Podcasts", "image": {"url": "https://signal.luzovi.com/assets/og/home.png", "filename": "the-signal.png"}}, "research": {"title": "Articles · The Signal", "desc": "A self-updating feed of AI, quantum computing, cybersecurity, cloud and DevOps, and podcast updates.", "inside": "26 research articles", "link": "https://signal.luzovi.com/#research", "tag": "#TechNews", "image": {"url": "https://signal.luzovi.com/assets/og/home.png", "filename": "the-signal.png"}}, "feed": {"title": "RSS Feed · The Signal", "desc": "A self-updating feed of AI, quantum computing, cybersecurity, cloud and DevOps, and podcast updates.", "inside": "320 stories on the live wire", "link": "https://signal.luzovi.com/#feed", "tag": "#TechNews", "image": {"url": "https://signal.luzovi.com/assets/og/home.png", "filename": "the-signal.png"}}, "brief": {"title": "Signal Brief · The Signal", "desc": "A self-updating feed of AI, quantum computing, cybersecurity, cloud and DevOps, and podcast updates.", "inside": "A fresh brief every morning at 07:00, 12 stories today", "link": "https://signal.luzovi.com/#brief", "tag": "#SignalBrief", "image": {"url": "https://signal.luzovi.com/assets/og/home.png", "filename": "the-signal.png"}}};
 </script>
 <!-- ss-page-share:start -->
 <script>

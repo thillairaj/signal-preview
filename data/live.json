@@ -1,21 +1,145 @@
 {
-  "updated": "2026-12-12T20:00:00+05:30",
-  "next_update": "2026-12-12T22:00:00+05:30",
+  "updated": "2026-12-15T10:00:45+05:30",
+  "next_update": "2026-12-15T10:00:00+05:30",
   "delay_hours": 2,
   "items": [
     {
-      "id": "live-2026-12-11-06",
-      "published": "2026-12-11T20:00:00+05:30",
-      "category": "Quantum",
-      "company": "European Central Bank",
-      "headline": "European Central Bank weighs changeable cryptography for quantum safe digital euro",
-      "what": "The European Central Bank hopes to design the digital euro so its cryptographic algorithms can be changed frequently and easily as threats evolve, executive board member Piero Cipollone said in Milan on 11 December. He said the digital euro would be quantum safe from the start, with a pilot phase scheduled for September 2027 and a full launch in 2029.",
-      "why": "The approach treats protection against future quantum computers as a design requirement for new public money infrastructure, rather than a later upgrade, and it would let the bank replace algorithms without rebuilding the system.",
+      "id": "live-2026-12-14-04",
+      "published": "2026-12-14T08:00:00+05:30",
+      "category": "Cloud & DevOps",
+      "company": "Meta",
+      "headline": "WhatsApp, Instagram and Facebook disrupted worldwide for about two hours",
+      "what": "From about 9.30 on Monday morning, users in India, the United States, Europe and other countries reported trouble with Meta apps. On WhatsApp, text messages often went through, but photos, videos and files would not send. Instagram feeds would not refresh and uploads failed, and Facebook posts would not publish. Meta said it was working to restore normal service and apologised, and its status page showed high disruption to the WhatsApp Business Platform and Ads Manager. Services began recovering after about two hours. Meta has not given a cause.",
+      "why": "WhatsApp, Instagram and Facebook together serve billions of people, so a failure across all three at once stops messaging, media sharing and posting for users and businesses in many countries at the same time.",
+      "financial": false,
+      "sources": [
+        {
+          "label": "Meta status page",
+          "url": "https://metastatus.com/"
+        },
+        {
+          "label": "PTI via The Week",
+          "url": "https://www.theweek.in/wire-updates/business/2026/12/14/whatsapp-instagram-facebook-hit-by-outage-users-in-india-unable-to-send-media-load-feeds.amp.html"
+        },
+        {
+          "label": "Malay Mail",
+          "url": "https://beta.malaymail.com/news/tech-gadgets/2026/12/14/whatsapp-instagram-and-facebook-recovering-after-outage-that-also-hit-malaysia-meta-yet-to-explain/247170"
+        }
+      ]
+    },
+    {
+      "id": "live-2026-12-14-05",
+      "published": "2026-12-14T08:00:00+05:30",
+      "category": "Cybersecurity",
+      "company": "Bunnings",
+      "headline": "Bunnings finds customer order data also reached in its data breach",
+      "what": "Bunnings said on Monday that its investigation into the data breach it reported on 10 December has found further unauthorized access to customer information on the e-commerce platforms behind its websites, apps and Marketplace in Australia and New Zealand. The information includes names, addresses, email addresses, phone numbers and order details. Dates of birth, passwords and card details were not reached. Bunnings said the two incidents hit different systems but appear to share a root cause, which it has fixed. It has not yet said how many customers are affected. The first disclosure covered about 70,000 customer and supplier records. Stores and online shopping were not disrupted.",
+      "why": "Bunnings is Australia's largest hardware retailer, so a second set of customer records reaching beyond the first disclosure widens the number of people who may need to watch for scams using their name, address and order history. The shared root cause across two systems also shows the first disclosure did not close the problem.",
+      "financial": false,
+      "sources": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/legal/litigation/australias-wesfarmers-flags-further-customer-data-breach-bunnings-2026-12-14/"
+        },
+        {
+          "label": "CNA",
+          "url": "https://www.channelnewsasia.com/business/australias-wesfarmers-flags-further-customer-data-breach-bunnings-6714101"
+        }
+      ]
+    },
+    {
+      "id": "live-2026-12-14-06",
+      "published": "2026-12-14T20:00:00+05:30",
+      "category": "AI",
+      "company": "Meta",
+      "headline": "Meta planned to scan up to 20 million books to train its AI models, court files show",
+      "what": "Newly unsealed court documents show Meta ran an internal programme called Project Vellum to buy print books in bulk, cut off their spines and scan the pages to train its Muse family of AI models. At one point the plan covered buying and scanning up to 20 million books within months, with one scenario weighing one million books for 20 to 80 million dollars in one to two weeks. Meta had already bought 2.39 million books by late October 2025, according to an internal chart. The documents surfaced in copyright cases brought by authors and publishers. Meta says scanning lawfully bought books is fair use, citing a 2025 court ruling, and declined to say whether the programme still runs.",
+      "why": "Training data is now a central legal question for AI companies, and these documents show the scale at which Meta sourced books for its models. The cases could set the terms under which AI firms may use published work, which affects authors, publishers and every company building large models.",
+      "financial": false,
+      "sources": [
+        {
+          "label": "The Verge",
+          "url": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning"
+        },
+        {
+          "label": "Anadolu Agency",
+          "url": "https://www.aa.com.tr/en/world/meta-sought-to-scan-up-to-20-million-books-to-train-ai-models-report/4158710"
+        }
+      ]
+    },
+    {
+      "id": "live-2026-12-14-07",
+      "published": "2026-12-14T22:00:00+05:30",
+      "category": "AI",
+      "company": "Apple",
+      "headline": "Apple widens Siri AI to more devices and languages with its 27.3 updates",
+      "what": "Apple has released its 27.3 software updates, which extend the more capable Siri AI to more tasks across Apple apps such as Calendar, Messages, Mail, Photos and Notes. Siri can now handle multi-step requests like sorting photos into an album or moving a set of emails into a folder. The assistant gains four more languages, Chinese (Traditional), Norwegian, Turkish and Vietnamese, and arrives on HomePod mini 2 and in the Camera app on iPad. Two features, Siri Recap and Live Rewind, stay in beta for now. The updates also bring a redesigned Health app, vertical tabs in Safari and new options for the iPhone Duo.",
+      "why": "Siri is the voice assistant on hundreds of millions of Apple devices, so a wider rollout changes what the assistant can do for everyday users. The expansion also shows Apple pushing its AI assistant further into health, photos and messaging as it competes with rival assistants from Google and OpenAI.",
+      "financial": false,
+      "sources": [
+        {
+          "label": "Apple Newsroom",
+          "url": "https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/"
+        },
+        {
+          "label": "The Verge",
+          "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability"
+        }
+      ]
+    },
+    {
+      "id": "live-2026-12-15-03",
+      "published": "2026-12-15T00:00:00+05:30",
+      "category": "Cybersecurity",
+      "company": "DEUTZ",
+      "headline": "DEUTZ diagnostic software updater delivered credential theft malware to hundreds of firms",
+      "what": "Microsoft says attackers took over the update channel for SerDia, the engine diagnostic software of German manufacturer DEUTZ, and used its updater to send credential stealing malware to more than 1,000 devices across hundreds of organisations. The malware collected browser logins, Windows credentials, SSH keys, cloud and developer credentials, and VPN settings. Microsoft found the attackers revised and resent the collection script seven times in under two hours, a pace it says fits an AI-driven attack framework, possibly derived from the ARTEX tool. Microsoft stresses the AI link is not proven and names no attacker. The campaign was first spotted by security firm Field Effect in early December.",
+      "why": "Software updaters are trusted channels, so compromising one turns a routine update into a way into hundreds of companies at once. The case also shows attackers testing AI-driven tools that can rewrite and resend malware in minutes, leaving defenders less time to respond.",
+      "financial": false,
+      "sources": [
+        {
+          "label": "Microsoft Security Blog",
+          "url": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/"
+        }
+      ]
+    },
+    {
+      "id": "live-2026-12-15-01",
+      "published": "2026-12-15T02:00:00+05:30",
+      "category": "Industry",
+      "company": "Oracle",
+      "headline": "Oracle revenue rises 38 percent as AI cloud demand lifts its quarter",
+      "what": "Oracle reported revenue of $22.1 billion for its fiscal second quarter, up 38 percent from a year earlier and ahead of its own guidance by nearly $1 billion. Cloud revenue rose 80 percent to $14.3 billion, with cloud infrastructure revenue up 146 percent to $10.0 billion as AI customers took delivery of capacity early. The company completed its AI data center campus in Abilene, Texas, and its contracted backlog reached $638 billion. Adjusted earnings per share were $2.04. Oracle forecast third quarter revenue of $23.38 billion to $24.07 billion, above analyst estimates, and said free cash flow was negative $24.4 billion in the quarter because data center spending came earlier than planned.",
+      "why": "Oracle is one of the largest cloud providers, and its results are a read on how much AI developers are spending on computing capacity. The quarter shows that demand is still rising fast, while the negative cash flow shows how much building that capacity costs up front.",
       "financial": true,
       "sources": [
         {
           "label": "Reuters",
-          "url": "https://www.reuters.com/legal/litigation/ecb-considers-cryptographic-agility-protect-digital-euro-2026-12-11/"
+          "url": "https://www.reuters.com/business/oracle-forecasts-third-quarter-revenue-above-estimates-ai-cloud-demand-2026-12-14/"
+        },
+        {
+          "label": "Oracle Q2 FY27 results (PR Newswire)",
+          "url": "https://www.morningstar.com/news/pr-newswire/20261214sf19402/oracle-announces-strong-q2-results-beating-revenue-guidance-by-nearly-1-billion"
+        }
+      ]
+    },
+    {
+      "id": "live-2026-12-15-02",
+      "published": "2026-12-15T02:00:00+05:30",
+      "category": "AI",
+      "company": "Kodiak AI",
+      "headline": "Kodiak AI starts daily driverless trucking for IKEA in Texas",
+      "what": "Kodiak AI has started daily commercial driverless trucking for IKEA in Texas, running between Dallas and Houston with no human inside the cab. IKEA is Kodiak's first driverless long-haul customer. Kodiak completed its first driverless trip for IKEA on December 5 after four years of testing on the route, and the two companies have moved nearly 1,400 loads over more than 800,000 miles since they began working together in 2022.",
+      "why": "Long-haul trucking is one of the first places driverless technology is reaching paying customers, and a daily service for a large retailer shows the technology moving from trials to regular commercial use. Driverless trucks are also aimed at easing driver shortages and improving freight efficiency on busy routes.",
+      "financial": false,
+      "sources": [
+        {
+          "label": "Kodiak AI press release",
+          "url": "https://kodiak.ai/news/kodiak-launches-driverless-highway-service-ikea"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/technology/kodiak-ai-launches-driverless-trucking-service-ikea-texas-2026-12-14/"
         }
       ]
     }

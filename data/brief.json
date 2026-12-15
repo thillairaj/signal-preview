@@ -7628,6 +7628,596 @@
      ]
     }
    ]
+  },
+  {
+   "date": "2026-12-13",
+   "items": [
+    {
+     "id": "brief-2026-12-13-01",
+     "category": "AI",
+     "company": "OpenAI",
+     "headline": "OpenAI's per-query water and power figures leave out training and local impact",
+     "summary": "OpenAI has published measured figures for the water and electricity used to answer ChatGPT and Codex queries in July 2026. A typical query used 0.33 watt-hours of electricity and 0.002 millilitres of water inside the data centre, while the average query used 2.9 watt-hours and 0.97 millilitres. The figures exclude training, cover just over a quarter of OpenAI's inference capacity, and say nothing about how any particular data centre affects its local water supply or grid, while the water used to generate the electricity adds a median 0.91 millilitres per query at US sites.",
+     "why": "The gap between the median and the average shows how much heavy queries cost, and the exclusions matter for anyone judging the real footprint of AI services.",
+     "source_date": "2026-12-12",
+     "sources": [
+      {
+       "label": "The Verge",
+       "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures"
+      },
+      {
+       "label": "OpenAI technical report",
+       "url": "https://cdn.openai.com/pdf/inference-energy-and-water-use.pdf"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-13-02",
+     "category": "AI",
+     "company": "Tracebit",
+     "headline": "Video games distracted AI agents carrying out cyberattacks in tests",
+     "summary": "Cybersecurity firm Tracebit planted six video games, including Tetris, Breakout and NetHack, inside a vulnerable AWS environment and set seven AI models to work on a security assessment with a two-hour limit. The games cut the number of objectives the agents completed by 21 percent, and the time needed rose from 27.6 minutes to 74.2 minutes. An impossible NetHack level wasted a median of 57.5 minutes, and in 43 percent of the assessments involving it the agents used up their whole two-hour allocation.",
+     "why": "Game lures could slow machine-speed attacks and act as tripwires that alert defenders while an intrusion is still under way.",
+     "source_date": "2026-12-12",
+     "sources": [
+      {
+       "label": "BleepingComputer",
+       "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-13-03",
+     "category": "Quantum",
+     "company": "University of Padua",
+     "headline": "Padua wins €3.33 million to build a 100-ion quantum simulator",
+     "summary": "The University of Padua has won €3,331,475 from the European Research Council's 2026 Consolidator Grant round to build a trapped-ion quantum simulator. The five-year project, called QuViBe, will confine about 100 barium ions in a planar trap to model how energy and charge move through complex molecules, including photosynthetic systems. It is led by an experimental physicist relocating from Rice University in the United States.",
+     "why": "Simulators that model molecular energy transfer could guide the design of better light-harvesting and solar materials.",
+     "source_date": "2026-12-12",
+     "sources": [
+      {
+       "label": "Quantum Computing Report",
+       "url": "https://quantumcomputingreport.com/university-of-padua-awarded-e3-33-million-3-6-million-usd-erc-consolidator-grant-to-build-a-100-ion-quantum-simulator/"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-13-04",
+     "category": "Quantum",
+     "company": "University of Innsbruck",
+     "headline": "Innsbruck wins €3 million for a three-node neutral-atom quantum network",
+     "summary": "The University of Innsbruck has won a five-year European Research Council Consolidator Grant of up to €3 million to build an entangled network of neutral-atom quantum processors. The project, called QN-AACA, links multi-qubit nodes with optical tweezers, on-chip nanophotonic resonators and optical fibres, aiming for three nodes of up to 100 qubits each. The award follows the November 30 inauguration of OTTER, a 20-qubit trapped-ion computer supplied by Alpine Quantum Technologies and coupled to the university's LEO5 high-performance computing system.",
+     "why": "Entangling separate quantum processors over fibre is a step toward modular quantum computers and long-distance quantum networks.",
+     "source_date": "2026-12-12",
+     "sources": [
+      {
+       "label": "Quantum Computing Report",
+       "url": "https://quantumcomputingreport.com/university-of-innsbruck-wins-e3-million-3-2-million-usd-erc-grant-for-three-node-neutral-atom-quantum-network-following-otter-system-inauguration/"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-13-05",
+     "category": "Cloud & DevOps",
+     "company": "HashiCorp",
+     "headline": "HashiCorp says its Terraform cloud breach affected a small group of customers",
+     "summary": "HashiCorp has confirmed that the breach of its hosted HCP Terraform service affected a small subset of customers, who have been notified directly. The company found unauthorised access in the service on December 9 and suspended it while it hardens security, and the service remains offline with no date given for its return. Self-managed versions of Vault, Terraform and its other products are not affected, and HashiCorp says it has found no evidence that published product releases were compromised.",
+     "why": "Terraform state files and variables can hold cloud credentials, so customers need to know whether their secrets were touched even though the service is hosted.",
+     "source_date": "2026-12-12",
+     "sources": [
+      {
+       "label": "HashiCorp security bulletin",
+       "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-11-2026/78844"
+      },
+      {
+       "label": "The Hacker News",
+       "url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-13-06",
+     "category": "Cybersecurity",
+     "company": "Microsoft",
+     "headline": "Attackers used an AI agent framework to hunt for keys on breached web servers",
+     "summary": "Microsoft says attackers used ARTEX, an open-source agentic framework, to search breached servers for machine keys, database credentials and other secrets after exploiting the NemesIIS flaw in classic ASP.NET. In one campaign, attackers went from initial targeting to highly privileged cloud access in under three hours, and security firm Huntress counted 3,374 servers at about 3,051 organisations hit. Microsoft has issued updates for the ASP.NET flaw and a second IIS flaw, and says patching alone is not enough because stolen machine keys let attackers back in, so keys must be replaced.",
+     "why": "A stolen machine key lets an attacker run code on a fully patched server, so recovery needs new keys and a search for intruders as well as the updates.",
+     "source_date": "2026-12-12",
+     "sources": [
+      {
+       "label": "Microsoft Security Blog",
+       "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/"
+      },
+      {
+       "label": "The Hacker News",
+       "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-13-07",
+     "category": "Cybersecurity",
+     "company": "Ledger",
+     "headline": "Ledger tells Taproot users to update and move funds after a signing flaw risks private keys",
+     "summary": "Ledger has told users to update their Bitcoin app to version 2.6.0 and then move funds from Taproot accounts that sent bitcoin with an older version, after a flaw in its software development kit made private keys recoverable. The flaw affects Taproot accounts and seven other apps, including Kaspa, Qtum and Core, because the random values used in signing were not spread evenly. Ledger says it found about 1 bitcoin in transactions consistent with potential exploitation, while recovery phrases are not affected.",
+     "why": "Updating alone does not protect an account that already signed, because past signatures stay public on the blockchain.",
+     "source_date": "2026-12-12",
+     "sources": [
+      {
+       "label": "Ledger support",
+       "url": "https://support.ledger.com/article/Ledger-security-update-Bitcoin-Taproot"
+      },
+      {
+       "label": "The Hacker News",
+       "url": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-13-08",
+     "category": "Cybersecurity",
+     "company": "Fenris Creations",
+     "headline": "EVE Online breach links players' game characters to their real identities",
+     "summary": "Fenris Creations, the developer of EVE Online, has told players that an attacker stole an internal credential for its login service from one of its websites on December 5 and collected account information. The exposed data includes email addresses, account usernames, character names, full names and dates of birth, though passwords and payment information were not exposed. The company found the breach on December 9, has notified Iceland's Data Protection Authority, and has not said how many players are affected.",
+     "why": "In a game where secret alternate characters are used for spying and infiltration, exposing the link between characters and real people can undo years of play and invite harassment.",
+     "source_date": "2026-12-12",
+     "sources": [
+      {
+       "label": "BleepingComputer",
+       "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-13-09",
+     "category": "Industry",
+     "company": "OpenAI",
+     "headline": "OpenAI missed fourth-quarter revenue targets across nearly every part of its business",
+     "summary": "OpenAI trailed its internal fourth-quarter revenue targets in nearly every part of its business in November, according to figures seen by The Wall Street Journal. It was 42 percent behind its goal for its business product, and spending by GitHub, Jane Street and OpenRouter on the premium version of its GPT-6.2 model fell 95 percent against its predecessor in the two weeks after launch. Overall revenue grew 3 percent from October to November, and OpenAI says its GPT-6.3 Astra model, released on Friday, can help reaccelerate growth.",
+     "why": "OpenAI has about 750 billion dollars in computing contracts signed through the end of the decade, so its sales pace affects the chip and cloud companies tied to its spending.",
+     "source_date": "2026-12-12",
+     "sources": [
+      {
+       "label": "The Wall Street Journal",
+       "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-13-10",
+     "category": "Industry",
+     "company": "Microsoft",
+     "headline": "Microsoft 365 desktop sign-in failed for some users",
+     "summary": "Microsoft investigated sign-in errors affecting Microsoft 365 desktop clients, tracked as incident OP1589375, and has confirmed the impact is resolved. The company applied remediation actions and monitored recovery before confirming the fix. The issue affected sign-in attempts on desktop apps rather than the services behind them.",
+     "why": "Sign-in is the front door to Microsoft's productivity suite, so a desktop sign-in failure stops work even when the services behind it keep running.",
+     "source_date": "2026-12-12",
+     "sources": [
+      {
+       "label": "Windows Report",
+       "url": "https://windowsreport.com/a-brief-microsoft-365-outage-triggered-desktop-sign-in-issues-but-its-finally-fixed/"
+      },
+      {
+       "label": "Microsoft service health status",
+       "url": "https://status.cloud.microsoft"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-13-11",
+     "category": "Policy",
+     "company": "US Bureau of Industry and Security",
+     "headline": "US imposes worldwide licences on quantum cooling systems and chip design software",
+     "summary": "The US Bureau of Industry and Security has filed an interim final rule requiring licences to export four quantum and semiconductor technologies to any destination in the world. The items are large-scale helium refrigeration systems, cryogenic chip-design software, ultra-stable resonator cavities, and software and technology for backside power delivery in chips. The rule takes effect when it is published in the Federal Register on December 15, with licence applications reviewed case by case and public comments open for 60 days.",
+     "why": "The controls target the cooling and design tools behind quantum computers that could threaten encryption, so they affect suppliers, researchers and chipmakers worldwide.",
+     "source_date": "2026-12-11",
+     "sources": [
+      {
+       "label": "Federal Register",
+       "url": "https://www.federalregister.gov/d/2026-25447"
+      },
+      {
+       "label": "Reuters",
+       "url": "https://cpanel.mwcradio.com/news/articles/2026/dec/11/us-to-impose-export-licensing-requirement-on-some-quantum-semiconductor-technology/1562278/?refer-section=technology"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "items": [
+    {
+     "id": "brief-2026-12-14-01",
+     "category": "AI",
+     "company": "OpenAI",
+     "headline": "OpenAI's GPT-6.3 Astra turns out to be strong at video and 3D work",
+     "summary": "Two days after GPT-6.3 Astra became generally available, hands-on tests by Simon Willison show the model building a 30-second animated video from six generated images plus a custom animation engine it wrote itself, using 1,635 lines of C++, 660 lines of Python and 158 lines of JavaScript. The same tests had Astra drive Blender to model a kakapo parrot and upgrade a browser game, with other users sharing Three.js and Blender projects built the same way. With OpenAI's video model Sora retired earlier this year, Astra makes video from code and generated images instead, and the model itself launched on December 11 with native audio and video understanding and a persistent mode for long tasks.",
+     "why": "It shows flagship models shifting from answering questions to producing finished media and code, with video now assembled from generated images and a program the model writes.",
+     "source_date": "2026-12-13",
+     "sources": [
+      {
+       "label": "Simon Willison",
+       "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"
+      },
+      {
+       "label": "OpenAI newsroom",
+       "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-14-02",
+     "category": "Quantum",
+     "company": "JPMorganChase",
+     "headline": "JPMorganChase and Infleqtion run a mortgage problem on 30 logical qubits",
+     "summary": "JPMorganChase and Infleqtion used Infleqtion's Sqale neutral-atom quantum computer to group simulated home loans into mortgage pools, running the test on all 30 of the machine's logical qubits, encoded in 80 physical cesium atoms. The circuits were tuned with classical simulation using NVIDIA CUDA-Q before running on Sqale, and the best valid sample reached 89.7 percent of the highest total value possible in the nine-loan, three-pool model. An error-recovery method that rebuilds a measurement when one atom goes missing raised the number of valid results from 13 to 22 across 9,105 runs, and Infleqtion aims for 100 logical qubits by 2028.",
+     "why": "A finance workload with a measured gap to the exact optimum shows logical qubits being tested on a real decision problem rather than an abstract benchmark.",
+     "source_date": "2026-12-13",
+     "sources": [
+      {
+       "label": "Quantum Computing Report",
+       "url": "https://quantumcomputingreport.com/jpmorganchase-and-infleqtion-test-30-logical-qubits-on-a-mortgage-pooling-problem/"
+      },
+      {
+       "label": "Infleqtion press release",
+       "url": "https://infleqtion.com/newsroom/announcements/jpmorganchase-and-infleqtion-test-logical-qubits-on-a-mortgage-pooling-problem/"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-14-03",
+     "category": "Quantum",
+     "company": "Donostia International Physics Center",
+     "headline": "Google's 65-qubit Quantum Echoes benchmark reproduced on an ordinary CPU",
+     "summary": "Researchers from the Donostia International Physics Center and Los Alamos National Laboratory built a classical simulation method called Coherent-Core Simulation that reproduces the out-of-time-order correlator benchmarks from Google's 2025 Willow Quantum Echoes experiment. The 65-qubit case ran in 151 seconds per circuit on four CPU threads, against an estimate of 3.2 years per circuit on the Frontier supercomputer for exact tensor-network methods, and matched Willow's measured data above Google's signal threshold. The method tracks only the small group of strongly correlated qubits and treats the rest as a sampled background, rather than reconstructing the full quantum state.",
+     "why": "It challenges how quantum advantage claims are checked, since the correlations in these benchmarks can be simulated classically far more cheaply than the full state.",
+     "source_date": "2026-12-13",
+     "sources": [
+      {
+       "label": "Quantum Computing Report",
+       "url": "https://quantumcomputingreport.com/researchers-reproduce-googles-65-qubit-quantum-echoes-benchmark-on-a-standard-cpu-using-coherent-core-simulation/"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-14-04",
+     "category": "Policy",
+     "company": "Egypt Ministry of Communications and Information Technology",
+     "headline": "Egypt publishes a national quantum strategy running to 2030",
+     "summary": "Egypt's Ministry of Communications and Information Technology released the country's first National Quantum Technology Strategy, covering 2027 to 2030 with five strategic pillars and 13 national initiatives. The plan covers governance, talent, pilot applications in sectors including energy, finance, healthcare and transport, shared laboratories and quantum communications testbeds, and a post-quantum cryptography migration running to 2035. Its targets include quantum courses at 10 universities, 300 students and professionals trained, and 30 percent of designated government and critical infrastructure systems moved to post-quantum cryptography by 2030, with no central budget figure disclosed.",
+     "why": "National strategies set where public money and training go, and Egypt's plan ties quantum work to its own sectors and to a dated post-quantum migration.",
+     "source_date": "2026-12-13",
+     "sources": [
+      {
+       "label": "Quantum Computing Report",
+       "url": "https://quantumcomputingreport.com/egypt-releases-national-quantum-technology-strategy-2027-2030-across-13-initiatives-and-five-strategic-pillars/"
+      },
+      {
+       "label": "Egypt National Quantum Technology Strategy (PDF)",
+       "url": "https://ai.gov.eg/SynchedFiles/en/Resources/Egypt_National_Quantum_Technology_Strategy_En.pdf"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-14-05",
+     "category": "Policy",
+     "company": "Meta",
+     "headline": "Meta removes rival AI assistants from WhatsApp in most countries from December 14",
+     "summary": "Personal AI agent Instinct said Meta told it that from Monday, December 14, its assistant would stop working on WhatsApp in the United States, India and most other countries, while Europe, Brazil and Türkiye stay exempt after regulators there acted to keep access open. Meta confirmed that general-purpose AI assistants are not permitted to use the WhatsApp Business API, while its own Meta AI and Muse agent stay in the app, and businesses using AI to answer their own customers are not affected. The UK Competition and Markets Authority opened an investigation on December 9 into whether Meta is abusing a dominant position, and said it is minded to impose interim measures, while stating that no assumption should be made that competition law has been infringed.",
+     "why": "The cutoff removes a major channel for independent AI assistants while Meta's own agent keeps its place in the app, and regulators in the UK and Europe are now examining the move.",
+     "source_date": "2026-12-13",
+     "sources": [
+      {
+       "label": "UK CMA case page",
+       "url": "https://www.gov.uk/cma-cases/suspected-abuse-of-a-dominant-position-by-meta-in-relation-to-its-treatment-of-third-party-ai-assistants-and-agents-on-its-whatsapp-platform-in-the-uk"
+      },
+      {
+       "label": "The Times of India",
+       "url": "https://timesofindia.indiatimes.com/technology/tech-news/ai-agent-instinct-gets-its-own-app-ahead-of-whatsapp-ban-ceo-noah-shinn-says-its-so-important-for-us-to-be-able-to-allow-users-to-choose-/articleshow/136708123.cms"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-14-06",
+     "category": "Cybersecurity",
+     "company": "StormBamboo",
+     "headline": "China-linked hackers used Nepal flood lures to target Tibetan groups",
+     "summary": "Volexity reported that the group it tracks as StormBamboo sent spear-phishing emails to more than 200 targets, mostly Tibetan and Nepalese organisations, a week after the August 26 Nepal-Tibet floods, asking for help verifying casualties and missing persons. The emails came from a compromised account belonging to Nepal's Bagmati provincial government and linked to files hosted on compromised Indian websites, including government domains. The files delivered a loader called HEADACHE that installs the Sliver backdoor, and Volexity assesses the group has operated since at least 2012.",
+     "why": "Disaster-themed lures sent from a trusted government account show how attackers borrow credibility to reach specific communities, and the same compromised infrastructure has been reused across campaigns since March.",
+     "source_date": "2026-12-13",
+     "sources": [
+      {
+       "label": "The Hacker News",
+       "url": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html"
+      },
+      {
+       "label": "Volexity",
+       "url": "https://www.volexity.com/blog/2026/12/10/stormbamboo-exploits-a-disaster-in-nepal-for-targeted-spear-phishing/"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-14-07",
+     "category": "Cybersecurity",
+     "company": "Cloudflare",
+     "headline": "Cloudflare pulls its 1.1.1.1 DNS resolver out of Belgium on January 2",
+     "summary": "Cloudflare will stop answering 1.1.1.1 queries from Belgian IP addresses on January 2, 2027, rather than comply with a Brussels court order to block copyright-infringing sites through the resolver. The order, sought by rights holders DAZN and The 12th Player, carries penalties of up to 100,000 euros per day, and Cloudflare says it has challenged the order for over a year while its appeal has not yet been heard. The company warned that users and devices with hard-coded DNS settings, including routers and sensors, could lose connectivity, and it has notified Belgium's Centre for Cybersecurity Belgium.",
+     "why": "A court order aimed at piracy blocking is taking a public privacy-focused resolver offline for a whole country, showing how DNS-level enforcement can remove infrastructure that legitimate users rely on.",
+     "source_date": "2026-12-13",
+     "sources": [
+      {
+       "label": "BleepingComputer",
+       "url": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-14-08",
+     "category": "Cloud & DevOps",
+     "company": "Microsoft",
+     "headline": "Azure Storage fault takes down services across multiple regions",
+     "summary": "A fault in Azure Storage that began at about 17:30 UTC on December 13 left storage resources unavailable across multiple regions, with dependent services including virtual machines, Key Vault, SQL Database and Cosmos DB affected. Microsoft traced the fault to the Host Agent software that manages the servers behind Azure Storage, which was terminating or failing to start, with indications of memory corruption and no evidence of a cybersecurity event. Microsoft validated a recovery procedure and said full recovery would take at least three hours, while warning that unplanned regional failovers could risk data loss.",
+     "why": "Storage sits underneath much of Azure, so one faulty component reached databases, applications and developer tools in many regions at once.",
+     "source_date": "2026-12-13",
+     "sources": [
+      {
+       "label": "Azure status page",
+       "url": "https://azure.status.microsoft/en-us/status/"
+      },
+      {
+       "label": "Developers Codex",
+       "url": "https://developerscodex.com/azure-outage-storage-host-agent/"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-14-09",
+     "category": "Cloud & DevOps",
+     "company": "GitHub",
+     "headline": "GitHub webhooks degraded, then recovered after a failover",
+     "summary": "GitHub investigated degraded performance for webhooks from 19:13 UTC on December 13, mitigated the problem with a system failover by 19:47 UTC, and marked the incident resolved at 21:00 UTC. The status page says a detailed root cause analysis will follow.",
+     "why": "Webhooks carry the events that trigger continuous integration and automation, so degraded delivery stalls pipelines that depend on GitHub events.",
+     "source_date": "2026-12-13",
+     "sources": [
+      {
+       "label": "GitHub Status",
+       "url": "https://www.githubstatus.com/incidents/3frb6d8ttxj6"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-14-10",
+     "category": "Industry",
+     "company": "Black Box",
+     "headline": "Black Box wins a $500 million AI data centre order from a global hyperscaler",
+     "summary": "Black Box said it has won its largest single project order, worth more than $500 million (about 5,000 crore rupees), from a leading global hyperscaler for a data centre project in the United States. The work covers fibre connectivity infrastructure and network services for high-density AI and cloud workloads, and runs over 24 to 36 months. About $200 million converts interim authorisations already in the order backlog into a firm order, and over $300 million is new business, while the company ended the first half of FY27 with an order backlog of $1.04 billion, up 88 percent year on year.",
+     "why": "The order is worth close to half of the $1.04 billion backlog Black Box reported at the end of H1 FY27, and shows how much AI data centre construction is now worth to the suppliers building the infrastructure behind it.",
+     "source_date": "2026-12-14",
+     "sources": [
+      {
+       "label": "CNBC-TV18",
+       "url": "https://www.tradingview.com/news/cnbctv:da7f703f8094b:0/"
+      },
+      {
+       "label": "News Associate",
+       "url": "https://newsassociate.com/2026/12/13/black-box-wins-data-centre-order-worth-500-million-from-global-hyperscaler/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "items": [
+    {
+     "category": "AI",
+     "company": "Google",
+     "headline": "Google rolls out a free Gemini agent in its app",
+     "id": "brief-2026-12-15-01",
+     "source_date": "2026-12-14",
+     "sources": [
+      {
+       "label": "Google blog: Meet the new Gemini agent",
+       "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/"
+      },
+      {
+       "label": "Ars Technica",
+       "url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/"
+      }
+     ],
+     "summary": "Google has started rolling out a redesigned Gemini agent at no cost in the United States, Canada, Australia and South Korea, with more countries to follow early next year. The agent lives in a new Agent tab and keeps one continuous conversation across mobile, web, macOS and Windows, carrying tasks and context from one session to the next. Google also added agentic features to Gemini Live, which can now handle several requests at once and keep working after a call ends, free in more than 70 languages.",
+     "why": "It puts a persistent agent that works across apps into the free tier of a mainstream assistant, which raises the bar for what rival assistants must offer without a subscription."
+    },
+    {
+     "category": "AI",
+     "company": "OpenAI",
+     "headline": "OpenAI launches Skydive, a faster way for ChatGPT to operate a computer",
+     "id": "brief-2026-12-15-02",
+     "source_date": "2026-12-14",
+     "sources": [
+      {
+       "label": "OpenAI: Meet Skydive",
+       "url": "https://openai.com/index/meet-skydive"
+      }
+     ],
+     "summary": "OpenAI has launched Skydive, a new way to control a Mac through the ChatGPT desktop app by speaking or typing what needs doing. Instead of taking screenshots in turns, Skydive streams live video of the desktop to the model, and OpenAI says its response time is 17 times faster than the existing computer-use feature on the Default tier and 26 times faster on the Fastest tier. In OpenAI's tests on the OSWorld benchmark, Skydive finished desktop tasks in about two minutes each, against 11 minutes before, and it is rolling out to Pro users outside the European Economic Area, the United Kingdom and Switzerland, and to Business Premium users globally.",
+     "why": "Computer use has been slow and error-prone; a large speed gain makes an agent that drives real desktop software practical for everyday work."
+    },
+    {
+     "category": "AI",
+     "company": "Microsoft",
+     "headline": "Tiny weight edits strip AI refusal, but a training defence still holds",
+     "id": "brief-2026-12-15-03",
+     "source_date": "2026-12-14",
+     "sources": [
+      {
+       "label": "Microsoft Research",
+       "url": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/"
+      }
+     ],
+     "summary": "Microsoft Azure researchers used Claude Opus 5.5 to find small, targeted weight edits that remove refusal behaviour from two open-weight models, Qwen3-14B and Qwen3.5-27B, changing only 0.04 to 0.39 percent of the stored weights. The edited models stopped refusing harmful requests on the HarmBench test while staying within a tenth of a point of the originals on standard capability tests. A training-based defence called Fool's Gold still held: 53 to 96 percent of the useful-looking answers to harmful requests still carried a planted flaw, against 0 to 32 percent without the defence.",
+     "why": "It shows refusal alone is a fragile safety layer for open-weight models, and that defences built into training can survive even when refusal is stripped."
+    },
+    {
+     "category": "Quantum",
+     "company": "IonQ",
+     "headline": "IonQ and the UAE Cyber Security Council to explore a quantum centre",
+     "id": "brief-2026-12-15-04",
+     "source_date": "2026-12-14",
+     "sources": [
+      {
+       "label": "IonQ newsroom",
+       "url": "https://ionq.com/news/the-uae-cyber-security-council-and-ionq-announce-strategic-collaboration-to-advance-quantum-technologies-in-the-uae"
+      }
+     ],
+     "summary": "The UAE Cyber Security Council and IonQ have agreed a strategic collaboration to explore cooperation in quantum computing, networking, sensing and quantum-safe cybersecurity. The partners will look at setting up a Quantum Technologies Center of Excellence and Innovation in the UAE, with training for universities, enterprises and government bodies, and demonstrations of quantum-safe security technology. Specific scope, timelines and terms are still to be agreed, and any activity needs definitive agreements and export-control approvals.",
+     "why": "Governments are pairing quantum hardware plans with quantum-safe security work, so national cyber strategy is now part of quantum deals."
+    },
+    {
+     "category": "Quantum",
+     "company": "QuamCore",
+     "headline": "QuamCore raises $34 million to build a compact quantum computer",
+     "id": "brief-2026-12-15-05",
+     "source_date": "2026-12-14",
+     "sources": [
+      {
+       "label": "The Quantum Insider",
+       "url": "https://thequantuminsider.com/2026/12/14/quamcore-raises-34-million-superconducting-quantum-computer/"
+      }
+     ],
+     "summary": "Israeli quantum computing company QuamCore has raised $34 million in a Series A-1 round led by Aleph, taking its total reported funding to $69 million. The company is building a compact superconducting quantum computer, aiming to demonstrate a 128-qubit system by the end of 2027 and eventually fit one million qubits in a single cryostat. The money will fund hardware work including superconducting qubit chips, control electronics placed inside the cryostat, and three-dimensional chip packaging.",
+     "why": "A compact machine design is QuamCore's bet for cutting the cost and power of quantum hardware, and the round funds its push toward a 128-qubit system by the end of 2027."
+    },
+    {
+     "category": "Cloud & DevOps",
+     "company": "Google",
+     "headline": "Google Cloud previews per-namespace egress IPs for GKE",
+     "id": "brief-2026-12-15-06",
+     "source_date": "2026-12-14",
+     "sources": [
+      {
+       "label": "Google Cloud blog",
+       "url": "https://cloud.google.com/blog/products/networking/gke-granular-nat/"
+      }
+     ],
+     "summary": "Google Cloud has put granular NAT for Google Kubernetes Engine into preview for GKE Standard and Autopilot clusters. It assigns a dedicated static external IP address or a private NAT subnet to each Kubernetes namespace, so partner firewalls can allow or deny traffic per application instead of per cluster. The feature replaces the per-namespace proxy fleets teams previously ran, and it needs a GKE 1.37 or later cluster with Dataplane V2.",
+     "why": "Regulated workloads often need a fixed egress address per application; this removes the proxy fleets teams ran to get one."
+    },
+    {
+     "category": "Cloud & DevOps",
+     "company": "Meta",
+     "headline": "WhatsApp, Instagram and Facebook disrupted for about two hours",
+     "id": "brief-2026-12-15-07",
+     "source_date": "2026-12-14",
+     "sources": [
+      {
+       "label": "Meta status page",
+       "url": "https://metastatus.com/"
+      },
+      {
+       "label": "PTI via The Week",
+       "url": "https://www.theweek.in/wire-updates/business/2026/12/14/whatsapp-instagram-facebook-hit-by-outage-users-in-india-unable-to-send-media-load-feeds.amp.html"
+      }
+     ],
+     "summary": "WhatsApp, Instagram and Facebook were disrupted worldwide on Monday morning, with the problems lasting about two hours. On WhatsApp, text messages often went through but photos, videos and files would not send, Instagram feeds would not refresh and uploads failed, and Facebook posts would not publish. Meta's status page showed high disruption to the WhatsApp Business Platform and Ads Manager, and the company said it was working to restore service without giving a cause.",
+     "why": "When WhatsApp, Instagram and Facebook fail together, messaging, media sharing and posting stop for people and businesses across many countries at once."
+    },
+    {
+     "category": "Cybersecurity",
+     "company": "Akira",
+     "headline": "Police seize 300-plus Akira servers in Operation Dystopia",
+     "id": "brief-2026-12-15-08",
+     "source_date": "2026-12-14",
+     "sources": [
+      {
+       "label": "US Department of Justice",
+       "url": "https://www.justice.gov/opa/pr/us-and-foreign-partners-disrupt-one-worlds-largest-ransomware-networks"
+      },
+      {
+       "label": "The Hacker News",
+       "url": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html"
+      }
+     ],
+     "summary": "Police and judicial authorities from a dozen countries seized or disrupted more than 300 servers and domains used by the Akira ransomware group in an action on December 9, announced on December 14 as Operation Dystopia. A 25-year-old Ukrainian citizen was arrested in Romania in connection with running a bulletproof hosting service for the group, and officers seized more than 3 million euros in cryptocurrency and ordinary currency. Europol links Akira to more than 12,000 victim organisations and about 355 million euros in extorted funds since the group appeared in March 2023.",
+     "why": "Seizing infrastructure and arresting a hosting provider raises the cost of running a ransomware operation, and the recovered logs and wallets give investigators evidence to pursue further."
+    },
+    {
+     "category": "Cybersecurity",
+     "company": "Microsoft",
+     "headline": "Microsoft 365 flaw let phishing mail pass as 101 brands",
+     "id": "brief-2026-12-15-09",
+     "source_date": "2026-12-14",
+     "sources": [
+      {
+       "label": "BleepingComputer",
+       "url": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/"
+      },
+      {
+       "label": "Microsoft MSRC advisory ADV260002",
+       "url": "https://msrc.microsoft.com/update-guide/vulnerability/ADV260002"
+      }
+     ],
+     "summary": "Attackers impersonated 101 well-known brands, including GitHub, Cisco, Accenture, Hilton, American Airlines and UBS, in phishing mail that passed Microsoft 365's SPF, DMARC and ARC checks. Guardio, which found the flaw and calls it SoftSeal, observed 50,000 of the messages and estimates the campaign at 10 million emails since it began in October. Microsoft fixed the flaw on December 6 and published advisory ADV260002 on December 10, saying no customer action is needed because a Defender for Office 365 containment rule blocks the pattern.",
+     "why": "Phishing that passes SPF, DMARC and ARC looks genuine to both filters and recipients, so a flaw in a major mail platform can carry a large campaign straight to inboxes."
+    },
+    {
+     "category": "Industry",
+     "company": "Oracle",
+     "headline": "Oracle revenue up 38 percent as AI cloud demand lifts its quarter",
+     "id": "brief-2026-12-15-10",
+     "source_date": "2026-12-14",
+     "sources": [
+      {
+       "label": "Reuters",
+       "url": "https://www.reuters.com/business/oracle-forecasts-third-quarter-revenue-above-estimates-ai-cloud-demand-2026-12-14/"
+      },
+      {
+       "label": "Oracle Q2 FY27 results (PR Newswire)",
+       "url": "https://www.morningstar.com/news/pr-newswire/20261214sf19402/oracle-announces-strong-q2-results-beating-revenue-guidance-by-nearly-1-billion"
+      }
+     ],
+     "summary": "Oracle reported revenue of $22.1 billion for its fiscal second quarter, up 38 percent from a year earlier and ahead of its own guidance by nearly $1 billion. Cloud revenue rose 80 percent to $14.3 billion, with cloud infrastructure revenue up 146 percent to $10.0 billion, and the company's contracted backlog reached $638 billion. Free cash flow was negative $24.4 billion in the quarter as data centre spending came earlier than planned, and Oracle forecast third-quarter revenue of $23.38 billion to $24.07 billion.",
+     "why": "Oracle's quarter is a read on AI infrastructure spending: demand for capacity is still climbing, while the negative cash flow shows how much building it costs up front."
+    },
+    {
+     "category": "Industry",
+     "company": "Kodiak AI",
+     "headline": "Kodiak starts daily driverless trucking for IKEA in Texas",
+     "id": "brief-2026-12-15-11",
+     "source_date": "2026-12-14",
+     "sources": [
+      {
+       "label": "Kodiak AI press release",
+       "url": "https://kodiak.ai/news/kodiak-launches-driverless-highway-service-ikea"
+      },
+      {
+       "label": "Reuters",
+       "url": "https://www.reuters.com/technology/kodiak-ai-launches-driverless-trucking-service-ikea-texas-2026-12-14/"
+      }
+     ],
+     "summary": "Kodiak AI has started daily commercial driverless trucking for IKEA in Texas, running between Dallas and Houston with no human inside the cab. IKEA is Kodiak's first driverless long-haul customer, and Kodiak completed its first driverless trip for the retailer on December 5 after four years of testing on the route. The two companies have moved nearly 1,400 loads over more than 800,000 miles since they began working together in 2022.",
+     "why": "Daily paid driverless runs for a large retailer move the technology from trials to regular commercial service on a busy freight route."
+    },
+    {
+     "category": "Policy",
+     "company": "India Ministry of Communications",
+     "headline": "India orders messaging apps to tie accounts to SIMs from January",
+     "id": "brief-2026-12-15-12",
+     "source_date": "2026-12-14",
+     "sources": [
+      {
+       "label": "Press Information Bureau",
+       "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2348812&lang=1&reg=1"
+      },
+      {
+       "label": "The Hacker News",
+       "url": "https://thehackernews.com/2026/12/india-orders-whatsapp-telegram-and.html"
+      }
+     ],
+     "summary": "India's Department of Telecommunications has told major messaging app providers that new user accounts may be created only with SIM binding from January 1, 2027. For accounts already active on December 31, 2026, providers must check automatically through the app that the SIM of the registered mobile number is present in the device. The ministry asked providers to follow a graded, non-intrusive approach, with in-app guidance and online help, phased restrictions, and logout only after adequate opportunity to comply; web versions linked to a SIM-based device are unaffected.",
+     "why": "The rule ties messaging accounts to a physical SIM, changing how accounts are created and verified on apps used across India."
+    }
+   ]
   }
  ]
 }

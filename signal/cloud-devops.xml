@@ -4,8 +4,53 @@
     <title>Signal Brief · Cloud &amp; DevOps</title>
     <link>https://signal.luzovi.com/brief/</link>
     <description>Signal Brief: the day in technology, in The Signal's own words. Every item is written from linked official sources and fact checked before publication.</description>
-    <lastBuildDate>Sat, 12 Dec 2026 01:28:21 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 01:34:11 +0000</lastBuildDate>
     <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://signal.luzovi.com/signal/cloud-devops.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Google Cloud previews per-namespace egress IPs for GKE</title>
+      <link>https://signal.luzovi.com/brief/2026-12-15/06/</link>
+      <guid isPermaLink="false">brief-2026-12-15-06</guid>
+      <pubDate>Tue, 15 Dec 2026 01:30:00 +0000</pubDate>
+      <category>Cloud &amp; DevOps</category>
+      <description>Google Cloud has put granular NAT for Google Kubernetes Engine into preview for GKE Standard and Autopilot clusters. It assigns a dedicated static external IP address or a private NAT subnet to each Kubernetes namespace, so partner firewalls can allow or deny traffic per application instead of per cluster. The feature replaces the per-namespace proxy fleets teams previously ran, and it needs a GKE 1.37 or later cluster with Dataplane V2. Why it matters for tech: Regulated workloads often need a fixed egress address per application; this removes the proxy fleets teams ran to get one.</description>
+      <content:encoded><![CDATA[<p>Google Cloud has put granular NAT for Google Kubernetes Engine into preview for GKE Standard and Autopilot clusters. It assigns a dedicated static external IP address or a private NAT subnet to each Kubernetes namespace, so partner firewalls can allow or deny traffic per application instead of per cluster. The feature replaces the per-namespace proxy fleets teams previously ran, and it needs a GKE 1.37 or later cluster with Dataplane V2.</p><p><strong>Why it matters for tech:</strong> Regulated workloads often need a fixed egress address per application; this removes the proxy fleets teams ran to get one.</p><p>Source: </p><ul><li><a href="https://cloud.google.com/blog/products/networking/gke-granular-nat/">Google Cloud blog</a></li></ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>WhatsApp, Instagram and Facebook disrupted for about two hours</title>
+      <link>https://signal.luzovi.com/brief/2026-12-15/07/</link>
+      <guid isPermaLink="false">brief-2026-12-15-07</guid>
+      <pubDate>Tue, 15 Dec 2026 01:30:00 +0000</pubDate>
+      <category>Cloud &amp; DevOps</category>
+      <description>WhatsApp, Instagram and Facebook were disrupted worldwide on Monday morning, with the problems lasting about two hours. On WhatsApp, text messages often went through but photos, videos and files would not send, Instagram feeds would not refresh and uploads failed, and Facebook posts would not publish. Meta's status page showed high disruption to the WhatsApp Business Platform and Ads Manager, and the company said it was working to restore service without giving a cause. Why it matters for tech: When WhatsApp, Instagram and Facebook fail together, messaging, media sharing and posting stop for people and businesses across many countries at once.</description>
+      <content:encoded><![CDATA[<p>WhatsApp, Instagram and Facebook were disrupted worldwide on Monday morning, with the problems lasting about two hours. On WhatsApp, text messages often went through but photos, videos and files would not send, Instagram feeds would not refresh and uploads failed, and Facebook posts would not publish. Meta's status page showed high disruption to the WhatsApp Business Platform and Ads Manager, and the company said it was working to restore service without giving a cause.</p><p><strong>Why it matters for tech:</strong> When WhatsApp, Instagram and Facebook fail together, messaging, media sharing and posting stop for people and businesses across many countries at once.</p><p>Source: </p><ul><li><a href="https://metastatus.com/">Meta status page</a></li><li><a href="https://www.theweek.in/wire-updates/business/2026/12/14/whatsapp-instagram-facebook-hit-by-outage-users-in-india-unable-to-send-media-load-feeds.amp.html">PTI via The Week</a></li></ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Azure Storage fault takes down services across multiple regions</title>
+      <link>https://signal.luzovi.com/brief/2026-12-14/08/</link>
+      <guid isPermaLink="false">brief-2026-12-14-08</guid>
+      <pubDate>Mon, 14 Dec 2026 01:30:00 +0000</pubDate>
+      <category>Cloud &amp; DevOps</category>
+      <description>A fault in Azure Storage that began at about 17:30 UTC on December 13 left storage resources unavailable across multiple regions, with dependent services including virtual machines, Key Vault, SQL Database and Cosmos DB affected. Microsoft traced the fault to the Host Agent software that manages the servers behind Azure Storage, which was terminating or failing to start, with indications of memory corruption and no evidence of a cybersecurity event. Microsoft validated a recovery procedure and said full recovery would take at least three hours, while warning that unplanned regional failovers could risk data loss. Why it matters for tech: Storage sits underneath much of Azure, so one faulty component reached databases, applications and developer tools in many regions at once.</description>
+      <content:encoded><![CDATA[<p>A fault in Azure Storage that began at about 17:30 UTC on December 13 left storage resources unavailable across multiple regions, with dependent services including virtual machines, Key Vault, SQL Database and Cosmos DB affected. Microsoft traced the fault to the Host Agent software that manages the servers behind Azure Storage, which was terminating or failing to start, with indications of memory corruption and no evidence of a cybersecurity event. Microsoft validated a recovery procedure and said full recovery would take at least three hours, while warning that unplanned regional failovers could risk data loss.</p><p><strong>Why it matters for tech:</strong> Storage sits underneath much of Azure, so one faulty component reached databases, applications and developer tools in many regions at once.</p><p>Source: </p><ul><li><a href="https://azure.status.microsoft/en-us/status/">Azure status page</a></li><li><a href="https://developerscodex.com/azure-outage-storage-host-agent/">Developers Codex</a></li></ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>GitHub webhooks degraded, then recovered after a failover</title>
+      <link>https://signal.luzovi.com/brief/2026-12-14/09/</link>
+      <guid isPermaLink="false">brief-2026-12-14-09</guid>
+      <pubDate>Mon, 14 Dec 2026 01:30:00 +0000</pubDate>
+      <category>Cloud &amp; DevOps</category>
+      <description>GitHub investigated degraded performance for webhooks from 19:13 UTC on December 13, mitigated the problem with a system failover by 19:47 UTC, and marked the incident resolved at 21:00 UTC. The status page says a detailed root cause analysis will follow. Why it matters for tech: Webhooks carry the events that trigger continuous integration and automation, so degraded delivery stalls pipelines that depend on GitHub events.</description>
+      <content:encoded><![CDATA[<p>GitHub investigated degraded performance for webhooks from 19:13 UTC on December 13, mitigated the problem with a system failover by 19:47 UTC, and marked the incident resolved at 21:00 UTC. The status page says a detailed root cause analysis will follow.</p><p><strong>Why it matters for tech:</strong> Webhooks carry the events that trigger continuous integration and automation, so degraded delivery stalls pipelines that depend on GitHub events.</p><p>Source: </p><ul><li><a href="https://www.githubstatus.com/incidents/3frb6d8ttxj6">GitHub Status</a></li></ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>HashiCorp says its Terraform cloud breach affected a small group of customers</title>
+      <link>https://signal.luzovi.com/brief/2026-12-13/05/</link>
+      <guid isPermaLink="false">brief-2026-12-13-05</guid>
+      <pubDate>Sun, 13 Dec 2026 01:30:00 +0000</pubDate>
+      <category>Cloud &amp; DevOps</category>
+      <description>HashiCorp has confirmed that the breach of its hosted HCP Terraform service affected a small subset of customers, who have been notified directly. The company found unauthorised access in the service on December 9 and suspended it while it hardens security, and the service remains offline with no date given for its return. Self-managed versions of Vault, Terraform and its other products are not affected, and HashiCorp says it has found no evidence that published product releases were compromised. Why it matters for tech: Terraform state files and variables can hold cloud credentials, so customers need to know whether their secrets were touched even though the service is hosted.</description>
+      <content:encoded><![CDATA[<p>HashiCorp has confirmed that the breach of its hosted HCP Terraform service affected a small subset of customers, who have been notified directly. The company found unauthorised access in the service on December 9 and suspended it while it hardens security, and the service remains offline with no date given for its return. Self-managed versions of Vault, Terraform and its other products are not affected, and HashiCorp says it has found no evidence that published product releases were compromised.</p><p><strong>Why it matters for tech:</strong> Terraform state files and variables can hold cloud credentials, so customers need to know whether their secrets were touched even though the service is hosted.</p><p>Source: </p><ul><li><a href="https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-11-2026/78844">HashiCorp security bulletin</a></li><li><a href="https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html">The Hacker News</a></li></ul>]]></content:encoded>
+    </item>
     <item>
       <title>Cloudflare open-sources its Infire inference engine as a reference design</title>
       <link>https://signal.luzovi.com/brief/2026-12-12/07/</link>
