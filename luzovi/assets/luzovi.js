@@ -111,3 +111,58 @@
     }
   });
 })();
+
+/* Live Signal top (v3): theme button, Learning Space menu, phone sheet. */
+(function(){
+  var root = document.documentElement;
+  function syncThemeBtn(){
+    var btn = document.querySelector(".sg-themeb");
+    if(!btn) return;
+    btn.textContent = root.getAttribute("data-theme") === "dark" ? "\u2600" : "\u263E";
+    btn.setAttribute("aria-label", root.getAttribute("data-theme") === "dark" ? "Switch to light theme" : "Switch to dark theme");
+  }
+  document.addEventListener("click", function(ev){
+    var t = ev.target.closest(".sg-themeb");
+    if(!t) return;
+    var next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
+    root.setAttribute("data-theme", next);
+    try{ localStorage.setItem("luzovi-theme", next); }catch(e){}
+    syncThemeBtn();
+  });
+  syncThemeBtn();
+  var mega = document.querySelector(".sg-mega");
+  var sheet = document.querySelector(".sg-sheet");
+  var backdrop = document.querySelector(".sg-backdrop");
+  var menub = document.querySelector(".sg-menub");
+  function closeMenus(){
+    if(mega) mega.classList.remove("open");
+    if(sheet) sheet.classList.remove("open");
+    if(backdrop) backdrop.classList.remove("on");
+    document.documentElement.classList.remove("sg-noscroll");
+    if(menub) menub.setAttribute("aria-expanded", "false");
+  }
+  document.addEventListener("click", function(ev){
+    if(ev.target.closest("[data-menu]")){
+      var wasOpen = mega && mega.classList.contains("open");
+      closeMenus();
+      if(!wasOpen && mega){ mega.classList.add("open"); if(backdrop) backdrop.classList.add("on"); }
+      return;
+    }
+    if(ev.target.closest(".sg-menub")){
+      var wasSheet = sheet && sheet.classList.contains("open");
+      closeMenus();
+      if(!wasSheet && sheet){
+        sheet.classList.add("open");
+        if(backdrop) backdrop.classList.add("on");
+        document.documentElement.classList.add("sg-noscroll");
+        if(menub) menub.setAttribute("aria-expanded", "true");
+      }
+      return;
+    }
+    if(ev.target.closest(".sg-mega") || ev.target.closest(".sg-sheet")) return;
+    if(ev.target === backdrop) closeMenus();
+  });
+  document.addEventListener("keydown", function(ev){
+    if(ev.key === "Escape") closeMenus();
+  });
+})();
