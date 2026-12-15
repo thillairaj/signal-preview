@@ -122,3 +122,48 @@
 @media (prefers-reduced-motion: reduce) {
   .hm-week-track { animation: none; }
 }
+
+/* ---------- four towers (Task 1, Dec 2026) ---------- */
+.hr-rooms { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.hr-room--signal { border-top: 3px solid #3F7D20; }
+.hr-room--learning { border-top: 3px solid #2C6FAE; }
+.hr-room--games { border-top: 3px solid #7C5CBF; }
+.hr-room--tools { border-top: 3px solid #B7791F; }
+
+/* tower kicker: which tower a homepage section belongs to */
+.hr-tower { display: flex; align-items: center; gap: 8px; margin: 0 0 8px; font-size: 12px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--sg-muted); }
+.hr-tower::before { content: ""; width: 9px; height: 9px; border-radius: 50%; background: #3F7D20; flex: 0 0 auto; }
+.hr-tower--learning::before { background: #2C6FAE; }
+
+/* ---------- common green footer (Luzovi brand, first used on the homepage) ---------- */
+.lv-footer { background: #073829; color: #F2EFE6; margin-top: 28px; border-top: 4px solid #D5A01A; }
+.lv-foot-in { max-width: 1200px; margin: 0 auto; padding: 34px 22px 26px; text-align: center; }
+.lv-foot-word { font-family: var(--sg-display); font-weight: 400; font-size: 30px; letter-spacing: .35em; text-indent: .35em; color: #FAF7F1; margin: 0 0 6px; }
+.lv-foot-tag { margin: 0 0 18px; font-size: 14px; color: #C9D6C9; }
+.lv-foot-social { display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; margin: 0 0 24px; }
+.lv-soc { display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 40px; border: 1px solid rgba(250, 247, 241, .45); border-radius: 50%; color: #FAF7F1; text-decoration: none; }
+.lv-soc:hover { border-color: #D5A01A; color: #D5A01A; }
+.lv-soc svg { width: 18px; height: 18px; }
+.lv-foot-cols { display: flex; justify-content: center; gap: 64px; flex-wrap: wrap; margin: 0 0 22px; text-align: left; }
+.lv-foot-col h3 { font-size: 12px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: #D5A01A; margin: 0 0 10px; }
+.lv-foot-col ul { list-style: none; margin: 0; padding: 0; }
+.lv-foot-col li { margin: 0 0 7px; font-size: 14.5px; }
+.lv-foot-col a { color: #F2EFE6; text-decoration: none; }
+.lv-foot-col a:hover { color: #D5A01A; text-decoration: underline; }
+.lv-foot-col span { color: #F2EFE6; }
+.lv-soon { display: inline-block; font-size: 11px; font-weight: 700; color: #073829; background: #D5A01A; border-radius: 999px; padding: 1px 8px; margin-left: 6px; vertical-align: 1px; }
+.lv-foot-label { font-size: 12px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: #D5A01A; margin: 0 0 10px; }
+.lv-foot-comm { margin: 0 0 20px; }
+.lv-foot-comm a { display: inline-flex; align-items: center; gap: 7px; margin: 0 8px 6px; color: #F2EFE6; text-decoration: none; border: 1px solid rgba(250, 247, 241, .45); border-radius: 999px; padding: 7px 14px; font-size: 13.5px; font-weight: 600; }
+.lv-foot-comm a:hover { border-color: #D5A01A; color: #D5A01A; }
+.lv-foot-follow { margin: 0 0 22px; }
+.lv-follow-links { display: flex; justify-content: center; gap: 8px; flex-wrap: wrap; }
+.lv-foot-follow a { display: inline-flex; align-items: center; gap: 7px; color: #F2EFE6; text-decoration: none; border: 1px solid rgba(250, 247, 241, .45); border-radius: 999px; padding: 7px 13px; font-size: 13.5px; font-weight: 600; }
+.lv-foot-follow a:hover { border-color: #D5A01A; color: #D5A01A; }
+.lv-fbadge { display: inline-flex; align-items: center; justify-content: center; width: 18px; height: 18px; border-radius: 3px; background: #0A66C2; color: #fff; flex: 0 0 auto; }
+.lv-fbadge svg { width: 12px; height: 12px; }
+.lv-foot-copy { margin: 0; font-size: 13px; color: #C9D6C9; }
+@media (max-width: 560px) {
+  .lv-foot-cols { gap: 28px; }
+  .lv-foot-word { font-size: 24px; }
+}
