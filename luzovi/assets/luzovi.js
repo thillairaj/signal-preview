@@ -166,3 +166,36 @@
     if(ev.key === "Escape") closeMenus();
   });
 })();
+
+/* Live news strip: same format as the live Signal strip (assets/live-strip.js).
+   Fetches the live data/live.json (CORS *), renders nothing on failure. */
+(function(){
+  var SIGROOT = "https://signal.luzovi.com/";
+  function ist(iso, o){
+    var opts = { timeZone: "Asia/Kolkata" };
+    for (var k in o) opts[k] = o[k];
+    return new Date(iso).toLocaleString("en-GB", opts);
+  }
+  function hm(iso){ return ist(iso, { hour: "2-digit", minute: "2-digit", hour12: false }); }
+  function esc(s){ return String(s).replace(/[&<>"]/g, function(c){ return {"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c]; }); }
+  var mount = document.getElementById("liveStripMount");
+  if(!mount) return;
+  fetch(SIGROOT + "data/live.json?" + Math.floor(Date.now() / 60000)).then(function(r){ return r.json(); }).then(function(d){
+    if(!d || !d.items || !d.items.length) return;
+    var today = ist(new Date().toISOString(), { day: "numeric", month: "short" });
+    var upd = ist(d.updated, { day: "numeric", month: "short" });
+    var stamp = "Updated " + hm(d.updated) + " IST" + (upd !== today ? " \u00b7 " + upd : "") + " \u00b7 up to " + (d.delay_hours || 2) + " hours behind";
+    var one = d.items.map(function(it){
+      return '<a href="' + SIGROOT + 'live/#' + esc(it.id) + '"><b>' + hm(it.published) + ' \u00b7 ' + esc(it.category) + '</b> ' + esc(it.headline) + '</a>';
+    }).join('<span class="ls-sep">\u2022</span>');
+    var half = one + '<span class="ls-sep">\u2022</span>' + one + '<span class="ls-sep">\u2022</span>' + one + '<span class="ls-sep">\u2022</span>';
+    var el = document.createElement("div");
+    el.className = "live-strip";
+    el.setAttribute("role", "region");
+    el.setAttribute("aria-label", "Live news");
+    el.innerHTML = '<a class="ls-label" href="' + SIGROOT + 'live/"><span class="ls-ring" aria-hidden="true"></span>Live news</a><span class="ls-meta">' + stamp + '</span><div class="ls-trk"><div class="ls-mv">' + half + half + '</div></div>';
+    mount.appendChild(el);
+    var mv = el.querySelector(".ls-mv");
+    if(mv){ var w = mv.scrollWidth / 2; mv.style.animationDuration = Math.max(30, Math.round(w / 45)) + "s"; }
+  }).catch(function(){});
+})();
