@@ -14,11 +14,12 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/luzovi.css">
+<script>try{var _lt=localStorage.getItem("luzovi_theme")||localStorage.getItem("luzovi-theme");if(_lt==="dark"){document.documentElement.setAttribute("data-theme","dark");}else if(_lt==="mono"){document.documentElement.setAttribute("data-theme","light");document.documentElement.setAttribute("data-tone","mono");}else{document.documentElement.setAttribute("data-theme","light");}}catch(e){}</script>
 </head>
 <body>
 <div class="sg-shell">
   <div class="sg-in"><div class="sg-top">
-    <a class="sg-wm" href="https://signal.luzovi.com/">The <em>Signal</em><span class="sg-by">by Luzovi</span></a>
+    <a class="sg-logo" href="https://signal.luzovi.com/" aria-label="Luzovi home"><span class="sg-logo-chip"><span class="sg-logo-crop"><img class="sg-logo-img" src="../assets/luzovi-logo.png" alt="Luzovi"></span></span><span class="sg-logo-word">LUZOVI</span></a>
     <nav class="sg-tabs" aria-label="Main"><a class="sg-tab" href="https://signal.luzovi.com/">Home</a><button type="button" class="sg-tab on" data-menu="1"><span class="n">01</span>Learning Space <i>&#9662;</i></button><a class="sg-tab" href="https://signal.luzovi.com/#podcast"><span class="n">02</span>Podcast</a><a class="sg-tab" href="https://signal.luzovi.com/#research"><span class="n">03</span>Articles</a><a class="sg-tab" href="https://signal.luzovi.com/#feed"><span class="n">04</span>RSS Feed</a><a class="sg-tab" href="https://signal.luzovi.com/#brief"><span class="n">05</span>Signal Brief</a><a class="sg-tab" href="https://signal.luzovi.com/live/">Live news</a></nav>
     <button type="button" class="sg-themeb" aria-label="Switch theme">&#9789;</button>
     <button type="button" class="sg-menub" aria-label="Menu" aria-expanded="false">&#9776;</button>
@@ -87,13 +88,45 @@
     <span class="box-meta">5 puzzles, new daily</span>
     <span class="box-go"><span class="box-cue">Show puzzles</span> &darr;</span>
   </button>
-  <div class="box-body" id="puzzle-list" hidden>
-    <a class="mini-link" href="https://signal.luzovi.com/games/#queens"><span class="ml-name">Kings</span><span class="ml-desc">Place one king in every row, column and colour region, with none touching.</span></a>
-    <a class="mini-link" href="https://signal.luzovi.com/games/#sudoku"><span class="ml-name">Mini Sudoku</span><span class="ml-desc">Fill the 6 by 6 grid so every row, column and box holds 1 to 6.</span></a>
-    <a class="mini-link" href="https://signal.luzovi.com/games/#trail"><span class="ml-name">Trail</span><span class="ml-desc">Draw one path through every square, in number order, around the walls.</span></a>
-    <a class="mini-link" href="https://signal.luzovi.com/games/#gems"><span class="ml-name">Double Up</span><span class="ml-desc">Merge equal numbers, use the wildcards, and finish with a single tile.</span></a>
-    <a class="mini-link" href="https://signal.luzovi.com/games/#double"><span class="ml-name">Fox &amp; Penguin</span><span class="ml-desc">Three of each in every row and column, never three the same in a row.</span></a>
-  </div>
+</div>
+<div class="box-panel" id="puzzle-list" hidden>
+<div class="boxgrid boxgrid--roomy">
+<a class="box t-quantum" href="https://signal.luzovi.com/games/#queens">
+  <span class="box-no">01</span>
+  <span class="box-title">Kings</span>
+  <span class="box-desc">Place one king in every row, column and colour region, with none touching.</span>
+  <span class="box-meta">Daily puzzle &middot; Once a day</span>
+  <span class="box-go">Play game &rarr;</span>
+</a>
+<a class="box t-ai" href="https://signal.luzovi.com/games/#sudoku">
+  <span class="box-no">02</span>
+  <span class="box-title">Mini Sudoku</span>
+  <span class="box-desc">Fill the 6 by 6 grid so every row, column and box holds 1 to 6.</span>
+  <span class="box-meta">Daily puzzle &middot; Once a day</span>
+  <span class="box-go">Play game &rarr;</span>
+</a>
+<a class="box t-cloud" href="https://signal.luzovi.com/games/#trail">
+  <span class="box-no">03</span>
+  <span class="box-title">Trail</span>
+  <span class="box-desc">Draw one path through every square, in number order, around the walls.</span>
+  <span class="box-meta">Daily puzzle &middot; Once a day</span>
+  <span class="box-go">Play game &rarr;</span>
+</a>
+<a class="box t-cyber" href="https://signal.luzovi.com/games/#gems">
+  <span class="box-no">04</span>
+  <span class="box-title">Fox &amp; Penguin</span>
+  <span class="box-desc">Three of each in every row and column, never three the same in a row.</span>
+  <span class="box-meta">Daily puzzle &middot; Once a day</span>
+  <span class="box-go">Play game &rarr;</span>
+</a>
+<a class="box t-founders" href="https://signal.luzovi.com/games/#double">
+  <span class="box-no">05</span>
+  <span class="box-title">Double Up</span>
+  <span class="box-desc">Merge equal numbers, use the wildcards, and finish with a single tile.</span>
+  <span class="box-meta">Daily puzzle &middot; Once a day</span>
+  <span class="box-go">Play game &rarr;</span>
+</a>
+</div>
 </div>
 <div class="box t-ai soon">
   <span class="box-no">02</span>

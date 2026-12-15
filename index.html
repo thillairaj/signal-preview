@@ -3,6 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="robots" content="noindex, nofollow"><script src="assets/signal-theme.js?v=20261126t"></script>
+<script>try{var _lt=localStorage.getItem("luzovi_theme");if(_lt==="mono"){document.documentElement.setAttribute("data-tone","mono");}}catch(e){}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Luzovi: Free learning for curious minds</title>
 <meta name="description" content="Luzovi is a free learning portal. Four towers, all free: The Signal, Learning, Games and Tools. No sign up, no fees.">
@@ -46,10 +47,54 @@
 <header class="masthead front-masthead lv-masthead">
   <h1 class="brand-h lv-brand" title="Luzovi — back to the top"><span class="lv-logo-chip"><span class="lv-logo-crop"><img class="lv-logo-img" src="assets/luzovi-logo.png" alt="Luzovi"></span></span><span class="lv-brand-text"><span class="lv-word"><span class="lv-rule" aria-hidden="true"></span>LUZOVI<span class="lv-rule" aria-hidden="true"></span></span><span class="lv-tagline">Learn. Share. Grow.</span></span></h1>
   <nav class="top-tabs lv-nav" id="topTabs" aria-label="Towers">
-    <a class="lv-nav-link" href="luzovi/signal.html">The Signal</a>
-    <a class="lv-nav-link" href="luzovi/learning.html">Learning</a>
-    <a class="lv-nav-link" href="luzovi/games.html">Games</a>
-    <a class="lv-nav-link" href="luzovi/tools.html">Tools</a>
+    <a class="lv-nav-link lv-nav-home is-selected" href="#home-view" aria-current="page">Home</a>
+    <div class="lv-drop">
+      <button class="lv-nav-link lv-drop-btn" type="button" id="lvDropBtnSignal" aria-haspopup="true" aria-expanded="false" aria-controls="lvDropSignal">The Signal <span class="lv-caret" aria-hidden="true">&#9662;</span></button>
+      <ul class="lv-menu" id="lvDropSignal" role="menu" hidden>
+        <li><a class="lv-menu-it" role="menuitem" href="#tower-signal">Daily Brief</a></li>
+        <li><a class="lv-menu-it" role="menuitem" href="#liveStripMount">Live news</a></li>
+        <li><a class="lv-menu-it" role="menuitem" href="#hrDeskH">Articles</a></li>
+        <li><a class="lv-menu-it" role="menuitem" href="#hrPodH">Podcasts</a></li>
+        <li><a class="lv-menu-it" role="menuitem" href="#hrWireH">RSS feed</a></li>
+        <li class="lv-menu-sep" aria-hidden="true"></li>
+        <li><a class="lv-menu-it lv-menu-all" role="menuitem" href="luzovi/signal.html">All of The Signal &rarr;</a></li>
+      </ul>
+    </div>
+    <div class="lv-drop">
+      <button class="lv-nav-link lv-drop-btn" type="button" id="lvDropBtnLearning" aria-haspopup="true" aria-expanded="false" aria-controls="lvDropLearning">Learning <span class="lv-caret" aria-hidden="true">&#9662;</span></button>
+      <ul class="lv-menu" id="lvDropLearning" role="menu" hidden>
+        <li><a class="lv-menu-it" role="menuitem" href="#tower-learning" data-panel="hr-fmt-videos">Videos</a></li>
+        <li><a class="lv-menu-it" role="menuitem" href="#tower-learning" data-panel="hr-fmt-decks">Decks</a></li>
+        <li><a class="lv-menu-it" role="menuitem" href="#tower-learning" data-panel="hr-fmt-explainers">Explainers</a></li>
+        <li><a class="lv-menu-it" role="menuitem" href="#tower-learning" data-panel="hr-fmt-tables">Periodic Tables</a></li>
+        <li><a class="lv-menu-it" role="menuitem" href="#tower-learning" data-panel="hr-fmt-podcast">Podcast</a></li>
+        <li><a class="lv-menu-it" role="menuitem" href="#tower-learning" data-panel="hr-fmt-roleplays">Role-plays</a></li>
+        <li><a class="lv-menu-it" role="menuitem" href="#tower-learning" data-panel="hr-fmt-labs">Labs</a></li>
+        <li><a class="lv-menu-it" role="menuitem" href="#tower-learning" data-panel="hr-fmt-play">Play</a></li>
+        <li class="lv-menu-sep" aria-hidden="true"></li>
+        <li><a class="lv-menu-it lv-menu-all" role="menuitem" href="luzovi/learning.html">All learning &rarr;</a></li>
+      </ul>
+    </div>
+    <div class="lv-drop">
+      <button class="lv-nav-link lv-drop-btn" type="button" id="lvDropBtnGames" aria-haspopup="true" aria-expanded="false" aria-controls="lvDropGames">Games <span class="lv-caret" aria-hidden="true">&#9662;</span></button>
+      <ul class="lv-menu" id="lvDropGames" role="menu" hidden>
+        <li><a class="lv-menu-it" role="menuitem" href="#hr-games-puzzles">Daily Puzzles</a></li>
+        <li><a class="lv-menu-it" role="menuitem" href="#hr-games-soon">Stress Busters</a></li>
+        <li><a class="lv-menu-it" role="menuitem" href="#hr-games-soon">Play Room</a></li>
+        <li class="lv-menu-sep" aria-hidden="true"></li>
+        <li><a class="lv-menu-it lv-menu-all" role="menuitem" href="luzovi/games.html">All games &rarr;</a></li>
+      </ul>
+    </div>
+    <div class="lv-drop">
+      <button class="lv-nav-link lv-drop-btn" type="button" id="lvDropBtnTools" aria-haspopup="true" aria-expanded="false" aria-controls="lvDropTools">Tools <span class="lv-caret" aria-hidden="true">&#9662;</span></button>
+      <ul class="lv-menu" id="lvDropTools" role="menu" hidden>
+        <li><a class="lv-menu-it" role="menuitem" href="#hr-tools-pdf">PDF &amp; Documents</a></li>
+        <li><a class="lv-menu-it" role="menuitem" href="#hr-tools-images">Images</a></li>
+        <li><a class="lv-menu-it" role="menuitem" href="#hr-tools-audio">Audio</a></li>
+        <li class="lv-menu-sep" aria-hidden="true"></li>
+        <li><a class="lv-menu-it lv-menu-all" role="menuitem" href="https://tools.luzovi.com">All 29 tools &rarr;</a></li>
+      </ul>
+    </div>
   </nav>
 </header>
 <div class="masthead-right sg-statusrow">
@@ -79,7 +124,7 @@
         </a>
         <a class="hr-room hr-room--learning" href="#tower-learning">
           <span class="hr-room-no">02</span>
-          <span class="hr-room-body"><span class="hr-room-title">Learning</span><span class="hr-room-desc">Videos, explainers, labs, decks, play, tables, role-plays and podcasts. Eight ways to learn, all free.</span></span>
+          <span class="hr-room-body"><span class="hr-room-title">Learning</span><span class="hr-room-desc">Videos, decks, explainers, periodic tables, podcasts, role-plays, labs and play. Eight ways to learn, all free.</span></span>
           <span class="hr-room-meta">Eight ways to learn</span>
           <span class="hr-room-go">See the topics &darr;</span>
         </a>
@@ -100,7 +145,7 @@
 
     <div class="hr-band hr-band--dark" id="tower-signal">
       <div class="hr-cols">
-      <section class="hr-brief" aria-labelledby="hrBriefH">
+      <section class="hr-brief hr-topic-card" aria-labelledby="hrBriefH">
         <p class="hr-tower hr-tower--signal">Tower 01 &middot; The Signal</p>
         <div class="hr-sec-head">
           <div>
@@ -119,7 +164,7 @@
         </div>
       </section>
 
-      <aside class="hr-wire" aria-labelledby="hrWireH">
+      <aside class="hr-wire hr-topic-card" aria-labelledby="hrWireH">
         <p class="hr-tower hr-tower--signal">Tower 01 &middot; The Signal</p>
         <div class="hr-sec-head">
           <div>
@@ -149,19 +194,12 @@
             <span class="hm-chip">Source · Cloudflare Status</span>
             <span class="hr-share-slot"></span>
           </article>
-          <article class="hr-wire-item hm-ritem hr-filterable" data-hm-wire="3" data-topic="Cloud &amp; DevOps" data-ext="https://www.cloudflarestatus.com/incidents/iewf2xecgane">
-            <p class="hm-meta">On the wire · Cloudflare Status</p>
-            <h4>SCL (Santiago) on 2026-12-17</h4>
-            <p class="hr-wire-sum">Dec 12 , 21:22 UTC Scheduled - We will be performing scheduled maintenance in SCL (Santiago) datacenter on 2026-12-17 between 06:00 and …</p>
-            <span class="hm-chip">Source · Cloudflare Status</span>
-            <span class="hr-share-slot"></span>
-          </article>
         </div>
         <button class="hm-go" type="button" data-goto="feed">Open the RSS feed →</button>
       </aside>
     </div>
 
-    <section class="hr-desk" aria-labelledby="hrDeskH">
+    <section class="hr-desk hr-topic-card" aria-labelledby="hrDeskH">
       <p class="hr-tower hr-tower--signal">Tower 01 &middot; The Signal</p>
       <div class="hr-sec-head">
         <div>
@@ -185,10 +223,17 @@
           <span class="hm-chip">Brief</span>
           <span class="hr-share-slot"></span>
         </article>
+        <article class="hr-art-card hm-ritem hr-filterable" data-hm-art="2" data-goto="research" data-art-id="2026-12-09-bluequbit-riken-butterfly-effect">
+          <p class="hm-meta">Brief &middot; 9 Dec 2026</p>
+          <h4>Did BlueQubit and RIKEN Just Measure a Quantum Advantage?</h4>
+          <p class="hr-art-sum">A butterfly effect test on Helios ran 1,000 times more efficiently, and an AI agent found the trick.</p>
+          <span class="hm-chip">Brief</span>
+          <span class="hr-share-slot"></span>
+        </article>
       </div>
     </section>
 
-    <section class="hr-pod" aria-labelledby="hrPodH">
+    <section class="hr-pod hr-topic-card" aria-labelledby="hrPodH">
       <p class="hr-tower hr-tower--signal">Tower 01 &middot; The Signal</p>
       <div class="hr-sec-head">
         <div>
@@ -240,7 +285,7 @@
       <div class="hr-sec-head">
         <div>
           <h2 class="hr-h2" id="hrLearnH">Learning</h2>
-          <p class="hr-sec-sub">Eight ways to learn: watch videos, explore explainers, try labs, study decks, play learning games, decode periodic tables, practise role-plays and listen to podcasts.</p>
+          <p class="hr-sec-sub">Eight ways to learn: watch videos, study decks, explore explainers, decode periodic tables, listen to podcasts, practise role-plays, try labs and play learning games.</p>
         </div>
         <a class="hm-go" href="luzovi/learning.html">All learning &rarr;</a>
       </div>
@@ -291,79 +336,8 @@
         </div>
         </div>
         <div class="hr-fmt-box">
-          <button class="hr-fmt" type="button" data-expand aria-expanded="false" aria-controls="hr-fmt-explainers" data-open-text="Show explainers" data-close-text="Hide explainers">
-            <span class="hr-fmt-no">02</span>
-            <span class="hr-fmt-title">Explainers</span>
-            <span class="hr-fmt-desc">Explore: interactive diagrams of real systems, part by part.</span>
-            <span class="hr-fmt-go"><span class="box-cue">Show explainers</span> &darr;</span>
-          </button>
-        </div>
-        <div class="hr-fmt-panel" id="hr-fmt-explainers" hidden>
-
-        <p class="hr-panel-note"><strong>Interactive Explainers</strong> <span class="hm-chip">New · 3 explainers</span></p>
-        <div class="hr-door-grid hr-door-grid-3">
-          <section class="hr-door" data-href="explainers/ai.html" data-share-title="AI Explainers · The Signal" data-share-desc="How an LLM answers a prompt, part by part." data-share-inside="1 interactive explainer live" data-share-link="https://signal.luzovi.com/explainers/ai.html" data-share-tag="#Learning" data-share-image="https://signal.luzovi.com/assets/og/explainers/hub-ai.png">
-            <p class="hm-meta">Interactive Explainers · AI</p>
-            <h3 class="hr-door-title">AI Explainers</h3>
-            <p class="hr-door-desc">How an LLM answers a prompt, live now, with Inside a GPU and Inside an AI training cluster to come.</p>
-            <span class="hr-door-open">Open family deck →</span>
-            <span class="hr-share-slot"></span>
-          </section>
-          <section class="hr-door" data-href="explainers/quantum.html" data-share-title="Quantum Explainers · The Signal" data-share-desc="A superconducting quantum computer, part by part." data-share-inside="1 interactive explainer live" data-share-link="https://signal.luzovi.com/explainers/quantum.html" data-share-tag="#Learning" data-share-image="https://signal.luzovi.com/assets/og/explainers/hub-quantum.png">
-            <p class="hm-meta">Interactive Explainers · Quantum</p>
-            <h3 class="hr-door-title">Quantum Explainers</h3>
-            <p class="hr-door-desc">Four topics in one family deck: the superconducting computer live now, trapped ion and neutral atom coming next, surface code to come.</p>
-            <span class="hr-door-open">Open family deck →</span>
-            <span class="hr-share-slot"></span>
-          </section>
-          <section class="hr-door" data-href="explainers/cloud-devops.html" data-share-title="Cloud &amp; DevOps Explainers · The Signal" data-share-desc="Journey of a web request, part by part." data-share-inside="1 interactive explainer live" data-share-link="https://signal.luzovi.com/explainers/cloud-devops.html" data-share-tag="#Learning" data-share-image="https://signal.luzovi.com/assets/og/explainers/hub-cloud-devops.png">
-            <p class="hm-meta">Interactive Explainers · Cloud &amp; DevOps</p>
-            <h3 class="hr-door-title">Cloud &amp; DevOps Explainers</h3>
-            <p class="hr-door-desc">Journey of a web request, live now, with Inside a cloud data centre and the Kubernetes cluster explorer to come.</p>
-            <span class="hr-door-open">Open family deck →</span>
-            <span class="hr-share-slot"></span>
-          </section>
-        </div>
-        </div>
-        <div class="hr-fmt-box">
-          <button class="hr-fmt" type="button" data-expand aria-expanded="false" aria-controls="hr-fmt-labs" data-open-text="Show labs" data-close-text="Hide labs">
-            <span class="hr-fmt-no">03</span>
-            <span class="hr-fmt-title">Labs</span>
-            <span class="hr-fmt-desc">Try: hands-on technical tools that run in your browser.</span>
-            <span class="hr-fmt-go"><span class="box-cue">Show labs</span> &darr;</span>
-          </button>
-        </div>
-        <div class="hr-fmt-panel" id="hr-fmt-labs" hidden>
-        <div class="hr-door-grid hr-door-grid-4">
-          <section class="hr-door" data-href="https://tools.luzovi.com/#ai">
-            <p class="hm-meta">Labs &middot; AI</p>
-            <h3 class="hr-door-title">AI Labs</h3>
-            <p class="hr-door-desc">Prompt Builder, Prompt Optimizer, Token Counter and Cost, AI-Safe Text Cleaner, Agent Prompt Builder.</p>
-            <span class="hr-door-open">Open labs &rarr;</span>
-          </section>
-          <section class="hr-door" data-href="https://tools.luzovi.com/#quantum">
-            <p class="hm-meta">Labs &middot; Quantum</p>
-            <h3 class="hr-door-title">Quantum Labs</h3>
-            <p class="hr-door-desc">Bloch Sphere Explorer, Quantum Circuit Simulator, BB84 Key Exchange.</p>
-            <span class="hr-door-open">Open labs &rarr;</span>
-          </section>
-          <section class="hr-door" data-href="https://tools.luzovi.com/#devops">
-            <p class="hm-meta">Labs &middot; Cloud &amp; DevOps</p>
-            <h3 class="hr-door-title">Cloud &amp; DevOps Labs</h3>
-            <p class="hr-door-desc">JSON and YAML Formatter, Cron Explainer, Subnet Calculator, Uptime and SLA Calculator.</p>
-            <span class="hr-door-open">Open labs &rarr;</span>
-          </section>
-          <section class="hr-door" data-href="https://tools.luzovi.com/#security">
-            <p class="hm-meta">Labs &middot; Cybersecurity</p>
-            <h3 class="hr-door-title">Cybersecurity Labs</h3>
-            <p class="hr-door-desc">Password Generator, Hash and Checksum, JWT Decoder, CVSS Calculator.</p>
-            <span class="hr-door-open">Open labs &rarr;</span>
-          </section>
-        </div>
-        </div>
-        <div class="hr-fmt-box">
           <button class="hr-fmt" type="button" data-expand aria-expanded="false" aria-controls="hr-fmt-decks" data-open-text="Show decks" data-close-text="Hide decks">
-            <span class="hr-fmt-no">04</span>
+            <span class="hr-fmt-no">02</span>
             <span class="hr-fmt-title">Decks</span>
             <span class="hr-fmt-desc">Study: learn cards, flashcards and a quiz for every topic.</span>
             <span class="hr-fmt-go"><span class="box-cue">Show decks</span> &darr;</span>
@@ -408,49 +382,43 @@
         <p class="hr-panel-note">Learn → Flashcards → Quiz: ten questions per topic. New topics unlock every Wednesday until all four decks are complete.</p>
         </div>
         <div class="hr-fmt-box">
-          <button class="hr-fmt" type="button" data-expand aria-expanded="false" aria-controls="hr-fmt-play" data-open-text="Show games" data-close-text="Hide games">
-            <span class="hr-fmt-no">05</span>
-            <span class="hr-fmt-title">Play</span>
-            <span class="hr-fmt-desc">Play: learning games built on deck and table terms.</span>
-            <span class="hr-fmt-go"><span class="box-cue">Show games</span> &darr;</span>
+          <button class="hr-fmt" type="button" data-expand aria-expanded="false" aria-controls="hr-fmt-explainers" data-open-text="Show explainers" data-close-text="Hide explainers">
+            <span class="hr-fmt-no">03</span>
+            <span class="hr-fmt-title">Explainers</span>
+            <span class="hr-fmt-desc">Explore: interactive diagrams of real systems, part by part.</span>
+            <span class="hr-fmt-go"><span class="box-cue">Show explainers</span> &darr;</span>
           </button>
         </div>
-        <div class="hr-fmt-panel" id="hr-fmt-play" hidden>
-        <div class="hr-door-grid hr-door-grid-4">
-          <section class="hr-door" data-href="games/#guess" data-share-title="Games · The Signal" data-share-desc="Five daily puzzles and four learning games from The Signal. New puzzles every day at 00:00 IST." data-share-inside="9 games · new puzzles daily" data-share-link="https://signal.luzovi.com/games/" data-share-tag="#Games" data-share-image="https://signal.luzovi.com/assets/og/home.png">
-            <p class="hm-meta">Learn and play · Unlimited</p>
-            <h3 class="hr-door-title">Guess the Group</h3>
-            <p class="hr-door-desc">Name what the clues share. Choose AI, Quantum, Cloud or Security.</p>
-            <span class="hr-door-open">Play game &rarr;</span>
+        <div class="hr-fmt-panel" id="hr-fmt-explainers" hidden>
+
+        <p class="hr-panel-note"><strong>Interactive Explainers</strong> <span class="hm-chip">New · 3 explainers</span></p>
+        <div class="hr-door-grid hr-door-grid-3">
+          <section class="hr-door" data-href="explainers/ai.html" data-share-title="AI Explainers · The Signal" data-share-desc="How an LLM answers a prompt, part by part." data-share-inside="1 interactive explainer live" data-share-link="https://signal.luzovi.com/explainers/ai.html" data-share-tag="#Learning" data-share-image="https://signal.luzovi.com/assets/og/explainers/hub-ai.png">
+            <p class="hm-meta">Interactive Explainers · AI</p>
+            <h3 class="hr-door-title">AI Explainers</h3>
+            <p class="hr-door-desc">How an LLM answers a prompt, live now, with Inside a GPU and Inside an AI training cluster to come.</p>
+            <span class="hr-door-open">Open family deck →</span>
             <span class="hr-share-slot"></span>
           </section>
-<section class="hr-door" data-href="games/#ladder" data-share-title="Games · The Signal" data-share-desc="Five daily puzzles and four learning games from The Signal. New puzzles every day at 00:00 IST." data-share-inside="9 games · new puzzles daily" data-share-link="https://signal.luzovi.com/games/" data-share-tag="#Games" data-share-image="https://signal.luzovi.com/assets/og/home.png">
-            <p class="hm-meta">Learn and play · Unlimited</p>
-            <h3 class="hr-door-title">Term Ladder</h3>
-            <p class="hr-door-desc">Match the terms, then put the steps in order.</p>
-            <span class="hr-door-open">Play game →</span>
+          <section class="hr-door" data-href="explainers/quantum.html" data-share-title="Quantum Explainers · The Signal" data-share-desc="A superconducting quantum computer, part by part." data-share-inside="1 interactive explainer live" data-share-link="https://signal.luzovi.com/explainers/quantum.html" data-share-tag="#Learning" data-share-image="https://signal.luzovi.com/assets/og/explainers/hub-quantum.png">
+            <p class="hm-meta">Interactive Explainers · Quantum</p>
+            <h3 class="hr-door-title">Quantum Explainers</h3>
+            <p class="hr-door-desc">Four topics in one family deck: the superconducting computer live now, trapped ion and neutral atom coming next, surface code to come.</p>
+            <span class="hr-door-open">Open family deck →</span>
             <span class="hr-share-slot"></span>
           </section>
-<section class="hr-door" data-href="games/#path" data-share-title="Games · The Signal" data-share-desc="Five daily puzzles and four learning games from The Signal. New puzzles every day at 00:00 IST." data-share-inside="9 games · new puzzles daily" data-share-link="https://signal.luzovi.com/games/" data-share-tag="#Games" data-share-image="https://signal.luzovi.com/assets/og/home.png">
-            <p class="hm-meta">Learn and play · Unlimited</p>
-            <h3 class="hr-door-title">Path Words</h3>
-            <p class="hr-door-desc">Trace the hidden terms letter by letter.</p>
-            <span class="hr-door-open">Play game →</span>
-            <span class="hr-share-slot"></span>
-          </section>
-<section class="hr-door" data-href="games/#duel" data-share-title="Answer Duel" data-share-desc="Tap the right card" data-share-inside="988 terms in the pool, two players, one board" data-share-link="https://signal.luzovi.com/games/#duel" data-share-tag="#Games" data-share-image="https://signal.luzovi.com/assets/og/games/answer-duel.png">
-            <p class="hm-meta">Learn and play · Unlimited, 2 players</p>
-            <h3 class="hr-door-title">Answer Duel</h3>
-            <p class="hr-door-desc">Drag the right card to the question. Play solo or duel a friend.</p>
-            <span class="hr-door-open">Play game →</span>
+          <section class="hr-door" data-href="explainers/cloud-devops.html" data-share-title="Cloud &amp; DevOps Explainers · The Signal" data-share-desc="Journey of a web request, part by part." data-share-inside="1 interactive explainer live" data-share-link="https://signal.luzovi.com/explainers/cloud-devops.html" data-share-tag="#Learning" data-share-image="https://signal.luzovi.com/assets/og/explainers/hub-cloud-devops.png">
+            <p class="hm-meta">Interactive Explainers · Cloud &amp; DevOps</p>
+            <h3 class="hr-door-title">Cloud &amp; DevOps Explainers</h3>
+            <p class="hr-door-desc">Journey of a web request, live now, with Inside a cloud data centre and the Kubernetes cluster explorer to come.</p>
+            <span class="hr-door-open">Open family deck →</span>
             <span class="hr-share-slot"></span>
           </section>
         </div>
-        <p class="hr-panel-note">Duel a friend: play Answer Duel against a friend on the same device. <a href="games/#duel-2p">Open Duel a friend →</a></p>
         </div>
         <div class="hr-fmt-box">
           <button class="hr-fmt" type="button" data-expand aria-expanded="false" aria-controls="hr-fmt-tables" data-open-text="Show tables" data-close-text="Hide tables">
-            <span class="hr-fmt-no">06</span>
+            <span class="hr-fmt-no">04</span>
             <span class="hr-fmt-title">Periodic Tables</span>
             <span class="hr-fmt-desc">Decode: every term as a tile, with a plain explanation.</span>
             <span class="hr-fmt-go"><span class="box-cue">Show tables</span> &darr;</span>
@@ -508,8 +476,34 @@
         </div>
         </div>
         <div class="hr-fmt-box">
+          <button class="hr-fmt" type="button" data-expand aria-expanded="false" aria-controls="hr-fmt-podcast" data-open-text="Show series" data-close-text="Hide series">
+            <span class="hr-fmt-no">05</span>
+            <span class="hr-fmt-title">Podcast</span>
+            <span class="hr-fmt-desc">Listen: a structured learning course in audio, three tracks.</span>
+            <span class="hr-fmt-go"><span class="box-cue">Show series</span> &darr;</span>
+          </button>
+        </div>
+        <div class="hr-fmt-panel" id="hr-fmt-podcast" hidden>
+        <div class="hr-pod-grid hr-pod-grid-1">
+          <section class="hm-ritem hr-filterable" data-goto="podcast" data-series="Technology Learnings">
+            <p class="hm-meta">Mon &middot; Wed &middot; Fri &middot; 7:00 AM IST</p>
+            <h4>Tech Learning Series: 60 of 60</h4>
+            <p>A structured course in audio: Cybersecurity, Infrastructure, Data Engineering, 20 episodes per track, beginner to intermediate, real scenarios.</p>
+            <ul class="hr-itemlist">
+              <li><b>IT Infrastructure &amp; Cloud</b> &middot; 20 episodes</li>
+              <li><b>Cybersecurity &amp; SOC</b> &middot; 20 episodes</li>
+              <li><b>Data Engineering &amp; Analytics</b> &middot; 20 episodes</li>
+            </ul>
+            <span class="hm-chip">Infra 20/20</span>
+            <span class="hm-chip">Cyber 20/20</span>
+            <span class="hm-chip">Data 20/20</span>
+            <span class="hr-share-slot"></span>
+          </section>
+        </div>
+        </div>
+<div class="hr-fmt-box">
           <button class="hr-fmt" type="button" data-expand aria-expanded="false" aria-controls="hr-fmt-roleplays" data-open-text="Show role plays" data-close-text="Hide role plays">
-            <span class="hr-fmt-no">07</span>
+            <span class="hr-fmt-no">06</span>
             <span class="hr-fmt-title">Role-plays</span>
             <span class="hr-fmt-desc">Practise: decision simulations from real work.</span>
             <span class="hr-fmt-go"><span class="box-cue">Show role plays</span> &darr;</span>
@@ -533,38 +527,83 @@
         <p class="hr-panel-note">Coming soon: decision simulations from real work.</p>
         </div>
         <div class="hr-fmt-box">
-          <button class="hr-fmt" type="button" data-expand aria-expanded="false" aria-controls="hr-fmt-podcast" data-open-text="Show series" data-close-text="Hide series">
-            <span class="hr-fmt-no">08</span>
-            <span class="hr-fmt-title">Podcast</span>
-            <span class="hr-fmt-desc">Listen: daily AI news, weekly quantum, and a learning course in audio.</span>
-            <span class="hr-fmt-go"><span class="box-cue">Show series</span> &darr;</span>
+          <button class="hr-fmt" type="button" data-expand aria-expanded="false" aria-controls="hr-fmt-labs" data-open-text="Show labs" data-close-text="Hide labs">
+            <span class="hr-fmt-no">07</span>
+            <span class="hr-fmt-title">Labs</span>
+            <span class="hr-fmt-desc">Try: hands-on technical tools that run in your browser.</span>
+            <span class="hr-fmt-go"><span class="box-cue">Show labs</span> &darr;</span>
           </button>
         </div>
-        <div class="hr-fmt-panel" id="hr-fmt-podcast" hidden>
-        <div class="hr-pod-grid">
-          <section class="hm-ritem hr-filterable" data-goto="podcast" data-series="Daily AI Intelligence">
-            <p class="hm-meta">Daily &middot; 6:30 AM IST</p>
-            <h4>Daily AI Intelligence</h4>
-            <p>The day in AI, every morning in about five minutes.</p>
-            <span class="hm-chip">Latest episode</span>
+        <div class="hr-fmt-panel" id="hr-fmt-labs" hidden>
+        <div class="hr-door-grid hr-door-grid-4">
+          <section class="hr-door" data-href="https://tools.luzovi.com/#ai">
+            <p class="hm-meta">Labs &middot; AI</p>
+            <h3 class="hr-door-title">AI Labs</h3>
+            <p class="hr-door-desc">Prompt Builder, Prompt Optimizer, Token Counter and Cost, AI-Safe Text Cleaner, Agent Prompt Builder.</p>
+            <span class="hr-door-open">Open labs &rarr;</span>
           </section>
-          <section class="hm-ritem hr-filterable" data-goto="podcast" data-series="Quantum Intelligence">
-            <p class="hm-meta">Mondays &middot; 08:44 IST &middot; Host: Alex</p>
-            <h4>Quantum Intelligence</h4>
-            <p>Latest episode: IBM&#39;s $30B quantum bet, Google&#39;s first on-campus machine, Atom&#39;s $5.9B valuation</p>
-            <span class="hm-chip">Ep 9 &middot; 14 Dec</span>
+          <section class="hr-door" data-href="https://tools.luzovi.com/#quantum">
+            <p class="hm-meta">Labs &middot; Quantum</p>
+            <h3 class="hr-door-title">Quantum Labs</h3>
+            <p class="hr-door-desc">Bloch Sphere Explorer, Quantum Circuit Simulator, BB84 Key Exchange.</p>
+            <span class="hr-door-open">Open labs &rarr;</span>
           </section>
-          <section class="hm-ritem hr-filterable" data-goto="podcast" data-series="Technology Learnings">
-            <p class="hm-meta">Mon &middot; Wed &middot; Fri &middot; 7:00 AM IST</p>
-            <h4>Tech Learning Series: 60 of 60</h4>
-            <p>A structured course in audio: Cybersecurity, Infrastructure, Data Engineering, 20 episodes per track, beginner to intermediate, real scenarios.</p>
-            <span class="hm-chip">Infra 20/20</span>
-            <span class="hm-chip">Cyber 20/20</span>
-            <span class="hm-chip">Data 20/20</span>
+          <section class="hr-door" data-href="https://tools.luzovi.com/#devops">
+            <p class="hm-meta">Labs &middot; Cloud &amp; DevOps</p>
+            <h3 class="hr-door-title">Cloud &amp; DevOps Labs</h3>
+            <p class="hr-door-desc">JSON and YAML Formatter, Cron Explainer, Subnet Calculator, Uptime and SLA Calculator.</p>
+            <span class="hr-door-open">Open labs &rarr;</span>
+          </section>
+          <section class="hr-door" data-href="https://tools.luzovi.com/#security">
+            <p class="hm-meta">Labs &middot; Cybersecurity</p>
+            <h3 class="hr-door-title">Cybersecurity Labs</h3>
+            <p class="hr-door-desc">Password Generator, Hash and Checksum, JWT Decoder, CVSS Calculator.</p>
+            <span class="hr-door-open">Open labs &rarr;</span>
           </section>
         </div>
         </div>
-      </div>
+        <div class="hr-fmt-box">
+          <button class="hr-fmt" type="button" data-expand aria-expanded="false" aria-controls="hr-fmt-play" data-open-text="Show games" data-close-text="Hide games">
+            <span class="hr-fmt-no">08</span>
+            <span class="hr-fmt-title">Play</span>
+            <span class="hr-fmt-desc">Play: learning games built on deck and table terms.</span>
+            <span class="hr-fmt-go"><span class="box-cue">Show games</span> &darr;</span>
+          </button>
+        </div>
+        <div class="hr-fmt-panel" id="hr-fmt-play" hidden>
+        <div class="hr-door-grid hr-door-grid-4">
+          <section class="hr-door" data-href="games/#guess" data-share-title="Games · The Signal" data-share-desc="Five daily puzzles and four learning games from The Signal. New puzzles every day at 00:00 IST." data-share-inside="9 games · new puzzles daily" data-share-link="https://signal.luzovi.com/games/" data-share-tag="#Games" data-share-image="https://signal.luzovi.com/assets/og/home.png">
+            <p class="hm-meta">Learn and play · Unlimited</p>
+            <h3 class="hr-door-title">Guess the Group</h3>
+            <p class="hr-door-desc">Name what the clues share. Choose AI, Quantum, Cloud or Security.</p>
+            <span class="hr-door-open">Play game &rarr;</span>
+            <span class="hr-share-slot"></span>
+          </section>
+<section class="hr-door" data-href="games/#ladder" data-share-title="Games · The Signal" data-share-desc="Five daily puzzles and four learning games from The Signal. New puzzles every day at 00:00 IST." data-share-inside="9 games · new puzzles daily" data-share-link="https://signal.luzovi.com/games/" data-share-tag="#Games" data-share-image="https://signal.luzovi.com/assets/og/home.png">
+            <p class="hm-meta">Learn and play · Unlimited</p>
+            <h3 class="hr-door-title">Term Ladder</h3>
+            <p class="hr-door-desc">Match the terms, then put the steps in order.</p>
+            <span class="hr-door-open">Play game →</span>
+            <span class="hr-share-slot"></span>
+          </section>
+<section class="hr-door" data-href="games/#path" data-share-title="Games · The Signal" data-share-desc="Five daily puzzles and four learning games from The Signal. New puzzles every day at 00:00 IST." data-share-inside="9 games · new puzzles daily" data-share-link="https://signal.luzovi.com/games/" data-share-tag="#Games" data-share-image="https://signal.luzovi.com/assets/og/home.png">
+            <p class="hm-meta">Learn and play · Unlimited</p>
+            <h3 class="hr-door-title">Path Words</h3>
+            <p class="hr-door-desc">Trace the hidden terms letter by letter.</p>
+            <span class="hr-door-open">Play game →</span>
+            <span class="hr-share-slot"></span>
+          </section>
+<section class="hr-door" data-href="games/#duel" data-share-title="Answer Duel" data-share-desc="Tap the right card" data-share-inside="988 terms in the pool, two players, one board" data-share-link="https://signal.luzovi.com/games/#duel" data-share-tag="#Games" data-share-image="https://signal.luzovi.com/assets/og/games/answer-duel.png">
+            <p class="hm-meta">Learn and play · Unlimited, 2 players</p>
+            <h3 class="hr-door-title">Answer Duel</h3>
+            <p class="hr-door-desc">Drag the right card to the question. Play solo or duel a friend.</p>
+            <span class="hr-door-open">Play game →</span>
+            <span class="hr-share-slot"></span>
+          </section>
+        </div>
+        <p class="hr-panel-note">Duel a friend: play Answer Duel against a friend on the same device. <a href="games/#duel-2p">Open Duel a friend →</a></p>
+        </div>
+              </div>
     </section>
     </div>
 
@@ -578,7 +617,7 @@
         </div>
         <a class="hm-go" href="games/">All games &rarr;</a>
       </div>
-      <div class="hr-door-grid hr-door-grid-5">
+      <div class="hr-games-grid" id="hr-games-puzzles">
           <section class="hr-door" data-href="games/#queens" data-share-title="Kings · The Signal" data-share-desc="Five daily puzzles, new every day at 00:00 IST." data-share-inside="5 puzzles · new daily" data-share-link="https://signal.luzovi.com/games/#queens" data-share-tag="#Games" data-share-image="https://signal.luzovi.com/assets/og/home.png">
             <p class="hm-meta">Daily puzzle &middot; Once a day</p>
             <h3 class="hr-door-title">Kings</h3>
@@ -615,7 +654,7 @@
             <span class="hr-share-slot"></span>
           </section>
       </div>
-      <div class="hr-door-grid hr-door-grid-2">
+      <div class="hr-games-soon" id="hr-games-soon">
           <section class="hr-soon">
             <p class="hm-meta">Coming soon</p>
             <h3 class="hr-door-title">Stress Busters</h3>
@@ -644,24 +683,39 @@
         <a class="hm-go" href="https://tools.luzovi.com">All 29 tools &rarr;</a>
       </div>
       <div class="hr-door-grid hr-door-grid-3">
-          <section class="hr-door" data-href="https://tools.luzovi.com/#documents">
+          <section class="hr-door" id="hr-tools-pdf" data-href="https://tools.luzovi.com/#documents">
             <p class="hm-meta">Free tools &middot; 19 tools</p>
             <h3 class="hr-door-title">PDF &amp; Documents</h3>
             <p class="hr-door-desc">Merge, split, compress and convert PDFs and documents, right in your browser.</p>
+            <ul class="hr-itemlist">
+              <li>Merge PDF</li>
+              <li>Split PDF</li>
+              <li>Compress PDF</li>
+            </ul>
             <span class="hm-chip">19 tools</span>
             <span class="hr-door-open">Open tools &rarr;</span>
           </section>
-          <section class="hr-door" data-href="https://tools.luzovi.com/#images">
+          <section class="hr-door" id="hr-tools-images" data-href="https://tools.luzovi.com/#images">
             <p class="hm-meta">Free tools &middot; 6 tools</p>
             <h3 class="hr-door-title">Images</h3>
             <p class="hr-door-desc">Compress, convert, crop and read text from images, right in your browser.</p>
+            <ul class="hr-itemlist">
+              <li>Compress Image</li>
+              <li>Resize Image</li>
+              <li>Convert Image</li>
+            </ul>
             <span class="hm-chip">6 tools</span>
             <span class="hr-door-open">Open tools &rarr;</span>
           </section>
-          <section class="hr-door" data-href="https://tools.luzovi.com/#audio">
+          <section class="hr-door" id="hr-tools-audio" data-href="https://tools.luzovi.com/#audio">
             <p class="hm-meta">Free tools &middot; 4 tools</p>
             <h3 class="hr-door-title">Audio</h3>
             <p class="hr-door-desc">Convert, merge and transcribe audio, right in your browser.</p>
+            <ul class="hr-itemlist">
+              <li>Audio to Text</li>
+              <li>Trim Audio</li>
+              <li>Merge Audio</li>
+            </ul>
             <span class="hm-chip">4 tools</span>
             <span class="hr-door-open">Open tools &rarr;</span>
           </section>

@@ -240,32 +240,128 @@ html { scroll-behavior: smooth; }
   .lv-nav-link { font-size: 12px; padding: 8px 4px; }
 }
 
-/* ---------- four tower bands: white and dark, alternating (Dec 2026) ----------
-   Rose is out: sections alternate white and near-black, like the
-   enwithai.com pattern (white sections, dark sections). Green and gold
-   stay only as accents (logo, gold rules, tower dots). The green footer
-   is unchanged. */
-.hr-band { border-radius: 18px; padding: 30px 24px; margin: 30px 0; }
-.hr-band--white { background: #FFFFFF; border: 1px solid var(--sg-line); }
-.hr-band--dark { background: #141210; border: 1px solid #141210; }
+/* ---------- three themes: Light, White & Black, Dark (Dec 2026) ----------
+   Light = the previous Signal theme (paper/ink, cream): the tower bands are
+   plain, with no white/black alternation. White & Black (data-tone="mono")
+   alternates white and near-black bands, like the enwithai.com pattern.
+   Dark keeps the alternation with two dark tones. Rose is gone entirely. */
+.hr-band { margin: 30px 0; }
 .hr-band > .hr-cols, .hr-band > .hr-desk, .hr-band > .hr-pod,
 .hr-band > .hr-learn, .hr-band > .hr-games, .hr-band > .hr-tools { margin: 0; }
 .hr-band > * + * { margin-top: 28px; }
+/* White & Black: the bands are rounded bands, white then near-black. */
+html[data-tone="mono"] .hr-band { border-radius: 18px; padding: 30px 24px; }
+html[data-tone="mono"] .hr-band--white { background: #FFFFFF; border: 1px solid var(--sg-line); }
+html[data-tone="mono"] .hr-band--dark { background: #141210; border: 1px solid #141210; }
+/* Dark theme: the bands are rounded bands in two dark tones. */
+[data-theme="dark"] .hr-band { border-radius: 18px; padding: 30px 24px; }
+[data-theme="dark"] .hr-band--white { background: #1B1814; border: 1px solid #2C2720; }
+[data-theme="dark"] .hr-band--dark { background: #0B0908; border: 1px solid #0B0908; }
 /* Dark band: section-level text goes light; the cards inside keep their
-   own surface background and dark text. */
-.hr-band--dark .hr-h2 { color: #F2EDE0; }
-.hr-band--dark .hr-sec-sub { color: #C9C0AF; }
-.hr-band--dark .hr-tower { color: #D8D0BF; }
-.hr-band--dark .hr-panel-note { color: #C9C0AF; }
-.hr-band--dark .hr-panel-note strong { color: #F2EDE0; }
-.hr-band--dark .hr-sec-head .hm-go,
-.hr-band--dark .hr-wire .hm-go { color: #F2EDE0; border-bottom-color: #D5A01A; }
-.hr-band--dark .hr-sec-head .hm-go:hover,
-.hr-band--dark .hr-wire .hm-go:hover { color: #D5A01A; }
-/* Dark theme: keep the alternation with two dark tones. */
-[data-theme="dark"] .hr-band--white { background: #1B1814; }
-[data-theme="dark"] .hr-band--dark { background: #0B0908; }
+   own surface background and dark text. Applies in White & Black and Dark. */
+html[data-tone="mono"] .hr-band--dark .hr-h2, [data-theme="dark"] .hr-band--dark .hr-h2 { color: #F2EDE0; }
+html[data-tone="mono"] .hr-band--dark .hr-sec-sub, [data-theme="dark"] .hr-band--dark .hr-sec-sub { color: #C9C0AF; }
+html[data-tone="mono"] .hr-band--dark .hr-tower, [data-theme="dark"] .hr-band--dark .hr-tower { color: #D8D0BF; }
+html[data-tone="mono"] .hr-band--dark .hr-panel-note, [data-theme="dark"] .hr-band--dark .hr-panel-note { color: #C9C0AF; }
+html[data-tone="mono"] .hr-band--dark .hr-panel-note strong, [data-theme="dark"] .hr-band--dark .hr-panel-note strong { color: #F2EDE0; }
+html[data-tone="mono"] .hr-band--dark .hr-sec-head .hm-go, [data-theme="dark"] .hr-band--dark .hr-sec-head .hm-go,
+html[data-tone="mono"] .hr-band--dark .hr-wire .hm-go, [data-theme="dark"] .hr-band--dark .hr-wire .hm-go { color: #F2EDE0; border-bottom-color: #D5A01A; }
+html[data-tone="mono"] .hr-band--dark .hr-sec-head .hm-go:hover, [data-theme="dark"] .hr-band--dark .hr-sec-head .hm-go:hover,
+html[data-tone="mono"] .hr-band--dark .hr-wire .hm-go:hover, [data-theme="dark"] .hr-band--dark .hr-wire .hm-go:hover { color: #D5A01A; }
 @media (max-width: 900px) {
-  .hr-band { padding: 22px 16px; margin: 22px 0; }
+  .hr-band { margin: 22px 0; }
+  html[data-tone="mono"] .hr-band, [data-theme="dark"] .hr-band { padding: 22px 16px; }
   .hr-band > * + * { margin-top: 22px; }
 }
+
+/* ---------- Home tab + tower dropdowns (Dec 2026) ----------
+   The nav is Home (selected, green) plus four dropdown buttons. The four
+   tabs do NOT navigate away; each opens a menu of that tower's topics. */
+.lv-nav-home.is-selected { background: var(--sg-brand); color: #fff; }
+[data-theme="dark"] .lv-nav-home.is-selected { color: #12100D; }
+.lv-drop { position: relative; }
+.lv-drop-btn { background: none; border: 0; font: inherit; cursor: pointer; }
+.lv-drop-btn[aria-expanded="true"] { color: var(--sg-ink); background: var(--sg-surface); }
+.lv-caret { font-size: 10px; margin-left: 2px; }
+.lv-menu { position: absolute; top: calc(100% + 8px); left: 0; z-index: 500; min-width: 220px; margin: 0; padding: 6px; list-style: none; background: var(--sg-surface); border: 1px solid var(--sg-line); border-radius: 12px; box-shadow: 0 18px 40px rgba(20, 16, 10, .18); }
+.lv-menu-it { display: block; padding: 9px 12px; border-radius: 8px; color: var(--sg-soft); text-decoration: none; font-size: 14px; font-weight: 600; }
+.lv-menu-it:hover, .lv-menu-it:focus-visible { background: #141210; color: #8CC56A; outline: none; }
+.lv-menu-sep { height: 1px; background: var(--sg-line); margin: 6px 4px; list-style: none; }
+.lv-menu-all { color: var(--sg-ink); }
+/* White & Black theme: the shell theme button shows the half icon for mono. */
+html[data-tone="mono"] .sg-themeb .i-half { display: block; }
+/* Phones: the masthead wraps to two rows so all five tabs fit at 375px;
+   the dead menu button hides and the nav takes the full second row. */
+@media (max-width: 760px) {
+  .front-masthead { flex-wrap: wrap; height: auto; min-height: 62px; padding-top: 6px; padding-bottom: 6px; row-gap: 6px; }
+  .front-masthead .lv-nav { order: 3; flex: 1 1 100%; margin: 0; justify-content: flex-start; }
+  .front-masthead .sg-menub { display: none; }
+  [id^="tower-"] { scroll-margin-top: 118px; }
+}
+
+/* ---------- One card per topic, items inside (Dec 2026) ----------
+   Each topic is a single card; its items are rows inside it, three per card. */
+.hr-topic-card { background: var(--sg-surface); border: 1px solid var(--sg-line); border-radius: 16px; padding: 18px 18px 14px; }
+.hr-topic-card .hr-brief-list .hm-ritem,
+.hr-topic-card .hr-wire-item,
+.hr-topic-card .hr-art-card { background: transparent; border: 0; border-top: 1px solid var(--sg-line); border-radius: 0; padding: 14px 2px 10px; }
+.hr-topic-card .hr-brief-list .hm-ritem:first-child,
+.hr-topic-card .hr-wire-item:first-child,
+.hr-topic-card .hr-art-card:first-child { border-top: 0; padding-top: 4px; }
+.hr-topic-card .hr-desk-grid { grid-template-columns: minmax(0, 1fr); }
+.hr-topic-card .hr-pod-feat { margin-bottom: 12px; }
+.hr-pod-grid-1 { grid-template-columns: minmax(0, 1fr); }
+/* Item list inside a card: three named items, gold dots. */
+.hr-itemlist { list-style: none; margin: 10px 0 4px; padding: 0; display: flex; flex-direction: column; gap: 6px; }
+.hr-itemlist li { font-size: 13.5px; line-height: 1.45; color: var(--sg-soft); padding-left: 14px; position: relative; }
+.hr-itemlist li::before { content: ""; position: absolute; left: 0; top: .55em; width: 6px; height: 6px; border-radius: 50%; background: #D5A01A; }
+.hr-itemlist li b { color: var(--sg-ink); font-weight: 700; }
+
+/* ---------- Games: roomier design (Dec 2026) ----------
+   The five puzzles were crammed five across; now three across with more
+   padding and space between cards. */
+.hr-games-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+.hr-games-grid .hr-door { padding: 20px 20px 16px; }
+.hr-games-soon { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; margin-top: 18px; }
+.hr-games-soon .hr-soon { padding: 20px 20px 16px; }
+@media (max-width: 900px) {
+  .hr-games-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 560px) {
+  .hr-games-grid, .hr-games-soon { grid-template-columns: minmax(0, 1fr); }
+}
+
+/* ---------- Hover fix (Dec 2026) ----------
+   On hover a card goes dark; its text turns green so it stays readable.
+   The same rule runs in Light, White & Black and Dark, so the hover
+   works in the dark theme too (it did not change colour there before). */
+.hr-room:hover, .hr-fmt:hover, .hr-door:hover, .hr-soon:hover,
+.hr-pod-feat:hover,
+.hr-topic-card .hr-brief-list .hm-ritem:hover, .hr-topic-card .hr-wire-item:hover,
+.hr-topic-card .hr-art-card:hover, .hr-pod-grid .hm-ritem:hover,
+.hr-brief-list .hm-ritem:hover, .hr-wire-item:hover, .hr-art-card:hover,
+.hr-room:focus-visible, .hr-fmt:focus-visible, .hr-door:focus-visible, .hr-soon:focus-visible,
+.hr-pod-feat:focus-visible,
+.hr-topic-card .hr-brief-list .hm-ritem:focus-visible, .hr-topic-card .hr-wire-item:focus-visible,
+.hr-topic-card .hr-art-card:focus-visible, .hr-pod-grid .hm-ritem:focus-visible,
+.hr-brief-list .hm-ritem:focus-visible, .hr-wire-item:focus-visible, .hr-art-card:focus-visible {
+  background: #141210; border-color: #141210;
+}
+.hr-room:hover *, .hr-fmt:hover *, .hr-door:hover *, .hr-soon:hover *,
+.hr-pod-feat:hover *,
+.hr-topic-card .hr-brief-list .hm-ritem:hover *, .hr-topic-card .hr-wire-item:hover *,
+.hr-topic-card .hr-art-card:hover *, .hr-pod-grid .hm-ritem:hover *,
+.hr-brief-list .hm-ritem:hover *, .hr-wire-item:hover *, .hr-art-card:hover *,
+.hr-room:focus-visible *, .hr-fmt:focus-visible *, .hr-door:focus-visible *, .hr-soon:focus-visible *,
+.hr-pod-feat:focus-visible *,
+.hr-topic-card .hr-brief-list .hm-ritem:focus-visible *, .hr-topic-card .hr-wire-item:focus-visible *,
+.hr-topic-card .hr-art-card:focus-visible *, .hr-pod-grid .hm-ritem:focus-visible *,
+.hr-brief-list .hm-ritem:focus-visible *, .hr-wire-item:focus-visible *, .hr-art-card:focus-visible * {
+  color: #8CC56A !important;
+}
+.hr-room:hover .hr-itemlist li::before, .hr-fmt:hover .hr-itemlist li::before,
+.hr-door:hover .hr-itemlist li::before, .hr-soon:hover .hr-itemlist li::before,
+.hr-pod-grid .hm-ritem:hover .hr-itemlist li::before,
+.hr-topic-card .hr-art-card:hover .hr-itemlist li::before { background: #8CC56A; }
+.hr-room:hover .hr-room-go, .hr-fmt:hover .hr-fmt-go, .hr-door:hover .hr-door-open,
+.hr-soon:hover .hr-door-title, .hr-pod-feat:hover .pod-text-btn { border-bottom-color: #8CC56A; }

@@ -59,19 +59,116 @@
     }
   });
 
-  /* ---------- Rose theme is out (Dec 2026): the toggle cycles light and
-     dark only. If Rose was saved, move to Light. ---------- */
+  /* ---------- Three themes (Dec 2026): Light, White & Black, Dark ----------
+     Rose is gone entirely. White & Black ("mono") is Light plus
+     data-tone="mono" on <html>; the shared theme engine keeps the saved
+     value as Light and the guard in signal-theme.js leaves a non-rose
+     tone alone. This wrapper is what the shell's theme button calls:
+     it owns order, names, get, set and next, so the button label and
+     the tooltip show the right theme name. */
   (function () {
-    var T = window.SignalTheme;
-    if (!T) return;
-    if (T.get() === "rose") T.set("light");
-    var origNext = T.next.bind(T);
-    T.next = function () {
-      var n = origNext();
-      if (n === "rose") n = origNext();
-      return n;
+    var T0 = window.SignalTheme;
+    if (!T0) return;
+    var KEY = "luzovi_theme";
+    var ORDER = ["light", "mono", "dark"];
+    var NAMES = { light: "Light", mono: "White & Black", dark: "Dark" };
+    var state = "light";
+    function paint(t) {
+      if (t === "mono") { T0.set("light"); document.documentElement.setAttribute("data-tone", "mono"); }
+      else { T0.set(t); }
+    }
+    function fire(t) {
+      try { document.dispatchEvent(new CustomEvent("signal-theme", { detail: { theme: t, name: NAMES[t] } })); } catch (e) {}
+    }
+    function read() {
+      try {
+        var sv = localStorage.getItem(KEY);
+        if (ORDER.indexOf(sv) > -1) return sv;
+      } catch (e) {}
+      var g = T0.get();
+      return g === "rose" ? "light" : g;
+    }
+    state = read();
+    window.SignalTheme = {
+      order: ORDER.slice(),
+      names: NAMES,
+      get: function () { return state; },
+      set: function (t) {
+        if (ORDER.indexOf(t) < 0) return state;
+        state = t;
+        paint(t);
+        try { localStorage.setItem(KEY, t); } catch (e) {}
+        fire(t);
+        return state;
+      },
+      next: function () {
+        return this.set(ORDER[(ORDER.indexOf(state) + 1) % ORDER.length]);
+      }
     };
-    try { T.order = ["light", "dark"]; } catch (e) {}
+    paint(state);
+    try { localStorage.setItem(KEY, state); } catch (e) {}
+    fire(state);
+  })();
+
+  /* ---------- Tower dropdowns (Dec 2026) ----------
+     Home is the selected tab; the four tower tabs open menus instead of
+     navigating away. Mouse and keyboard: click or Down opens, Escape
+     closes, clicking elsewhere closes. A Learning menu item expands its
+     format panel on the homepage and scrolls to it. */
+  (function () {
+    var nav = document.getElementById("topTabs");
+    if (!nav) return;
+    function closeAll(except) {
+      nav.querySelectorAll(".lv-drop-btn[aria-expanded='true']").forEach(function (btn) {
+        if (btn === except) return;
+        btn.setAttribute("aria-expanded", "false");
+        var m = document.getElementById(btn.getAttribute("aria-controls"));
+        if (m) m.hidden = true;
+      });
+    }
+    function openMenu(btn) {
+      closeAll(btn);
+      btn.setAttribute("aria-expanded", "true");
+      var m = document.getElementById(btn.getAttribute("aria-controls"));
+      if (m) m.hidden = false;
+      return m;
+    }
+    nav.addEventListener("click", function (e) {
+      var btn = e.target.closest(".lv-drop-btn");
+      if (btn) {
+        var wasOpen = btn.getAttribute("aria-expanded") === "true";
+        closeAll();
+        if (!wasOpen) openMenu(btn);
+        return;
+      }
+      if (e.target.closest(".lv-menu-it")) closeAll();
+    });
+    document.addEventListener("click", function (e) {
+      if (!e.target.closest("#topTabs")) closeAll();
+    });
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape") {
+        var openBtn = nav.querySelector(".lv-drop-btn[aria-expanded='true']");
+        closeAll();
+        if (openBtn) openBtn.focus();
+      }
+      if (e.key === "ArrowDown" && document.activeElement && document.activeElement.classList &&
+          document.activeElement.classList.contains("lv-drop-btn")) {
+        var b = document.activeElement;
+        var m = openMenu(b);
+        if (m) { var first = m.querySelector(".lv-menu-it"); if (first) first.focus(); }
+        e.preventDefault();
+      }
+    });
+    nav.addEventListener("click", function (e) {
+      var it = e.target.closest(".lv-menu-it[data-panel]");
+      if (!it) return;
+      var panel = document.getElementById(it.getAttribute("data-panel"));
+      if (!panel) return;
+      var box = document.querySelector('[aria-controls="' + it.getAttribute("data-panel") + '"]');
+      if (box && box.getAttribute("aria-expanded") !== "true") box.click();
+      setTimeout(function () { if (box) box.scrollIntoView({ behavior: "smooth", block: "start" }); }, 80);
+    });
   })();
 
   /* ---------- Topic chips + page filter ---------- */

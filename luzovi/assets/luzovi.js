@@ -4,28 +4,54 @@
 (function(){
   var root = document.documentElement;
 
-  /* Theme: respect a saved choice, else light. */
-  try{
-    var saved = localStorage.getItem("luzovi-theme");
-    if(saved === "dark" || saved === "light"){ root.setAttribute("data-theme", saved); }
-    else { root.setAttribute("data-theme", "light"); }
-  }catch(e){ root.setAttribute("data-theme", "light"); }
-
-  function syncToggle(){
-    var btn = document.querySelector(".theme-toggle");
-    if(!btn) return;
-    btn.textContent = root.getAttribute("data-theme") === "dark" ? "\u2600" : "\u263E";
-    btn.setAttribute("aria-label", root.getAttribute("data-theme") === "dark" ? "Switch to light theme" : "Switch to dark theme");
+  /* Three themes (Dec 2026): Light, White & Black, Dark. Rose is gone.
+     White & Black ("mono") is Light plus data-tone="mono" on <html>.
+     Saved under luzovi_theme; the old luzovi-theme value is migrated.
+     The button icon shows the NEXT theme (light -> half, mono -> moon,
+     dark -> sun) and the label names the current and the next theme. */
+  var ORDER = ["light", "mono", "dark"];
+  var NAMES = { light: "Light", mono: "White & Black", dark: "Dark" };
+  var ICONS = { light: "\u25D0", mono: "\u263E", dark: "\u2600" };
+  var state = "light";
+  function paint(t){
+    if(t === "mono"){ root.setAttribute("data-theme", "light"); root.setAttribute("data-tone", "mono"); }
+    else { root.setAttribute("data-theme", t); }
   }
+  function readTheme(){
+    try{
+      var sv = localStorage.getItem("luzovi_theme") || localStorage.getItem("luzovi-theme");
+      if(ORDER.indexOf(sv) > -1) return sv;
+    }catch(e){}
+    return "light";
+  }
+  function syncThemeBtns(){
+    var next = ORDER[(ORDER.indexOf(state) + 1) % ORDER.length];
+    var label = "Theme: " + NAMES[state] + ". Tap for " + NAMES[next];
+    document.querySelectorAll(".theme-toggle, .sg-themeb").forEach(function(btn){
+      btn.textContent = ICONS[next];
+      btn.setAttribute("aria-label", label);
+    });
+  }
+  function setTheme(t){
+    if(ORDER.indexOf(t) < 0) return state;
+    state = t;
+    paint(t);
+    try{ localStorage.setItem("luzovi_theme", t); }catch(e){}
+    syncThemeBtns();
+    return state;
+  }
+  function nextTheme(){
+    return setTheme(ORDER[(ORDER.indexOf(state) + 1) % ORDER.length]);
+  }
+  state = readTheme();
+  paint(state);
+  window.LuzoviTheme = { order: ORDER.slice(), names: NAMES, get: function(){ return state; }, set: setTheme, next: nextTheme };
   document.addEventListener("click", function(ev){
-    var t = ev.target.closest(".theme-toggle");
+    var t = ev.target.closest(".theme-toggle, .sg-themeb");
     if(!t) return;
-    var next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
-    root.setAttribute("data-theme", next);
-    try{ localStorage.setItem("luzovi-theme", next); }catch(e){}
-    syncToggle();
+    nextTheme();
   });
-  syncToggle();
+  syncThemeBtns();
 
   /* Share dialog */
   var dlg = null;
@@ -112,24 +138,10 @@
   });
 })();
 
-/* Live Signal top (v3): theme button, Learning Space menu, phone sheet. */
+/* Live Signal top (v3): Learning Space menu, phone sheet.
+   The theme button is handled by the three-theme cycle above. */
 (function(){
   var root = document.documentElement;
-  function syncThemeBtn(){
-    var btn = document.querySelector(".sg-themeb");
-    if(!btn) return;
-    btn.textContent = root.getAttribute("data-theme") === "dark" ? "\u2600" : "\u263E";
-    btn.setAttribute("aria-label", root.getAttribute("data-theme") === "dark" ? "Switch to light theme" : "Switch to dark theme");
-  }
-  document.addEventListener("click", function(ev){
-    var t = ev.target.closest(".sg-themeb");
-    if(!t) return;
-    var next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
-    root.setAttribute("data-theme", next);
-    try{ localStorage.setItem("luzovi-theme", next); }catch(e){}
-    syncThemeBtn();
-  });
-  syncThemeBtn();
   var mega = document.querySelector(".sg-mega");
   var sheet = document.querySelector(".sg-sheet");
   var backdrop = document.querySelector(".sg-backdrop");
