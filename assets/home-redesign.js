@@ -59,23 +59,22 @@
     }
   });
 
-  /* ---------- Three themes (Dec 2026): Light, White & Black, Dark ----------
-     Rose is gone entirely. White & Black ("mono") is Light plus
-     data-tone="mono" on <html>; the shared theme engine keeps the saved
-     value as Light and the guard in signal-theme.js leaves a non-rose
-     tone alone. This wrapper is what the shell's theme button calls:
-     it owns order, names, get, set and next, so the button label and
-     the tooltip show the right theme name. */
+  /* ---------- Two themes (Dec 2026): Light, Dark ----------
+     Rose is gone entirely. White & Black ("mono") was removed Dec 2026:
+     it washed headings out on the white cards inside the black bands.
+     A saved "mono" migrates to Light. This wrapper is what the shell's
+     theme button calls: it owns order, names, get, set and next, so the
+     button label and the tooltip show the right theme name. */
   (function () {
     var T0 = window.SignalTheme;
     if (!T0) return;
     var KEY = "luzovi_theme";
-    var ORDER = ["light", "mono", "dark"];
-    var NAMES = { light: "Light", mono: "White & Black", dark: "Dark" };
+    var ORDER = ["light", "dark"];
+    var NAMES = { light: "Light", dark: "Dark" };
     var state = "light";
     function paint(t) {
-      if (t === "mono") { T0.set("light"); document.documentElement.setAttribute("data-tone", "mono"); }
-      else { T0.set(t); }
+      T0.set(t);
+      if (document.documentElement.hasAttribute("data-tone")) document.documentElement.removeAttribute("data-tone");
     }
     function fire(t) {
       try { document.dispatchEvent(new CustomEvent("signal-theme", { detail: { theme: t, name: NAMES[t] } })); } catch (e) {}
@@ -83,6 +82,7 @@
     function read() {
       try {
         var sv = localStorage.getItem(KEY);
+        if (sv === "mono" || sv === "rose") { try { localStorage.setItem(KEY, "light"); } catch (e2) {} return "light"; }
         if (ORDER.indexOf(sv) > -1) return sv;
       } catch (e) {}
       var g = T0.get();

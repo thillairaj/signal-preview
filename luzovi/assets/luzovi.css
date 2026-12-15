@@ -12,7 +12,7 @@
   --shadow:0 2px 10px rgba(32,27,20,.06);
 }
 :root[data-theme="dark"]{
-  --paper:#232019; --ink:#F2EDE0; --muted:#A8A08F; --line:#3A352B;
+  --paper:#232019; --ink:#F2EDE0; --muted:#A8A08F; --line:rgba(242, 237, 224, .38);
   --gold:#D4AF6A; --gold-dim:rgba(212,175,106,.45);
   --card:#2C2820; --bar:rgba(35,32,25,.97); --bar-border:#4A4436;
   --header-bg:radial-gradient(1200px 400px at 50% -80px,#3A352A 0%,#262219 65%);
@@ -20,6 +20,9 @@
   --green:#8CC56A;
   --shadow:0 2px 10px rgba(0,0,0,.35);
 }
+/* Dark theme borders (Dec 2026): --line above is a visible light border in
+   dark, so every card, panel, strip and box stands out from the near-black
+   background. The item-row dividers inside cards use the same line. */
 [hidden]{display:none !important}
 *{box-sizing:border-box}
 html{scrollbar-gutter:stable}
@@ -248,14 +251,9 @@ html.sg-noscroll{overflow:hidden!important}
 .sg-logo:hover .sg-logo-word{color:var(--gold)}
 @media (max-width:560px){.sg-logo-word{display:none}}
 
-/* ---------- Three themes: White & Black (Dec 2026) ----------
+/* ---------- Two themes: Light, Dark (Dec 2026) ----------
    Light is the previous Signal theme (paper/ink, cream). White & Black
-   (data-tone="mono") is a white page with near-black expanded panels.
-   Rose is gone entirely. */
-:root[data-tone="mono"]{ --paper:#FFFFFF; --card:#FFFFFF; --bar:#FFFFFF; --bar-border:#E0DCCF; }
-html[data-tone="mono"] .box-panel{ background:#141210; border-color:#141210; }
-html[data-tone="mono"] .box-panel .box{ background:#FFFFFF; }
-html[data-tone="mono"] .box-panel .box-panel-note{ color:#C9C0AF; }
+   ("mono") was removed Dec 2026. Rose is gone entirely. */
 
 /* ---------- Roomier grid (Dec 2026) ----------
    The Games puzzle cards were crammed three across with 10px gaps; the
@@ -274,14 +272,8 @@ html[data-tone="mono"] .box-panel .box-panel-note{ color:#C9C0AF; }
 
 /* ---------- Hover fix (Dec 2026) ----------
    On hover a card goes dark; its text turns green so it stays readable.
-   The same rule runs in Light, White & Black and Dark, so the hover
-   works in the dark theme too (it did not change colour there before).
-   White & Black: the hover still darkens a box inside a near-black panel
-   (the mono panel rule above is more specific than the plain hover rule). */
-html[data-tone="mono"] .box-panel .box:hover, html[data-tone="mono"] .box-panel a.box:hover,
-html[data-tone="mono"] .box-panel .box:focus-visible, html[data-tone="mono"] .box-panel a.box:focus-visible{
-  background:#141210; border-color:#141210;
-}
+   The same rule runs in Light and Dark, so the hover works in the dark
+   theme too (it did not change colour there before). */
 .box:hover, a.box:hover, .card:hover, a.card:hover, .tower-card:hover,
 a.tower-card:hover, .mini-link:hover, .sg-col a.it:hover,
 .box:focus-visible, a.box:focus-visible, .card:focus-visible, a.card:focus-visible,

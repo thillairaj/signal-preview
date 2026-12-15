@@ -240,37 +240,49 @@ html { scroll-behavior: smooth; }
   .lv-nav-link { font-size: 12px; padding: 8px 4px; }
 }
 
-/* ---------- three themes: Light, White & Black, Dark (Dec 2026) ----------
+/* ---------- Two themes: Light, Dark (Dec 2026) ----------
    Light = the previous Signal theme (paper/ink, cream): the tower bands are
-   plain, with no white/black alternation. White & Black (data-tone="mono")
-   alternates white and near-black bands, like the enwithai.com pattern.
-   Dark keeps the alternation with two dark tones. Rose is gone entirely. */
+   plain, with no white/black alternation. White & Black ("mono") was
+   removed Dec 2026: headings washed out on the white cards inside the
+   black bands. Dark keeps the bands in two dark tones. Rose is gone. */
 .hr-band { margin: 30px 0; }
 .hr-band > .hr-cols, .hr-band > .hr-desk, .hr-band > .hr-pod,
 .hr-band > .hr-learn, .hr-band > .hr-games, .hr-band > .hr-tools { margin: 0; }
 .hr-band > * + * { margin-top: 28px; }
-/* White & Black: the bands are rounded bands, white then near-black. */
-html[data-tone="mono"] .hr-band { border-radius: 18px; padding: 30px 24px; }
-html[data-tone="mono"] .hr-band--white { background: #FFFFFF; border: 1px solid var(--sg-line); }
-html[data-tone="mono"] .hr-band--dark { background: #141210; border: 1px solid #141210; }
 /* Dark theme: the bands are rounded bands in two dark tones. */
 [data-theme="dark"] .hr-band { border-radius: 18px; padding: 30px 24px; }
 [data-theme="dark"] .hr-band--white { background: #1B1814; border: 1px solid #2C2720; }
 [data-theme="dark"] .hr-band--dark { background: #0B0908; border: 1px solid #0B0908; }
+/* Dark theme borders (Dec 2026): the dark theme is near-black, so every
+   card, panel, band and box gets a visible light border, otherwise they
+   blend into the background and cannot be told apart. */
+[data-theme="dark"] .hr-topic-card,
+[data-theme="dark"] .hr-room,
+[data-theme="dark"] .hr-fmt,
+[data-theme="dark"] .hr-door,
+[data-theme="dark"] .hr-soon,
+[data-theme="dark"] .hr-pod-feat,
+[data-theme="dark"] .lv-menu,
+[data-theme="dark"] .hr-band--white,
+[data-theme="dark"] .hr-band--dark { border-color: rgba(242, 237, 224, .38); }
+[data-theme="dark"] .hr-topic-card .hr-brief-list .hm-ritem,
+[data-theme="dark"] .hr-topic-card .hr-wire-item,
+[data-theme="dark"] .hr-topic-card .hr-art-card,
+[data-theme="dark"] .hr-live-item { border-top-color: rgba(242, 237, 224, .28); }
 /* Dark band: section-level text goes light; the cards inside keep their
-   own surface background and dark text. Applies in White & Black and Dark. */
-html[data-tone="mono"] .hr-band--dark .hr-h2, [data-theme="dark"] .hr-band--dark .hr-h2 { color: #F2EDE0; }
-html[data-tone="mono"] .hr-band--dark .hr-sec-sub, [data-theme="dark"] .hr-band--dark .hr-sec-sub { color: #C9C0AF; }
-html[data-tone="mono"] .hr-band--dark .hr-tower, [data-theme="dark"] .hr-band--dark .hr-tower { color: #D8D0BF; }
-html[data-tone="mono"] .hr-band--dark .hr-panel-note, [data-theme="dark"] .hr-band--dark .hr-panel-note { color: #C9C0AF; }
-html[data-tone="mono"] .hr-band--dark .hr-panel-note strong, [data-theme="dark"] .hr-band--dark .hr-panel-note strong { color: #F2EDE0; }
-html[data-tone="mono"] .hr-band--dark .hr-sec-head .hm-go, [data-theme="dark"] .hr-band--dark .hr-sec-head .hm-go,
-html[data-tone="mono"] .hr-band--dark .hr-wire .hm-go, [data-theme="dark"] .hr-band--dark .hr-wire .hm-go { color: #F2EDE0; border-bottom-color: #D5A01A; }
-html[data-tone="mono"] .hr-band--dark .hr-sec-head .hm-go:hover, [data-theme="dark"] .hr-band--dark .hr-sec-head .hm-go:hover,
-html[data-tone="mono"] .hr-band--dark .hr-wire .hm-go:hover, [data-theme="dark"] .hr-band--dark .hr-wire .hm-go:hover { color: #D5A01A; }
+   own surface background and dark text. */
+[data-theme="dark"] .hr-band--dark .hr-h2 { color: #F2EDE0; }
+[data-theme="dark"] .hr-band--dark .hr-sec-sub { color: #C9C0AF; }
+[data-theme="dark"] .hr-band--dark .hr-tower { color: #D8D0BF; }
+[data-theme="dark"] .hr-band--dark .hr-panel-note { color: #C9C0AF; }
+[data-theme="dark"] .hr-band--dark .hr-panel-note strong { color: #F2EDE0; }
+[data-theme="dark"] .hr-band--dark .hr-sec-head .hm-go,
+[data-theme="dark"] .hr-band--dark .hr-wire .hm-go { color: #F2EDE0; border-bottom-color: #D5A01A; }
+[data-theme="dark"] .hr-band--dark .hr-sec-head .hm-go:hover,
+[data-theme="dark"] .hr-band--dark .hr-wire .hm-go:hover { color: #D5A01A; }
 @media (max-width: 900px) {
   .hr-band { margin: 22px 0; }
-  html[data-tone="mono"] .hr-band, [data-theme="dark"] .hr-band { padding: 22px 16px; }
+  [data-theme="dark"] .hr-band { padding: 22px 16px; }
   .hr-band > * + * { margin-top: 22px; }
 }
 
@@ -288,8 +300,6 @@ html[data-tone="mono"] .hr-band--dark .hr-wire .hm-go:hover, [data-theme="dark"]
 .lv-menu-it:hover, .lv-menu-it:focus-visible { background: #141210; color: #8CC56A; outline: none; }
 .lv-menu-sep { height: 1px; background: var(--sg-line); margin: 6px 4px; list-style: none; }
 .lv-menu-all { color: var(--sg-ink); }
-/* White & Black theme: the shell theme button shows the half icon for mono. */
-html[data-tone="mono"] .sg-themeb .i-half { display: block; }
 /* Phones: the masthead wraps to two rows so all five tabs fit at 375px;
    the dead menu button hides and the nav takes the full second row. */
 @media (max-width: 760px) {
@@ -333,8 +343,8 @@ html[data-tone="mono"] .sg-themeb .i-half { display: block; }
 
 /* ---------- Hover fix (Dec 2026) ----------
    On hover a card goes dark; its text turns green so it stays readable.
-   The same rule runs in Light, White & Black and Dark, so the hover
-   works in the dark theme too (it did not change colour there before). */
+   The same rule runs in Light and Dark, so the hover works in the dark
+   theme too (it did not change colour there before). */
 .hr-room:hover, .hr-fmt:hover, .hr-door:hover, .hr-soon:hover,
 .hr-pod-feat:hover,
 .hr-topic-card .hr-brief-list .hm-ritem:hover, .hr-topic-card .hr-wire-item:hover,

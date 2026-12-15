@@ -4,22 +4,23 @@
 (function(){
   var root = document.documentElement;
 
-  /* Three themes (Dec 2026): Light, White & Black, Dark. Rose is gone.
-     White & Black ("mono") is Light plus data-tone="mono" on <html>.
+  /* Two themes (Dec 2026): Light, Dark. Rose is gone. White & Black
+     ("mono") was removed Dec 2026; a saved "mono" migrates to Light.
      Saved under luzovi_theme; the old luzovi-theme value is migrated.
-     The button icon shows the NEXT theme (light -> half, mono -> moon,
-     dark -> sun) and the label names the current and the next theme. */
-  var ORDER = ["light", "mono", "dark"];
-  var NAMES = { light: "Light", mono: "White & Black", dark: "Dark" };
-  var ICONS = { light: "\u25D0", mono: "\u263E", dark: "\u2600" };
+     The button icon shows the NEXT theme (light -> moon, dark -> sun)
+     and the label names the current and the next theme. */
+  var ORDER = ["light", "dark"];
+  var NAMES = { light: "Light", dark: "Dark" };
+  var ICONS = { light: "\u263E", dark: "\u2600" };
   var state = "light";
   function paint(t){
-    if(t === "mono"){ root.setAttribute("data-theme", "light"); root.setAttribute("data-tone", "mono"); }
-    else { root.setAttribute("data-theme", t); }
+    root.setAttribute("data-theme", t);
+    if (root.hasAttribute("data-tone")) root.removeAttribute("data-tone");
   }
   function readTheme(){
     try{
       var sv = localStorage.getItem("luzovi_theme") || localStorage.getItem("luzovi-theme");
+      if (sv === "mono" || sv === "rose") { try{ localStorage.setItem("luzovi_theme", "light"); }catch(e2){} return "light"; }
       if(ORDER.indexOf(sv) > -1) return sv;
     }catch(e){}
     return "light";
