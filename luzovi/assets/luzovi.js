@@ -1,0 +1,95 @@
+/* Luzovi four tower model: theme toggle and share dialog.
+   Theme is stored on <html data-theme>. Share opens one dialog fed by
+   data attributes on the button that opened it. */
+(function(){
+  var root = document.documentElement;
+
+  /* Theme: respect a saved choice, else light. */
+  try{
+    var saved = localStorage.getItem("luzovi-theme");
+    if(saved === "dark" || saved === "light"){ root.setAttribute("data-theme", saved); }
+    else { root.setAttribute("data-theme", "light"); }
+  }catch(e){ root.setAttribute("data-theme", "light"); }
+
+  function syncToggle(){
+    var btn = document.querySelector(".theme-toggle");
+    if(!btn) return;
+    btn.textContent = root.getAttribute("data-theme") === "dark" ? "\u2600" : "\u263E";
+    btn.setAttribute("aria-label", root.getAttribute("data-theme") === "dark" ? "Switch to light theme" : "Switch to dark theme");
+  }
+  document.addEventListener("click", function(ev){
+    var t = ev.target.closest(".theme-toggle");
+    if(!t) return;
+    var next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
+    root.setAttribute("data-theme", next);
+    try{ localStorage.setItem("luzovi-theme", next); }catch(e){}
+    syncToggle();
+  });
+  syncToggle();
+
+  /* Share dialog */
+  var dlg = null;
+  function closeDlg(){
+    if(dlg){ dlg.remove(); dlg = null; }
+  }
+  function openShare(cfg){
+    closeDlg();
+    var text = encodeURIComponent(cfg.title + " " + cfg.desc);
+    var url = encodeURIComponent(cfg.link);
+    dlg = document.createElement("div");
+    dlg.className = "share-backdrop";
+    dlg.setAttribute("role", "dialog");
+    dlg.setAttribute("aria-label", "Share");
+    dlg.innerHTML =
+      '<div class="share-panel">' +
+        '<button class="share-close" type="button" aria-label="Close share">\u00D7</button>' +
+        '<h3>Share</h3>' +
+        '<p>' + escapeHtml(cfg.title) + '</p>' +
+        '<div class="share-links">' +
+          '<a href="https://www.linkedin.com/sharing/share-offsite/?url=' + url + '" target="_blank" rel="noopener">LinkedIn</a>' +
+          '<a href="https://twitter.com/intent/tweet?text=' + text + '&amp;url=' + url + '" target="_blank" rel="noopener">X</a>' +
+          '<a href="https://wa.me/?text=' + text + '%20' + url + '" target="_blank" rel="noopener">WhatsApp</a>' +
+          '<button type="button" data-copy="' + escapeAttr(cfg.link) + '">Copy link</button>' +
+        '</div>' +
+        '<p class="share-foot">luzovi.com</p>' +
+      '</div>';
+    document.body.appendChild(dlg);
+    dlg.addEventListener("click", function(ev){
+      if(ev.target === dlg || ev.target.closest(".share-close")){ closeDlg(); return; }
+      var copyBtn = ev.target.closest("[data-copy]");
+      if(copyBtn){
+        var link = copyBtn.getAttribute("data-copy");
+        var done = function(){ copyBtn.textContent = "Copied"; setTimeout(closeDlg, 600); };
+        if(navigator.clipboard && navigator.clipboard.writeText){
+          navigator.clipboard.writeText(link).then(done, function(){ fallbackCopy(link); done(); });
+        } else { fallbackCopy(link); done(); }
+      }
+    });
+    document.addEventListener("keydown", function onKey(ev){
+      if(ev.key === "Escape"){ closeDlg(); document.removeEventListener("keydown", onKey); }
+    });
+  }
+  function fallbackCopy(text){
+    var ta = document.createElement("textarea");
+    ta.value = text; ta.style.position = "fixed"; ta.style.opacity = "0";
+    document.body.appendChild(ta); ta.select();
+    try{ document.execCommand("copy"); }catch(e){}
+    ta.remove();
+  }
+  function escapeHtml(s){
+    return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
+  }
+  function escapeAttr(s){
+    return String(s).replace(/&/g,"&amp;").replace(/"/g,"&quot;");
+  }
+  document.addEventListener("click", function(ev){
+    var btn = ev.target.closest("[data-share]");
+    if(!btn) return;
+    openShare({
+      title: btn.getAttribute("data-share-title") || document.title,
+      desc: btn.getAttribute("data-share-desc") || "",
+      link: btn.getAttribute("data-share-link") || location.href,
+      tag: btn.getAttribute("data-share-tag") || ""
+    });
+  });
+})();
