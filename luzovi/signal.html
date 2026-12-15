@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The Signal · Luzovi</title>
-<meta name="description" content="The Signal on Luzovi: daily briefs, live news, the live wire, research notes and podcasts.">
+<meta name="description" content="The Signal on Luzovi: daily briefs, live news, RSS feed, articles and podcasts.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="The Signal · Luzovi">
-<meta property="og:description" content="The Signal on Luzovi: daily briefs, live news, the live wire, research notes and podcasts.">
+<meta property="og:description" content="The Signal on Luzovi: daily briefs, live news, RSS feed, articles and podcasts.">
 <meta property="og:url" content="https://thillairaj.github.io/signal-preview/luzovi/signal.html">
 <meta property="og:image" content="https://signal.luzovi.com/assets/og/home.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -18,7 +18,7 @@
 <body>
 <div class="sg-shell">
   <div class="sg-in"><div class="sg-top">
-    <a class="sg-wm" href="https://signal.luzovi.com/">The <em>Signal</em><span class="sg-by">by Luzovi</span></a>
+    <a class="sg-logo" href="https://signal.luzovi.com/" aria-label="Luzovi home"><span class="sg-logo-chip"><span class="sg-logo-crop"><img class="sg-logo-img" src="../assets/luzovi-logo.png" alt="Luzovi"></span></span><span class="sg-logo-word">LUZOVI</span></a>
     <nav class="sg-tabs" aria-label="Main"><a class="sg-tab" href="https://signal.luzovi.com/">Home</a><button type="button" class="sg-tab" data-menu="1"><span class="n">01</span>Learning Space <i>&#9662;</i></button><a class="sg-tab" href="https://signal.luzovi.com/#podcast"><span class="n">02</span>Podcast</a><a class="sg-tab" href="https://signal.luzovi.com/#research"><span class="n">03</span>Articles</a><a class="sg-tab" href="https://signal.luzovi.com/#feed"><span class="n">04</span>RSS Feed</a><a class="sg-tab" href="https://signal.luzovi.com/#brief"><span class="n">05</span>Signal Brief</a><a class="sg-tab" href="https://signal.luzovi.com/live/">Live news</a></nav>
     <button type="button" class="sg-themeb" aria-label="Switch theme">&#9789;</button>
     <button type="button" class="sg-menub" aria-label="Menu" aria-expanded="false">&#9776;</button>
@@ -72,7 +72,7 @@
 <div class="sg-backdrop"></div>
 <div class="sg-crumbrow"><div class="sg-in">
   <nav class="sg-bc" aria-label="Path"><a href="https://signal.luzovi.com/">Home</a><span class="sep">&rsaquo;</span><span class="cur">The Signal</span></nav>
-  <span class="sg-shareslot"><button type="button" class="sg-share-btn" data-share data-share-title="The Signal · Luzovi" data-share-desc="The Signal on Luzovi: daily briefs, live news, the live wire, research notes and podcasts." data-share-link="https://thillairaj.github.io/signal-preview/luzovi/signal.html" data-share-tag="#Luzovi" aria-label="Share"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg></button></span>
+  <span class="sg-shareslot"><button type="button" class="sg-share-btn" data-share data-share-title="The Signal · Luzovi" data-share-desc="The Signal on Luzovi: daily briefs, live news, RSS feed, articles and podcasts." data-share-link="https://thillairaj.github.io/signal-preview/luzovi/signal.html" data-share-tag="#Luzovi" aria-label="Share"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg></button></span>
 </div></div>
 <div id="liveStripMount"></div>
 <main>
@@ -95,25 +95,51 @@
 </a>
 <a class="box t-quantum" href="https://signal.luzovi.com/#feed">
   <span class="box-no">03</span>
-  <span class="box-title">Live Wire</span>
-  <span class="box-desc">The raw feed behind everything on The Signal.</span>
-  <span class="box-meta">320 stories</span>
-  <span class="box-go">Open the wire &rarr;</span>
+  <span class="box-title">RSS feed</span>
+  <span class="box-desc">Every story from the sources we follow, in one feed.</span>
+  <span class="box-meta">Refreshed every 4 hours</span>
+  <span class="box-go">Open the feed &rarr;</span>
 </a>
 <a class="box t-cloud" href="https://signal.luzovi.com/#research">
   <span class="box-no">04</span>
-  <span class="box-title">Research Notes</span>
-  <span class="box-desc">Slower than the wire, deeper than the podcast.</span>
-  <span class="box-meta">26 editions</span>
-  <span class="box-go">Read the research &rarr;</span>
+  <span class="box-title">Articles</span>
+  <span class="box-desc">Deep Dives and Notes: one big question, explained properly.</span>
+  <span class="box-meta">Mondays, Wednesdays and Fridays</span>
+  <span class="box-go">Read the articles &rarr;</span>
 </a>
-<a class="box t-cyber" href="https://signal.luzovi.com/#podcast">
-  <span class="box-no">05</span>
-  <span class="box-title">Podcasts</span>
-  <span class="box-desc">A daily AI briefing, a weekly quantum roundup and a structured learning course in audio.</span>
-  <span class="box-meta">3 series</span>
+<div class="box t-cyber">
+  <button class="box-head" type="button" data-expand aria-expanded="false" aria-controls="signal-podcasts" data-open-text="Show series" data-close-text="Hide series">
+    <span class="box-no">05</span>
+    <span class="box-title">Podcasts</span>
+    <span class="box-desc">A daily AI briefing, a weekly quantum roundup and a structured learning course in audio.</span>
+    <span class="box-go"><span class="box-cue">Show series</span> &darr;</span>
+  </button>
+</div>
+<div class="box-panel" id="signal-podcasts" hidden>
+<div class="boxgrid">
+<a class="box t-ai" href="https://signal.luzovi.com/#podcast">
+  <span class="box-no">01</span>
+  <span class="box-title">Daily AI Intelligence</span>
+  <span class="box-desc">AI news every morning, in about five minutes.</span>
+  <span class="box-meta">Daily &middot; 6:30 AM IST</span>
   <span class="box-go">Listen &rarr;</span>
 </a>
+<a class="box t-quantum" href="https://signal.luzovi.com/#podcast">
+  <span class="box-no">02</span>
+  <span class="box-title">Quantum Intelligence</span>
+  <span class="box-desc">A weekly quantum briefing.</span>
+  <span class="box-meta">Weekly &middot; Mondays</span>
+  <span class="box-go">Listen &rarr;</span>
+</a>
+<a class="box t-green" href="https://signal.luzovi.com/#podcast">
+  <span class="box-no">03</span>
+  <span class="box-title">Technology Learnings</span>
+  <span class="box-desc">A structured course in audio: infrastructure, cybersecurity and data engineering.</span>
+  <span class="box-meta">Mon &middot; Wed &middot; Fri</span>
+  <span class="box-go">Listen &rarr;</span>
+</a>
+</div>
+</div>
 </div>
 </main>
 <footer class="signal-footer">

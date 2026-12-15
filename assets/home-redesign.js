@@ -43,30 +43,36 @@
     return fetch(url, { cache: "no-store" }).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; });
   }
 
-  /* ---------- Learning Space tabs ---------- */
-  var tabs = Array.prototype.slice.call(document.querySelectorAll(".hr-tab"));
-  var panels = Array.prototype.slice.call(document.querySelectorAll(".hr-panel"));
-  function activateTab(tab, focus) {
-    tabs.forEach(function (t) {
-      var on = t === tab;
-      t.classList.toggle("is-active", on);
-      t.setAttribute("aria-selected", on ? "true" : "false");
-      t.tabIndex = on ? 0 : -1;
-    });
-    panels.forEach(function (p) { p.hidden = p.id !== tab.getAttribute("aria-controls"); });
-    if (focus) tab.focus();
-  }
-  tabs.forEach(function (tab, i) {
-    tab.addEventListener("click", function () { activateTab(tab, false); });
-    tab.addEventListener("keydown", function (e) {
-      var n = null;
-      if (e.key === "ArrowRight") n = (i + 1) % tabs.length;
-      else if (e.key === "ArrowLeft") n = (i - 1 + tabs.length) % tabs.length;
-      else if (e.key === "Home") n = 0;
-      else if (e.key === "End") n = tabs.length - 1;
-      if (n !== null) { e.preventDefault(); activateTab(tabs[n], true); }
-    });
+  /* ---------- Learning format boxes: expand in place ---------- */
+  document.addEventListener("click", function (e) {
+    var btn = e.target.closest("[data-expand]");
+    if (!btn) return;
+    var panel = document.getElementById(btn.getAttribute("aria-controls"));
+    if (!panel) return;
+    var open = btn.getAttribute("aria-expanded") === "true";
+    btn.setAttribute("aria-expanded", String(!open));
+    panel.hidden = open;
+    var cue = btn.querySelector(".box-cue");
+    if (cue) {
+      cue.textContent = open ? btn.getAttribute("data-open-text")
+                             : btn.getAttribute("data-close-text");
+    }
   });
+
+  /* ---------- Rose theme is out (Dec 2026): the toggle cycles light and
+     dark only. If Rose was saved, move to Light. ---------- */
+  (function () {
+    var T = window.SignalTheme;
+    if (!T) return;
+    if (T.get() === "rose") T.set("light");
+    var origNext = T.next.bind(T);
+    T.next = function () {
+      var n = origNext();
+      if (n === "rose") n = origNext();
+      return n;
+    };
+    try { T.order = ["light", "dark"]; } catch (e) {}
+  })();
 
   /* ---------- Topic chips + page filter ---------- */
   var chips = Array.prototype.slice.call(document.querySelectorAll(".hr-chip[data-topic]"));
@@ -245,6 +251,9 @@
 
     /* Series cards share the latest episode of their series. */
     if (SS) {
+      var d = bySeries("Daily AI Intelligence");
+      var dCard = document.querySelector('[data-series="Daily AI Intelligence"]');
+      if (d && dCard) mountShare(dCard.querySelector(".hr-share-slot"), episodeSpec(d));
       var q = bySeries("Quantum Intelligence");
       var qCard = document.querySelector('[data-series="Quantum Intelligence"]');
       if (q && qCard) mountShare(qCard.querySelector(".hr-share-slot"), episodeSpec(q));

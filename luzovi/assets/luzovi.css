@@ -236,3 +236,14 @@ html.sg-noscroll{overflow:hidden!important}
 @keyframes lsmv{to{transform:translateX(-50%)}}
 @media (prefers-reduced-motion:reduce){.live-strip .ls-mv{animation:none}}
 @media (max-width:700px){.live-strip{padding:.4rem 1rem;gap:.6rem}.live-strip .ls-meta{display:none}}
+
+/* ---------- LUZOVI logo in the live Signal top (Dec 2026) ---------- */
+/* Original logo file, mark cropped from the LUZOVI lockup, on the left. */
+.sg-logo{display:inline-flex;align-items:center;gap:10px;text-decoration:none;flex:0 0 auto}
+.sg-logo-chip{display:block;padding:3px;border-radius:8px}
+.sg-logo-crop{display:block;width:33px;height:40px;overflow:hidden}
+.sg-logo-img{display:block;width:85px;height:56px;max-width:none;margin-left:-30px;margin-top:-3px}
+:root[data-theme="dark"] .sg-logo-chip{background:#FAF9F6}
+.sg-logo-word{font-family:"DM Serif Display",Georgia,serif;font-size:20px;letter-spacing:.3em;line-height:1;color:var(--sg-ink)}
+.sg-logo:hover .sg-logo-word{color:var(--gold)}
+@media (max-width:560px){.sg-logo-word{display:none}}

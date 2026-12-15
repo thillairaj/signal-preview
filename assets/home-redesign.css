@@ -73,18 +73,22 @@
 .hr-pod-feat audio { width: 100%; margin: 2px 0 8px; }
 .hr-pod-feat .pod-text-btn { display: inline-block; font-size: 13px; font-weight: 700; color: var(--sg-ink); border: 1px solid var(--sg-line); border-radius: 999px; padding: 5px 12px; text-decoration: none; margin-right: 8px; }
 .hr-pod-feat-actions { display: block; margin-top: 2px; }
-.hr-pod-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.hr-pod-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
 .hr-pod-grid .hm-ritem { flex: none; min-height: 0; background: var(--sg-surface); border: 1px solid var(--sg-line); border-radius: 12px; padding: 14px 16px 12px; }
 .hr-pod-grid .hm-ritem h4 { padding-right: 44px; }
 .hr-pod-grid .hm-bar { margin: 8px 0; }
 
-/* ---------- Learning Space tabs ---------- */
-.hr-learn { margin: 26px 0 6px; }
-.hr-tabs { display: flex; flex-wrap: wrap; gap: 6px; border-bottom: 1px solid var(--sg-line); padding-bottom: 0; margin-bottom: 14px; }
-.hr-tab { font: inherit; font-size: 14px; font-weight: 600; padding: 9px 14px; border: 0; border-bottom: 2px solid transparent; background: none; color: var(--sg-muted); cursor: pointer; margin-bottom: -1px; }
-.hr-tab:hover { color: var(--sg-ink); }
-.hr-tab.is-active { border-bottom-color: var(--sg-ink); color: var(--sg-ink); }
-.hr-panel { margin-bottom: 8px; }
+/* ---------- Learning: eight format boxes, expand in place ---------- */
+.hr-learn { margin: 0; }
+.hr-learn-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+.hr-fmt-box { min-width: 0; }
+.hr-fmt { display: flex; flex-direction: column; align-items: flex-start; gap: 6px; width: 100%; min-height: 100%; text-align: left; font: inherit; color: var(--sg-ink); background: var(--sg-wash); border: 1px solid var(--sg-line); border-radius: 12px; padding: 14px 16px; cursor: pointer; }
+.hr-fmt:hover { border-color: var(--sg-ink); }
+.hr-fmt-no { font-family: var(--sg-display); font-weight: 400; font-size: 22px; line-height: 1; color: var(--sg-muted); }
+.hr-fmt-title { font-family: var(--sg-display); font-weight: 400; font-size: 19px; line-height: 1.2; color: var(--sg-ink); }
+.hr-fmt-desc { font-size: 13.5px; line-height: 1.5; color: var(--sg-muted); flex: 1; }
+.hr-fmt-go { font-size: 13px; font-weight: 700; color: var(--sg-ink); border-bottom: 2px solid var(--sg-ink); padding-bottom: 1px; margin-top: 2px; }
+.hr-fmt-panel { grid-column: 1 / -1; background: var(--sg-wash); border: 1px solid var(--sg-line); border-radius: 12px; padding: 14px; }
 .hr-panel-note { font-size: 13.5px; color: var(--sg-muted); margin: 12px 0 0; }
 .hr-panel-note strong { color: var(--sg-ink); font-weight: 700; }
 .hr-tables-intro { background: var(--sg-surface); border: 1px solid var(--sg-line); border-radius: 12px; padding: 14px 16px; margin-bottom: 12px; }
@@ -106,6 +110,8 @@
 @media (max-width: 1100px) {
   .hr-door-grid-5 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .hr-door-grid-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .hr-learn-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .hr-pod-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 900px) {
   .hr-cols { grid-template-columns: minmax(0, 1fr); }
@@ -116,8 +122,8 @@
 }
 @media (max-width: 560px) {
   .hr-door-grid-4, .hr-door-grid-3, .hr-door-grid-5 { grid-template-columns: minmax(0, 1fr); }
+  .hr-learn-grid { grid-template-columns: minmax(0, 1fr); }
   .hr-h2 { font-size: 23px; }
-  .hr-tab { padding: 8px 10px; font-size: 13px; }
 }
 @media (prefers-reduced-motion: reduce) {
   .hm-week-track { animation: none; }
@@ -232,4 +238,34 @@ html { scroll-behavior: smooth; }
   .lv-masthead { gap: 6px; padding-left: 10px; padding-right: 10px; }
   .lv-masthead .sg-themeb, .lv-masthead .sg-menub { width: 32px; height: 32px; min-width: 32px; }
   .lv-nav-link { font-size: 12px; padding: 8px 4px; }
+}
+
+/* ---------- four tower bands: white and dark, alternating (Dec 2026) ----------
+   Rose is out: sections alternate white and near-black, like the
+   enwithai.com pattern (white sections, dark sections). Green and gold
+   stay only as accents (logo, gold rules, tower dots). The green footer
+   is unchanged. */
+.hr-band { border-radius: 18px; padding: 30px 24px; margin: 30px 0; }
+.hr-band--white { background: #FFFFFF; border: 1px solid var(--sg-line); }
+.hr-band--dark { background: #141210; border: 1px solid #141210; }
+.hr-band > .hr-cols, .hr-band > .hr-desk, .hr-band > .hr-pod,
+.hr-band > .hr-learn, .hr-band > .hr-games, .hr-band > .hr-tools { margin: 0; }
+.hr-band > * + * { margin-top: 28px; }
+/* Dark band: section-level text goes light; the cards inside keep their
+   own surface background and dark text. */
+.hr-band--dark .hr-h2 { color: #F2EDE0; }
+.hr-band--dark .hr-sec-sub { color: #C9C0AF; }
+.hr-band--dark .hr-tower { color: #D8D0BF; }
+.hr-band--dark .hr-panel-note { color: #C9C0AF; }
+.hr-band--dark .hr-panel-note strong { color: #F2EDE0; }
+.hr-band--dark .hr-sec-head .hm-go,
+.hr-band--dark .hr-wire .hm-go { color: #F2EDE0; border-bottom-color: #D5A01A; }
+.hr-band--dark .hr-sec-head .hm-go:hover,
+.hr-band--dark .hr-wire .hm-go:hover { color: #D5A01A; }
+/* Dark theme: keep the alternation with two dark tones. */
+[data-theme="dark"] .hr-band--white { background: #1B1814; }
+[data-theme="dark"] .hr-band--dark { background: #0B0908; }
+@media (max-width: 900px) {
+  .hr-band { padding: 22px 16px; margin: 22px 0; }
+  .hr-band > * + * { margin-top: 22px; }
 }
