@@ -173,18 +173,20 @@ html { scroll-behavior: smooth; }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 [id^="tower-"] { scroll-margin-top: 78px; }
 
-.lv-top { text-align: center; padding: 26px 16px 10px; }
-.lv-brand { margin: 0; cursor: pointer; }
-.lv-mark { display: block; width: 56px; height: 56px; margin: 0 auto 10px; color: #075B43; }
-.lv-mark svg { display: block; width: 100%; height: 100%; }
-[data-theme="dark"] .lv-mark { color: #8CC56A; }
-.lv-word { display: inline-flex; align-items: center; gap: 16px; font-family: var(--sg-display); font-weight: 400; font-size: 32px; letter-spacing: .35em; text-indent: .35em; line-height: 1; color: var(--sg-ink); }
-.lv-rule { width: 48px; height: 2px; background: #D5A01A; flex: 0 0 auto; }
-.lv-tagline { margin: 10px 0 0; font-size: 13px; font-weight: 700; letter-spacing: .3em; text-transform: uppercase; color: #B7791F; }
+/* Brand in the masthead row, always on the left: original logo mark
+   (cropped from the LUZOVI lockup file) + LUZOVI wordmark + tagline. */
+.lv-masthead { justify-content: flex-start; }
+.lv-brand { display: inline-flex; align-items: center; gap: 12px; margin: 0; cursor: pointer; flex: 0 0 auto; }
+.lv-logo-chip { display: block; padding: 4px; border-radius: 8px; flex: 0 0 auto; }
+.lv-logo-crop { display: block; width: 33px; height: 40px; overflow: hidden; }
+.lv-logo-img { display: block; width: 85px; height: 56px; max-width: none; margin-left: -30px; margin-top: -3px; }
+[data-theme="dark"] .lv-logo-chip { background: #FAF9F6; }
+.lv-brand-text { display: flex; flex-direction: column; align-items: flex-start; gap: 3px; }
+.lv-word { display: inline-flex; align-items: center; gap: 10px; font-family: var(--sg-display); font-weight: 400; font-size: 20px; letter-spacing: .3em; line-height: 1; color: var(--sg-ink); }
+.lv-rule { width: 24px; height: 2px; background: #D5A01A; flex: 0 0 auto; }
+.lv-tagline { margin: 0; font-size: 10px; font-weight: 700; letter-spacing: .28em; text-transform: uppercase; color: #B7791F; }
 [data-theme="dark"] .lv-tagline { color: #D5A01A; }
-
-.lv-masthead { justify-content: center; }
-.lv-nav { display: flex; align-items: center; gap: 2px; }
+.lv-nav { display: flex; align-items: center; gap: 2px; margin: 0 auto; }
 .lv-nav-link { font: inherit; font-size: 15px; font-weight: 600; line-height: 1; color: var(--sg-soft); text-decoration: none; padding: 9px 15px; border-radius: 999px; white-space: nowrap; }
 .lv-nav-link:hover { color: var(--sg-ink); background: var(--sg-surface); }
 
@@ -198,22 +200,19 @@ html { scroll-behavior: smooth; }
 
 /* ---------- Luzovi logo mark in the green footer ---------- */
 .lv-foot-mark { margin: 0 0 12px; }
-.lv-foot-mark svg { width: 54px; height: 54px; color: #FAF7F1; }
+.lv-foot-chip { display: inline-block; background: #FAF9F6; border-radius: 12px; padding: 10px; }
+.lv-foot-crop { display: block; width: 44px; height: 54px; overflow: hidden; }
+.lv-foot-img { display: block; width: 114px; height: 75px; max-width: none; margin-left: -40px; margin-top: -4px; }
 
 @media (max-width: 900px) {
   .hr-door-grid-2 { grid-template-columns: minmax(0, 1fr); }
 }
 @media (max-width: 560px) {
-  .lv-word { font-size: 25px; gap: 10px; }
-  .lv-rule { width: 30px; }
-  .lv-mark { width: 46px; height: 46px; }
-  .lv-nav-link { font-size: 13.5px; padding: 8px 10px; }
   .hr-door-grid-2 { grid-template-columns: minmax(0, 1fr); }
 }
 
-/* The Signal shell appends a "by Luzovi" tag to .brand-h; the LUZOVI
-   wordmark stands alone here, so keep the tag out of sight. */
-.lv-brand .sg-by { display: none; }
+/* The shell skips wordmarks that contain the logo image, so no "by Luzovi"
+   tag is appended to the brand. */
 
 /* The Task 1 four-column rule sits after the responsive block and defeats
    it, squeezing the tower boxes into four 68px columns on phones.
@@ -222,10 +221,15 @@ html { scroll-behavior: smooth; }
   .hr-rooms { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
-/* Mobile header: the four nav links plus theme and menu buttons must all
-   fit at 375px, so tighten the bar below 560px. */
+/* Mobile header: the logo mark plus the four nav links plus theme and menu
+   buttons must all fit at 375px. The brand text hides below 850px, so the
+   bar carries only the mark; tighten the bar below 560px. */
+@media (max-width: 850px) {
+  .lv-brand-text { display: none; }
+  .lv-nav-link { font-size: 13.5px; padding: 8px 10px; }
+}
 @media (max-width: 560px) {
-  .lv-masthead { gap: 10px; padding-left: 12px; padding-right: 12px; }
-  .lv-masthead .sg-themeb, .lv-masthead .sg-menub { width: 34px; height: 34px; min-width: 34px; }
-  .lv-nav-link { font-size: 12.5px; padding: 8px 7px; }
+  .lv-masthead { gap: 6px; padding-left: 10px; padding-right: 10px; }
+  .lv-masthead .sg-themeb, .lv-masthead .sg-menub { width: 32px; height: 32px; min-width: 32px; }
+  .lv-nav-link { font-size: 12px; padding: 8px 4px; }
 }

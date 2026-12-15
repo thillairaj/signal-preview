@@ -5,6 +5,16 @@
 .sg-top{display:flex;align-items:center;gap:18px;height:62px}
 .sg-wm{font:400 26px 'DM Serif Display',Georgia,serif;letter-spacing:-.02em;color:#201B14;text-decoration:none;white-space:nowrap}
 .sg-wm em{font-style:italic;font-weight:600;color:#201B14}
+/* LUZOVI logo in the shared top bar: original logo mark (cropped from the
+   LUZOVI lockup file) + LUZOVI wordmark, always on the left. The mark is
+   dark green on transparent, so in dark mode it sits on a light chip. */
+.sg-wm-logo{display:inline-flex;align-items:center;gap:10px;flex:0 0 auto}
+.sg-logo-chip{display:block;padding:4px;border-radius:8px;flex:0 0 auto}
+.sg-logo-crop{display:block;width:33px;height:40px;overflow:hidden}
+.sg-logo-img{display:block;width:85px;height:56px;max-width:none;margin-left:-30px;margin-top:-3px}
+.sg-wm-word{font:400 20px 'DM Serif Display',Georgia,serif;letter-spacing:.3em;color:#201B14;white-space:nowrap}
+html[data-theme="dark"] .sg-logo-chip{background:#FAF9F6}
+html[data-theme="dark"] .sg-wm-word{color:#ECEDE4}
 .sg-tabs{display:none;margin-left:auto;gap:2px;align-items:center}
 @media(min-width:1000px){.sg-tabs{display:flex}}
 .sg-tab{font:600 14px Figtree,system-ui,sans-serif;padding:8px 13px;border-radius:999px;color:#70675A;text-decoration:none;border:0;background:transparent;cursor:pointer;display:inline-flex;gap:6px;align-items:center;white-space:nowrap}
