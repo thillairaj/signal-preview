@@ -154,3 +154,37 @@ footer.signal-footer .gold-rule{width:60px;height:3px;background:var(--gold);mar
   .tower-nav a{padding:7px 11px;font-size:13px}
   .grid{grid-template-columns:1fr}
 }
+
+/* ---------- Box pattern (v2): closed boxes only, hr-room style ---------- */
+.boxgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:16px}
+.box{display:flex;flex-direction:column;align-items:flex-start;gap:6px;text-align:left;
+  background:var(--card);border:1px solid var(--line);border-radius:12px;
+  padding:14px 16px;text-decoration:none;color:var(--ink);min-width:0;box-shadow:var(--shadow)}
+a.box:hover{border-color:var(--gold)}
+.box-no{font-family:"DM Serif Display",Georgia,serif;font-size:22px;line-height:1;color:var(--muted)}
+.box-title{display:block;font-family:"DM Serif Display",Georgia,serif;font-size:19px;line-height:1.2}
+.box-desc{display:block;font-size:13.5px;line-height:1.5;color:var(--muted)}
+.box-meta{font-size:12.5px;font-weight:700;color:var(--gold)}
+.box-go{font-size:13px;font-weight:700;color:var(--ink);border-bottom:2px solid var(--ink);padding-bottom:1px;margin-top:2px}
+.box.t-ai{border-top:3px solid var(--ai)}
+.box.t-quantum{border-top:3px solid var(--quantum)}
+.box.t-cloud{border-top:3px solid var(--cloud)}
+.box.t-cyber{border-top:3px solid var(--cyber)}
+.box.t-founders{border-top:3px solid var(--founders)}
+.box.t-green{border-top:3px solid var(--green)}
+.box.t-gold{border-top:3px solid var(--gold)}
+.box.soon{border-style:dashed}
+.box-head{display:flex;flex-direction:column;align-items:flex-start;gap:6px;width:100%;
+  background:none;border:0;padding:0;font:inherit;color:inherit;text-align:left;cursor:pointer}
+.box-head:hover .box-title{color:var(--gold)}
+.box-body{width:100%;margin-top:8px;border-top:1px solid var(--line);padding-top:6px;
+  display:flex;flex-direction:column;gap:2px}
+.mini-link{display:block;text-decoration:none;padding:7px 6px;border-radius:8px;color:var(--ink)}
+a.mini-link:hover{background:var(--paper)}
+.ml-name{display:block;font-weight:700;font-size:14px}
+.ml-desc{display:block;font-size:13px;color:var(--muted)}
+.ml-tag{display:inline-block;margin-top:4px;font-size:11px;font-weight:700;letter-spacing:1px;
+  text-transform:uppercase;color:var(--gold);border:1px dashed var(--gold-dim);
+  border-radius:999px;padding:2px 9px}
+@media (max-width:900px){.boxgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.boxgrid{grid-template-columns:minmax(0,1fr)}}

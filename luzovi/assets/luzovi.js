@@ -93,3 +93,21 @@
     });
   });
 })();
+
+/* Box pattern (v2): closed by default, expand in place on click. */
+(function(){
+  document.addEventListener("click", function(ev){
+    var btn = ev.target.closest("[data-expand]");
+    if(!btn) return;
+    var panel = document.getElementById(btn.getAttribute("aria-controls"));
+    if(!panel) return;
+    var open = btn.getAttribute("aria-expanded") === "true";
+    btn.setAttribute("aria-expanded", String(!open));
+    panel.hidden = open;
+    var cue = btn.querySelector(".box-cue");
+    if(cue){
+      cue.textContent = open ? btn.getAttribute("data-open-text")
+                             : btn.getAttribute("data-close-text");
+    }
+  });
+})();
