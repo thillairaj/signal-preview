@@ -52,7 +52,7 @@
       <button class="lv-nav-link lv-drop-btn" type="button" id="lvDropBtnSignal" aria-haspopup="true" aria-expanded="false" aria-controls="lvDropSignal">The Signal <span class="lv-caret" aria-hidden="true">&#9662;</span></button>
       <ul class="lv-menu" id="lvDropSignal" role="menu" hidden>
         <li><a class="lv-menu-it" role="menuitem" href="#tower-signal">Daily Brief</a></li>
-        <li><a class="lv-menu-it" role="menuitem" href="#liveStripMount">Live news</a></li>
+        <li><a class="lv-menu-it" role="menuitem" href="#hrLiveH">Live news</a></li>
         <li><a class="lv-menu-it" role="menuitem" href="#hrDeskH">Articles</a></li>
         <li><a class="lv-menu-it" role="menuitem" href="#hrPodH">Podcasts</a></li>
         <li><a class="lv-menu-it" role="menuitem" href="#hrWireH">RSS feed</a></li>
@@ -199,6 +199,31 @@
       </aside>
     </div>
 
+    <div class="hr-signal-row2">
+    <section class="hr-live hr-topic-card" aria-labelledby="hrLiveH">
+      <p class="hr-tower hr-tower--signal">Tower 01 &middot; The Signal</p>
+      <div class="hr-sec-head">
+        <div>
+          <h2 class="hr-h2" id="hrLiveH">Live news</h2>
+          <p class="hr-sec-sub">Updated 15:57 IST &middot; up to 2 hours behind</p>
+        </div>
+      </div>
+      <div class="hr-live-list">
+        <article class="hm-ritem hr-live-item">
+          <p class="hm-meta">Industry &middot; 15 Dec, 02:00 IST</p>
+          <h4><a href="live/#live-2026-12-15-01">Oracle revenue rises 38 percent as AI cloud demand lifts its quarter</a></h4>
+          <p class="hr-live-sum">Oracle reported revenue of $22.1 billion for its fiscal second quarter, up 38 percent from a year earlier and ahead of its own guidance by nearly $1 billion.</p>
+          <span class="hm-chip">Source &middot; Reuters</span>
+        </article>
+        <article class="hm-ritem hr-live-item">
+          <p class="hm-meta">AI &middot; 15 Dec, 02:00 IST</p>
+          <h4><a href="live/#live-2026-12-15-02">Kodiak AI starts daily driverless trucking for IKEA in Texas</a></h4>
+          <p class="hr-live-sum">Kodiak AI has started daily commercial driverless trucking for IKEA in Texas, running between Dallas and Houston with no human inside the cab.</p>
+          <span class="hm-chip">Source &middot; Kodiak AI</span>
+        </article>
+      </div>
+      <a class="hm-go" href="live/">Open live news &rarr;</a>
+    </section>
     <section class="hr-desk hr-topic-card" aria-labelledby="hrDeskH">
       <p class="hr-tower hr-tower--signal">Tower 01 &middot; The Signal</p>
       <div class="hr-sec-head">
@@ -238,16 +263,9 @@
       <div class="hr-sec-head">
         <div>
           <h2 class="hr-h2" id="hrPodH">Podcast Studio</h2>
-          <p class="hr-sec-sub">3 series · <span data-pod-total>146</span> episodes</p>
+          <p class="hr-sec-sub">2 series &middot; Daily AI Intelligence and Quantum Intelligence</p>
         </div>
         <button class="hm-go" type="button" data-goto="podcast">All episodes →</button>
-      </div>
-      <div id="hrPodFeat" class="hr-pod-feat">
-<p class="pod-kicker">Latest episode · Daily AI Intelligence</p>
-        <h3>OpenAI&#39;s Skydive takes over your Mac, Google&#39;s free Gemini agent, and DeepSeek&#39;s open Flash upgrade</h3>
-        <p class="pod-meta">Daily AI Intelligence · Episode 75 · 15 Dec 2026 · 4:23</p>
-        <audio controls preload="none" src="https://signal-audio-proxy.raj-thillai.workers.dev/?u=https%3A%2F%2Fmuse.ai%2Fpodcasts%2Fmedia%2F1248297608376725%2F94f09345-ad4a-4981-83dd-e3206bbf5c4e%2Fep-7060496a-bceb-46c1-9af2-21d291ec1465.mp3"></audio>
-        <span class="hr-pod-feat-actions"><span class="hr-text-slot"><a class="pod-text-btn" href="podcast/2cd2ed7224ebb37d/read/">Text</a></span><span class="hr-share-slot"></span></span>
       </div>
       <div class="hr-pod-grid">
         <section class="hm-ritem hr-filterable" data-goto="podcast" data-series="Daily AI Intelligence">
@@ -264,18 +282,9 @@
           <span class="hm-chip">Ep 9 · 14 Dec</span>
           <span class="hr-share-slot"></span>
         </section>
-        <section class="hm-ritem hr-filterable" data-goto="podcast" data-series="Technology Learnings">
-          <p class="hm-meta">Mon · Wed · Fri · 7:00 AM IST</p>
-          <h4>Tech Learning Series: 60 of 60</h4>
-          <p>A structured course in audio: Cybersecurity, Infrastructure, Data Engineering, 20 episodes per track, beginner to intermediate, real scenarios.</p>
-          <div class="hm-bar"><i data-hm-fill="100.0"></i></div>
-          <span class="hm-chip">Infra 20/20</span>
-          <span class="hm-chip">Cyber 20/20</span>
-          <span class="hm-chip">Data 20/20</span>
-          <span class="hr-share-slot"></span>
-        </section>
       </div>
     </section>
+    </div>
 
     </div>
 

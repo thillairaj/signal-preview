@@ -298,3 +298,22 @@ a.tower-card:hover *, .mini-link:hover *, .sg-col a.it:hover *,
 }
 .box:hover .box-list-it::before, a.box:hover .box-list-it::before{ background:#8CC56A; }
 .box:hover .box-go, a.box:hover .box-go{ border-bottom-color:#8CC56A; }
+
+/* ---------- Uniform card sizes (Dec 2026) ----------
+   Pattern from enwithai.com/about: one shared container (1200px),
+   cards in a row stretch to the row height, 24px gaps in the card
+   grids. Vertical cards in a row are the same width and height;
+   the description flexes so the link sits at the bottom. Text is
+   clamped so rows stay the same height. */
+.boxgrid, .boxgrid--roomy { gap: 24px; }
+.box-desc { flex: 1; }
+.box-title, .box-desc {
+  display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+}
+/* Two-card layout (Signal podcasts) and four-column layout (Learning). */
+.boxgrid--2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.boxgrid--4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+@media (max-width: 900px) { .boxgrid--4 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 560px) {
+  .boxgrid--2, .boxgrid--4 { grid-template-columns: minmax(0, 1fr); }
+}

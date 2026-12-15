@@ -365,3 +365,62 @@ html[data-tone="mono"] .sg-themeb .i-half { display: block; }
 .hr-topic-card .hr-art-card:hover .hr-itemlist li::before { background: #8CC56A; }
 .hr-room:hover .hr-room-go, .hr-fmt:hover .hr-fmt-go, .hr-door:hover .hr-door-open,
 .hr-soon:hover .hr-door-title, .hr-pod-feat:hover .pod-text-btn { border-bottom-color: #8CC56A; }
+
+/* ---------- Uniform card sizes (Dec 2026) ----------
+   Pattern from enwithai.com/about: one shared container (1200px),
+   cards in a row stretch to the row height, 24px gaps in the main
+   grids, 12px in the small grids. Vertical cards in a row are the
+   same width and height; horizontal cards (item rows) share the
+   height equally inside their card. Text is clamped so rows stay
+   the same height. */
+/* Main grids: 24px gaps. */
+.hr-rooms, .hr-cols, .hr-signal-row2, .hr-pod-grid, .hr-learn-grid,
+.hr-door-grid, .hr-games-grid, .hr-games-soon { gap: 24px; }
+/* Small grids (item lists inside a card): 12px gaps. */
+.hr-brief-list, .hr-wire-list, .hr-desk-grid, .hr-live-list { gap: 12px; }
+/* Brief and RSS feed: equal columns, stretch to the same height. */
+.hr-cols { grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: stretch; }
+/* Tower 01, row 2: Live news, Articles, Podcast Studio, equal columns. */
+.hr-signal-row2 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; margin-top: 28px; }
+.hr-signal-row2 .hr-desk, .hr-signal-row2 .hr-pod { margin: 0; }
+/* Podcast Studio: exactly 2 series cards, side by side. */
+.hr-pod .hr-pod-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+/* Topic cards are flex columns; the list fills the card, the bottom
+   button pins to the bottom. */
+.hr-topic-card { display: flex; flex-direction: column; }
+.hr-topic-card .hr-brief-list, .hr-topic-card .hr-wire-list,
+.hr-topic-card .hr-desk-grid, .hr-topic-card .hr-live-list,
+.hr-topic-card .hr-pod-grid { flex: 1; }
+.hr-topic-card > .hm-go { margin-top: auto; align-self: flex-start; }
+/* Item lists are grids whose rows share the height equally. */
+.hr-brief-list, .hr-wire-list, .hr-live-list { display: grid; grid-template-columns: minmax(0, 1fr); grid-auto-rows: 1fr; }
+.hr-desk-grid, .hr-pod-grid { grid-auto-rows: 1fr; }
+/* Item rows are flex columns; the summary flexes so the chip sits at
+   the bottom of the row. */
+.hr-topic-card .hm-ritem, .hr-topic-card .hr-wire-item, .hr-topic-card .hr-art-card { display: flex; flex-direction: column; }
+.hr-topic-card .hm-ritem > p:not(.hm-meta), .hr-topic-card .hr-wire-item > p:not(.hm-meta),
+.hr-topic-card .hr-art-card > p:not(.hm-meta) { flex: 1; }
+/* Vertical cards: the description flexes so the link sits at the bottom. */
+.hr-room-desc { flex: 1; }
+/* Clamp titles and descriptions to two lines so rows stay the same height. */
+.hr-topic-card h4, .hr-door-title, .hr-fmt-title, .hr-room-title,
+.hr-topic-card .hm-ritem > p:not(.hm-meta),
+.hr-topic-card .hr-wire-item > p:not(.hm-meta),
+.hr-topic-card .hr-art-card > p:not(.hm-meta),
+.hr-room-desc, .hr-fmt-desc, .hr-door-desc {
+  display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+}
+/* Live news card: two simple live items, same flat-row look as the wire. */
+.hr-live-item { min-height: 0; background: transparent; border: 0; border-top: 1px solid var(--sg-line); border-radius: 0; padding: 14px 2px 10px; }
+.hr-live-item:first-child { border-top: 0; padding-top: 4px; }
+.hr-live-item h4 { padding-right: 0; }
+.hr-live-item h4 a { color: inherit; text-decoration: none; }
+.hr-live-item h4 a:hover { text-decoration: underline; text-underline-offset: 3px; }
+.hr-live-sum { margin: 4px 0 8px !important; }
+.hr-live-item:hover, .hr-live-item:focus-visible { background: #141210; border-color: #141210; }
+.hr-live-item:hover *, .hr-live-item:focus-visible * { color: #8CC56A !important; }
+@media (max-width: 1100px) { .hr-signal-row2 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 900px) {
+  .hr-signal-row2 { grid-template-columns: minmax(0, 1fr); }
+  .hr-pod .hr-pod-grid { grid-template-columns: minmax(0, 1fr); }
+}
