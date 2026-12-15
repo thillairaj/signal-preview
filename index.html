@@ -4,18 +4,18 @@
 <meta charset="UTF-8">
 <meta name="robots" content="noindex, nofollow"><script src="assets/signal-theme.js?v=20261126t"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>The Signal</title>
-<meta name="description" content="A self-updating feed of AI, quantum computing, cybersecurity, cloud and DevOps, and podcast updates.">
-<meta property="og:title" content="The Signal">
-<meta property="og:description" content="A self-updating feed of AI, quantum computing, cybersecurity, cloud and DevOps, and podcast updates.">
+<title>Luzovi: Free learning for curious minds</title>
+<meta name="description" content="Luzovi is a free learning portal. Four towers, all free: The Signal, Learning, Games and Tools. No sign up, no fees.">
+<meta property="og:title" content="Luzovi: Free learning for curious minds">
+<meta property="og:description" content="Luzovi is a free learning portal. Four towers, all free: The Signal, Learning, Games and Tools. No sign up, no fees.">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://signal.luzovi.com/assets/og/home.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:type" content="image/png">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="The Signal">
-<meta name="twitter:description" content="A self-updating feed of AI, quantum computing, cybersecurity, cloud and DevOps, and podcast updates.">
+<meta name="twitter:title" content="Luzovi: Free learning for curious minds">
+<meta name="twitter:description" content="Luzovi is a free learning portal. Four towers, all free: The Signal, Learning, Games and Tools. No sign up, no fees.">
 <link rel="alternate" type="application/rss+xml" title="The Signal RSS" href="feed.xml">
 <link rel="alternate" type="application/rss+xml" title="The Signal: Articles" href="https://signal.luzovi.com/articles.xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -43,24 +43,17 @@
 </head>
 <body data-view="home">
 
-<header class="masthead front-masthead">
-  <div class="masthead-left">
-    <h1 class="brand-h" title="Back to the front page">The <em>Signal</em></h1>
-  </div>
-  <div class="tabs-bar">
-    <button class="rail-btn tab-arrow prev" id="tabsPrev" type="button" aria-label="Scroll sections left">‹</button>
-    <nav class="top-tabs" id="topTabs" aria-label="Sections">
-    <button class="top-tab active" data-view="home">Home</button>
-    <button class="top-tab" data-view="learn"><span class="tab-num">01</span>Learning Space</button>
-    <button class="top-tab" data-view="podcast"><span class="tab-num">02</span>Podcast</button>
-    <button class="top-tab" data-view="research"><span class="tab-num">03</span>Articles</button>
-    <button class="top-tab" data-view="feed"><span class="tab-num">04</span>RSS Feed</button>
-    <button class="top-tab" data-view="brief"><span class="tab-num">05</span>Signal Brief<span class="tab-new" id="briefNewBadge" hidden>NEW</span></button>
-    <a class="top-tab" href="live/">Live news</a>
-    </nav>
-    <span class="tabs-fade" id="tabsFade" aria-hidden="true"></span>
-    <button class="rail-btn tab-arrow next" id="tabsNext" type="button" aria-label="Scroll sections right">›</button>
-  </div>
+<div class="lv-top">
+  <h1 class="brand-h lv-brand" title="Luzovi — back to the top"><span class="lv-mark" aria-hidden="true"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M14 4h11v40h27v12H14z" fill="currentColor"/><path d="M25 44h27v6H25z" fill="#D5A01A"/></svg></span><span class="lv-word"><span class="lv-rule" aria-hidden="true"></span>LUZOVI<span class="lv-rule" aria-hidden="true"></span></span></h1>
+  <p class="lv-tagline">Learn. Share. Grow.</p>
+</div>
+<header class="masthead front-masthead lv-masthead">
+  <nav class="top-tabs lv-nav" id="topTabs" aria-label="Towers">
+    <a class="lv-nav-link" href="#tower-signal">The Signal</a>
+    <a class="lv-nav-link" href="#tower-learning">Learning</a>
+    <a class="lv-nav-link" href="#tower-games">Games</a>
+    <a class="lv-nav-link" href="#tower-tools">Tools</a>
+  </nav>
 </header>
 <div class="masthead-right sg-statusrow">
   <span id="ssPageMount" class="ss-page-mount"></span>
@@ -79,49 +72,36 @@
       <div class="hr-hero-in">
         <h2 class="hr-h1">One front door to everything <em>The Signal</em> publishes.</h2>
         <p class="hr-lede">Four towers: The Signal, Learning, Games and Tools, with live news running above them all. Calm, searchable, and built to read at your own pace.</p>
-        <form id="hrSearchForm" class="hr-search" role="search">
-          <label class="hr-visually-hidden" for="hrSearch">Filter what is on this page</label>
-          <input id="hrSearch" type="search" autocomplete="off" placeholder="Filter what is on this page…" aria-label="Filter what is on this page">
-        </form>
-        <div class="hr-chips" role="group" aria-label="Filter by topic">
-          <button type="button" class="hr-chip is-active" data-topic="all" aria-pressed="true">All topics</button>
-          <button type="button" class="hr-chip" data-topic="AI" aria-pressed="false">AI</button>
-          <button type="button" class="hr-chip" data-topic="Quantum" aria-pressed="false">Quantum</button>
-          <button type="button" class="hr-chip" data-topic="Cloud &amp; DevOps" aria-pressed="false">Cloud &amp; DevOps</button>
-          <button type="button" class="hr-chip" data-topic="Cybersecurity" aria-pressed="false">Cybersecurity</button>
-          <button type="button" class="hr-chip" data-topic="Industry" aria-pressed="false">Industry</button>
-          <button type="button" class="hr-chip" data-topic="Policy" aria-pressed="false">Policy</button>
-        </div>
       </div>
       <div class="hr-rooms">
-        <a class="hr-room hr-room--signal" href="live/">
+        <a class="hr-room hr-room--signal" href="#tower-signal">
           <span class="hr-room-no">01</span>
           <span class="hr-room-body"><span class="hr-room-title">The Signal</span><span class="hr-room-desc">Daily brief, live news, articles and podcasts. The day in technology, in our own words.</span></span>
           <span class="hr-room-meta">Brief &middot; News &middot; Articles &middot; Podcasts</span>
-          <span class="hr-room-go">Open The Signal &rarr;</span>
+          <span class="hr-room-go">See the topics &darr;</span>
         </a>
-        <a class="hr-room hr-room--learning" href="videos/">
+        <a class="hr-room hr-room--learning" href="#tower-learning">
           <span class="hr-room-no">02</span>
           <span class="hr-room-body"><span class="hr-room-title">Learning</span><span class="hr-room-desc">Videos, decks, tables, explainers and games that make learning stick.</span></span>
           <span class="hr-room-meta">753 video lessons &middot; 31 deck topics</span>
-          <span class="hr-room-go">Start learning &rarr;</span>
+          <span class="hr-room-go">See the topics &darr;</span>
         </a>
-        <a class="hr-room hr-room--games" href="games/">
+        <a class="hr-room hr-room--games" href="#tower-games">
           <span class="hr-room-no">03</span>
           <span class="hr-room-body"><span class="hr-room-title">Games</span><span class="hr-room-desc">Five daily puzzles, new every day at 00:00 IST, and games that make the learning stick.</span></span>
           <span class="hr-room-meta">5 puzzles, new daily</span>
-          <span class="hr-room-go">Play &rarr;</span>
+          <span class="hr-room-go">See the topics &darr;</span>
         </a>
-        <a class="hr-room hr-room--tools" href="https://tools.luzovi.com">
+        <a class="hr-room hr-room--tools" href="#tower-tools">
           <span class="hr-room-no">04</span>
           <span class="hr-room-body"><span class="hr-room-title">Tools</span><span class="hr-room-desc">29 free tools for PDFs, images and audio, right in your browser. Your files stay on your device.</span></span>
           <span class="hr-room-meta">29 tools, free</span>
-          <span class="hr-room-go">Open the tools &rarr;</span>
+          <span class="hr-room-go">See the topics &darr;</span>
         </a>
       </div>
     </div>
 
-    <div class="hr-cols">
+    <div class="hr-cols" id="tower-signal">
       <section class="hr-brief" aria-labelledby="hrBriefH">
         <p class="hr-tower hr-tower--signal">Tower 01 &middot; The Signal</p>
         <div class="hr-sec-head">
@@ -247,7 +227,7 @@
       </div>
     </section>
 
-    <section class="hr-learn" aria-labelledby="hrLearnH">
+    <section class="hr-learn" id="tower-learning" aria-labelledby="hrLearnH">
       <p class="hr-tower hr-tower--learning">Tower 02 &middot; Learning</p>
       <div class="hr-sec-head">
         <div>
@@ -485,6 +465,102 @@
         </div>
         <p class="hr-panel-note">Duel a friend: play Answer Duel against a friend on the same device. <a href="games/#duel-2p">Open Duel a friend →</a></p>
       </section>
+    </section>
+
+    <section class="hr-games" id="tower-games" aria-labelledby="hrGamesH">
+      <p class="hr-tower hr-tower--games">Tower 03 &middot; Games</p>
+      <div class="hr-sec-head">
+        <div>
+          <h2 class="hr-h2" id="hrGamesH">Games</h2>
+          <p class="hr-sec-sub">Puzzle games only. Five daily puzzles, new every day at 00:00 IST. Stress busters and a Play Room are coming soon.</p>
+        </div>
+        <a class="hm-go" href="games/">All games &rarr;</a>
+      </div>
+      <div class="hr-door-grid hr-door-grid-5">
+          <section class="hr-door" data-href="games/#queens" data-share-title="Kings · The Signal" data-share-desc="Five daily puzzles, new every day at 00:00 IST." data-share-inside="5 puzzles · new daily" data-share-link="https://signal.luzovi.com/games/#queens" data-share-tag="#Games" data-share-image="https://signal.luzovi.com/assets/og/home.png">
+            <p class="hm-meta">Daily puzzle &middot; Once a day</p>
+            <h3 class="hr-door-title">Kings</h3>
+            <p class="hr-door-desc">Place one king in every row, column and colour region, with none touching.</p>
+            <span class="hr-door-open">Play game &rarr;</span>
+            <span class="hr-share-slot"></span>
+          </section>
+          <section class="hr-door" data-href="games/#sudoku" data-share-title="Mini Sudoku · The Signal" data-share-desc="Five daily puzzles, new every day at 00:00 IST." data-share-inside="5 puzzles · new daily" data-share-link="https://signal.luzovi.com/games/#sudoku" data-share-tag="#Games" data-share-image="https://signal.luzovi.com/assets/og/home.png">
+            <p class="hm-meta">Daily puzzle &middot; Once a day</p>
+            <h3 class="hr-door-title">Mini Sudoku</h3>
+            <p class="hr-door-desc">Fill the 6 by 6 grid so every row, column and box holds 1 to 6.</p>
+            <span class="hr-door-open">Play game &rarr;</span>
+            <span class="hr-share-slot"></span>
+          </section>
+          <section class="hr-door" data-href="games/#trail" data-share-title="Trail · The Signal" data-share-desc="Five daily puzzles, new every day at 00:00 IST." data-share-inside="5 puzzles · new daily" data-share-link="https://signal.luzovi.com/games/#trail" data-share-tag="#Games" data-share-image="https://signal.luzovi.com/assets/og/home.png">
+            <p class="hm-meta">Daily puzzle &middot; Once a day</p>
+            <h3 class="hr-door-title">Trail</h3>
+            <p class="hr-door-desc">Draw one path through every square, in number order, around the walls.</p>
+            <span class="hr-door-open">Play game &rarr;</span>
+            <span class="hr-share-slot"></span>
+          </section>
+          <section class="hr-door" data-href="games/#gems" data-share-title="Fox &amp; Penguin · The Signal" data-share-desc="Five daily puzzles, new every day at 00:00 IST." data-share-inside="5 puzzles · new daily" data-share-link="https://signal.luzovi.com/games/#gems" data-share-tag="#Games" data-share-image="https://signal.luzovi.com/assets/og/home.png">
+            <p class="hm-meta">Daily puzzle &middot; Once a day</p>
+            <h3 class="hr-door-title">Fox &amp; Penguin</h3>
+            <p class="hr-door-desc">Three of each in every row and column, never three the same in a row.</p>
+            <span class="hr-door-open">Play game &rarr;</span>
+            <span class="hr-share-slot"></span>
+          </section>
+          <section class="hr-door" data-href="games/#double" data-share-title="Double Up · The Signal" data-share-desc="Five daily puzzles, new every day at 00:00 IST." data-share-inside="5 puzzles · new daily" data-share-link="https://signal.luzovi.com/games/#double" data-share-tag="#Games" data-share-image="https://signal.luzovi.com/assets/og/home.png">
+            <p class="hm-meta">Daily puzzle &middot; Once a day</p>
+            <h3 class="hr-door-title">Double Up</h3>
+            <p class="hr-door-desc">Merge equal numbers, use the wildcards, and finish with a single tile.</p>
+            <span class="hr-door-open">Play game &rarr;</span>
+            <span class="hr-share-slot"></span>
+          </section>
+      </div>
+      <div class="hr-door-grid hr-door-grid-2">
+          <section class="hr-soon">
+            <p class="hm-meta">Coming soon</p>
+            <h3 class="hr-door-title">Stress Busters</h3>
+            <p class="hr-door-desc">Quick games to clear your head between study sessions. Coming soon.</p>
+            <span class="hm-chip">Coming soon</span>
+          </section>
+          <section class="hr-soon">
+            <p class="hm-meta">Coming soon</p>
+            <h3 class="hr-door-title">Play Room</h3>
+            <p class="hr-door-desc">Two-player games to play together. Balloon Race first, coming soon.</p>
+            <span class="hm-chip">Coming soon</span>
+          </section>
+      </div>
+    </section>
+
+    <section class="hr-tools" id="tower-tools" aria-labelledby="hrToolsH">
+      <p class="hr-tower hr-tower--tools">Tower 04 &middot; Tools</p>
+      <div class="hr-sec-head">
+        <div>
+          <h2 class="hr-h2" id="hrToolsH">Tools</h2>
+          <p class="hr-sec-sub">29 free tools for PDFs, images and audio, right in your browser. Your files stay on your device. Nothing is uploaded.</p>
+        </div>
+        <a class="hm-go" href="https://tools.luzovi.com">All 29 tools &rarr;</a>
+      </div>
+      <div class="hr-door-grid hr-door-grid-3">
+          <section class="hr-door" data-href="https://tools.luzovi.com/#documents">
+            <p class="hm-meta">Free tools &middot; 19 tools</p>
+            <h3 class="hr-door-title">PDF &amp; Documents</h3>
+            <p class="hr-door-desc">Merge, split, compress and convert PDFs and documents, right in your browser.</p>
+            <span class="hm-chip">19 tools</span>
+            <span class="hr-door-open">Open tools &rarr;</span>
+          </section>
+          <section class="hr-door" data-href="https://tools.luzovi.com/#images">
+            <p class="hm-meta">Free tools &middot; 6 tools</p>
+            <h3 class="hr-door-title">Images</h3>
+            <p class="hr-door-desc">Compress, convert, crop and read text from images, right in your browser.</p>
+            <span class="hm-chip">6 tools</span>
+            <span class="hr-door-open">Open tools &rarr;</span>
+          </section>
+          <section class="hr-door" data-href="https://tools.luzovi.com/#audio">
+            <p class="hm-meta">Free tools &middot; 4 tools</p>
+            <h3 class="hr-door-title">Audio</h3>
+            <p class="hr-door-desc">Convert, merge and transcribe audio, right in your browser.</p>
+            <span class="hm-chip">4 tools</span>
+            <span class="hr-door-open">Open tools &rarr;</span>
+          </section>
+      </div>
     </section>
 
     <div class="hm-week">
@@ -1066,6 +1142,7 @@ window.__ssHomeShareConfigs = {"home": {"title": "The Signal", "desc": "A self-u
 <script src="assets/signal-shell.js?v=20261126i" defer></script>
 <footer class="lv-footer">
   <div class="lv-foot-in">
+    <p class="lv-foot-mark" aria-hidden="true"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M14 4h11v40h27v12H14z" fill="currentColor"/><path d="M25 44h27v6H25z" fill="#D5A01A"/></svg></p>
     <p class="lv-foot-word">LUZOVI</p>
     <p class="lv-foot-tag">Solutions for a Brighter Tomorrow</p>
     <div class="lv-foot-social" aria-label="Luzovi on social media">
