@@ -99,7 +99,7 @@ function showView(name) {
   homeViewEl.hidden = name !== "home";
   feedEl.hidden = name !== "feed";
   feedToolsEl.hidden = name !== "feed";
-  learnViewEl.hidden = name !== "learn";
+  if (learnViewEl) learnViewEl.hidden = name !== "learn";
   podcastViewEl.hidden = name !== "podcast";
   researchViewEl.hidden = name !== "research";
   if (briefViewEl) briefViewEl.hidden = name !== "brief";
